@@ -1,0 +1,262 @@
+{
+ "guid": "252c32bf-1161-4648-9104-ecddd80feeac",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-11-30T11:31:06+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-11-30T11:31:06+01:00",
+ "liste": {
+  "id": 55908,
+  "guid": "252c32bf-1161-4648-9104-ecddd80feeac",
+  "reference": "55908",
+  "residency": {
+   "id": 487,
+   "guid": "0f83edd8-c614-4ccb-978b-ab5fd2a2b01d",
+   "reference": "487",
+   "name": "ISTRES RASSUEN",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63764,
+   "guid": "72cb95a9-a0ff-4ca1-9ce3-b5cc48ba488a",
+   "reference": "63764",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 22.5,
+   "municipality": {
+    "id": 4383,
+    "postcode": "13800",
+    "code": "13047",
+    "name": "Istres"
+   },
+   "description": null
+  },
+  "availableAt": "2026-12-31",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 535.48,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-11-30",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/72/72cb95a9-a0ff-4ca1-9ce3-b5cc48ba488a/medium/e8778cc9-5094-418d-b043-37ebd9870870",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Situé avenue Ange Bertolloti à Istres, ce logement bénéficie d’un emplacement pratique, à proximité des commerces, des établissements scolaires, des services de santé et des commodités essentielles du quotidien.\n\nIstres offre un cadre de vie agréable entre étang de Berre et étang de l’Olivier. La commune dispose d’un centre-ville animé, de nombreux commerces, de marchés et d’équipements sportifs et culturels. Ses espaces naturels et ses lieux de promenade participent également à la qualité de vie locale.\n\nLes transports en commun facilitent les déplacements au sein de la commune et vers les villes voisines, notamment Miramas, Fos-sur-Mer et Salon-de-Provence. La gare SNCF permet également de rejoindre différents pôles du territoire, selon les dessertes disponibles.\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55908,
+  "guid": "252c32bf-1161-4648-9104-ecddd80feeac",
+  "reference": "55908",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/72/72cb95a9-a0ff-4ca1-9ce3-b5cc48ba488a/large/d4287f0c-4fba-4ae9-b742-4a83f1285284",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63764,
+   "guid": "72cb95a9-a0ff-4ca1-9ce3-b5cc48ba488a",
+   "reference": "63764",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 22.5,
+   "municipality": {
+    "id": 4383,
+    "postcode": "13800",
+    "code": "13047",
+    "name": "Istres"
+   },
+   "isFurnished": true,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "UNKNOWN",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 487,
+   "guid": "0f83edd8-c614-4ccb-978b-ab5fd2a2b01d",
+   "reference": "487",
+   "livingRules": null,
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    },
+    {
+     "id": 8,
+     "ordering": 9,
+     "code": "VEL",
+     "label": "Garage à vélo",
+     "isIncluded": false
+    },
+    {
+     "id": 9,
+     "ordering": 10,
+     "code": "LAV",
+     "label": "Laverie",
+     "isIncluded": false
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2005,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-31",
+  "endDateOfPublication": "2026-12-05",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Situé avenue Ange Bertolloti à Istres, ce logement bénéficie d’un emplacement pratique, à proximité des commerces, des établissements scolaires, des services de santé et des commodités essentielles du quotidien.\n\nIstres offre un cadre de vie agréable entre étang de Berre et étang de l’Olivier. La commune dispose d’un centre-ville animé, de nombreux commerces, de marchés et d’équipements sportifs et culturels. Ses espaces naturels et ses lieux de promenade participent également à la qualité de vie locale.\n\nLes transports en commun facilitent les déplacements au sein de la commune et vers les villes voisines, notamment Miramas, Fos-sur-Mer et Salon-de-Provence. La gare SNCF permet également de rejoindre différents pôles du territoire, selon les dessertes disponibles.\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 535.48,
+  "rentChargeAmount": 0.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 535.48,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
