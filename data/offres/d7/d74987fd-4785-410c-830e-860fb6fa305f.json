@@ -1,0 +1,246 @@
+{
+ "guid": "d74987fd-4785-410c-830e-860fb6fa305f",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-11-30T16:30:57+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-11-30T16:30:57+01:00",
+ "liste": {
+  "id": 55903,
+  "guid": "d74987fd-4785-410c-830e-860fb6fa305f",
+  "reference": "55903",
+  "residency": {
+   "id": 6745,
+   "guid": "dc4ab84c-3c89-48d2-bb9b-8885bbbdf443",
+   "reference": "6745",
+   "name": "1976",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63759,
+   "guid": "ee49cbab-ad4c-4ae0-9b52-370c92085e8c",
+   "reference": "63759",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 64.15,
+   "municipality": {
+    "id": 30819,
+    "postcode": "77400",
+    "code": "77464",
+    "name": "Thorigny-sur-Marne"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-12-27",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1062.48,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-11-30",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/ee/ee49cbab-ad4c-4ae0-9b52-370c92085e8c/medium/57edfc51-48b2-4f8a-a233-3fef0fd9ef18",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de Thorigny sur Marne, proche des bords de La Marne, bénéficiez de commerces de proximité, un accès aux établissements scolaires, à divers sports et loisirs. La ville est desservie également par les transports en commun ligne P à quelques minutes à pied de la résidence, un réseau de bus et un accès à l'A104.",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55903,
+  "guid": "d74987fd-4785-410c-830e-860fb6fa305f",
+  "reference": "55903",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/ee/ee49cbab-ad4c-4ae0-9b52-370c92085e8c/large/e1d3f36b-ffc2-4c4b-9152-02fd0dd73135",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/ee/ee49cbab-ad4c-4ae0-9b52-370c92085e8c/large/563711c1-0509-42cf-9f61-6e60762c0121",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63759,
+   "guid": "ee49cbab-ad4c-4ae0-9b52-370c92085e8c",
+   "reference": "63759",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 64.15,
+   "municipality": {
+    "id": 30819,
+    "postcode": "77400",
+    "code": "77464",
+    "name": "Thorigny-sur-Marne"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 6745,
+   "guid": "dc4ab84c-3c89-48d2-bb9b-8885bbbdf443",
+   "reference": "6745",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2018-10-31",
+   "constructionYear": 2018,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-27",
+  "endDateOfPublication": "2026-12-04",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Dans la commune de Thorigny sur Marne, proche des bords de La Marne, bénéficiez de commerces de proximité, un accès aux établissements scolaires, à divers sports et loisirs. La ville est desservie également par les transports en commun ligne P à quelques minutes à pied de la résidence, un réseau de bus et un accès à l'A104.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 813.75,
+  "rentChargeAmount": 181.06,
+  "rentParkingAmount": 67.67,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 813.75,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
