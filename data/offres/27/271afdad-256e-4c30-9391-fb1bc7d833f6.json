@@ -1,0 +1,246 @@
+{
+ "guid": "271afdad-256e-4c30-9391-fb1bc7d833f6",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-11-30T18:15:43+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-11-30T18:15:43+01:00",
+ "liste": {
+  "id": 55904,
+  "guid": "271afdad-256e-4c30-9391-fb1bc7d833f6",
+  "reference": "55904",
+  "residency": {
+   "id": 5775,
+   "guid": "6b5ab240-1e25-4501-8210-97357dda213a",
+   "reference": "5775",
+   "name": "RESIDENCE HANA JOIA",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63760,
+   "guid": "bf451cfc-41d9-454b-9efd-ee1851d6abb5",
+   "reference": "63760",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 81.01,
+   "municipality": {
+    "id": 1974,
+    "postcode": "06200",
+    "code": "06088",
+    "name": "Nice"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-10-08",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1314.66,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-11-30",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/bf/bf451cfc-41d9-454b-9efd-ee1851d6abb5/medium/d44340c3-c757-4d5b-bb70-b60b845d7afe",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Résidence située dans l'éco Vallée et reliée directement au tramway arrêt Méridia. Proche accès autoroute est et ouest, écoles, commerce, centre médical.\nLa résidence est sécurisée avec contrôle d'accès et vidéophone.\n\nLe logement dispose d'un système de rafraichissement. Le chauffage est collectif, réseau chaleur par sous-station. Balcon 24 m²\nDans les charges sont compris : le fonctionnement et entretien des ascenseurs, l’entretien des espaces extérieurs, la taxe d'enlèvement des ordures ménagères et le fonctionnement et entretien des parties communes intérieures.\nMenuiseries extérieures PVC, Fermeture par volet roulant PVC.\n1 place de parking incluse dans le logement\n\n\n",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55904,
+  "guid": "271afdad-256e-4c30-9391-fb1bc7d833f6",
+  "reference": "55904",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/bf/bf451cfc-41d9-454b-9efd-ee1851d6abb5/large/c9cb78e5-652c-4603-a909-3f0151559a5c",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/bf/bf451cfc-41d9-454b-9efd-ee1851d6abb5/large/46d730e4-0b3a-4fd5-8fc7-f4b168d55650",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63760,
+   "guid": "bf451cfc-41d9-454b-9efd-ee1851d6abb5",
+   "reference": "63760",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 81.01,
+   "municipality": {
+    "id": 1974,
+    "postcode": "06200",
+    "code": "06088",
+    "name": "Nice"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 3,
+    "ordering": 3,
+    "code": "NA",
+    "label": "Accessible mais non adapté PMR"
+   },
+   "floor": {
+    "id": 13,
+    "ordering": 13,
+    "code": "10",
+    "label": "10"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "COR",
+    "label": "Collectif radiateur",
+    "commercialLabel": "Chauffage collectif radiateur compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 5775,
+   "guid": "6b5ab240-1e25-4501-8210-97357dda213a",
+   "reference": "5775",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-10-08",
+  "endDateOfPublication": "2027-01-09",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Résidence située dans l'éco Vallée et reliée directement au tramway arrêt Méridia. Proche accès autoroute est et ouest, écoles, commerce, centre médical.\nLa résidence est sécurisée avec contrôle d'accès et vidéophone.\n\nLe logement dispose d'un système de rafraichissement. Le chauffage est collectif, réseau chaleur par sous-station. Balcon 24 m²\nDans les charges sont compris : le fonctionnement et entretien des ascenseurs, l’entretien des espaces extérieurs, la taxe d'enlèvement des ordures ménagères et le fonctionnement et entretien des parties communes intérieures.\nMenuiseries extérieures PVC, Fermeture par volet roulant PVC.\n1 place de parking incluse dans le logement\n\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 1215.83,
+  "rentChargeAmount": 98.83,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1215.83,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
