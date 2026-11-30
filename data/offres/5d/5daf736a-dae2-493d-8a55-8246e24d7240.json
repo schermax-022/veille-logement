@@ -1,17 +1,17 @@
 {
  "guid": "5daf736a-dae2-493d-8a55-8246e24d7240",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-04T12:38:53+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-16T23:56:35+01:00",
- "absente_depuis": "2026-11-17T00:01:01+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-17T00:01:01+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-13T13:45:41+01:00",
+ "fiche_recuperee_le": "2026-11-30T13:45:50+01:00",
  "liste": {
   "id": 50534,
   "guid": "5daf736a-dae2-493d-8a55-8246e24d7240",
@@ -62,7 +62,7 @@
    },
    "description": "Appartement meublé et équipé, situé au 1er étage avec ascenseur.\nLogement disponible à partir du 07/10/26 (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de Chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n"
   },
-  "availableAt": "2026-11-13",
+  "availableAt": "2026-11-30",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-04",
+  "startDateOfPublication": "2026-11-30",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/7b/7b351388-e629-481f-b994-dc715e0445a9/medium/cf04160c-b0b0-4c8a-86e6-01f0a4d60888",
@@ -239,8 +239,8 @@
    "constructionYear": 2025,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-13",
-  "endDateOfPublication": "2026-11-13",
+  "availableAt": "2026-11-30",
+  "endDateOfPublication": "2026-12-07",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Résidence Jean ZAY, livrée en Avril 2025, située  rue Jean Zay 69009 LYON.\nIdéalement implantée à Lyon 9ème,  quartier GORGE DE LOUP.\nCommerces, supermarché et établissements scolaires à proximité.\nTransports en commun: Métro D station: \"Gorge de Loup\".\n\nAppartement meublé et équipé, situé au 1er étage avec ascenseur.\nLogement disponible immédiatement (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n\n\n",
@@ -259,20 +259,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 28,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": false,
