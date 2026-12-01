@@ -1,0 +1,255 @@
+{
+ "guid": "f0abaf35-4560-4306-bd73-71192b3cedf0",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-01T11:15:48+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-01T11:15:48+01:00",
+ "liste": {
+  "id": 55601,
+  "guid": "f0abaf35-4560-4306-bd73-71192b3cedf0",
+  "reference": "55601",
+  "residency": {
+   "id": 9124,
+   "guid": "e6104544-bbd1-4a0a-a2e5-08ef58f8ee45",
+   "reference": "9124",
+   "name": "LES DEMEURES D'ARROUSETS",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63473,
+   "guid": "c9eeb9c2-da1c-4d34-be40-43af36d3f1e0",
+   "reference": "63473",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 80.64,
+   "municipality": {
+    "id": 25300,
+    "postcode": "64100",
+    "code": "64102",
+    "name": "Bayonne"
+   },
+   "description": "Nous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine équipée (plaques, meubles bas et hauts, hotte) ouverte sur séjour, cellier, WC, 1 chambre avec placard et salle de bains, 1 chambre avec placard et salle d'eau, loggia."
+  },
+  "availableAt": "2027-02-01",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1064.12,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-01",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c9/c9eeb9c2-da1c-4d34-be40-43af36d3f1e0/medium/c89ef1ab-5d60-479c-ac9f-a405ab64a5c1",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence se situe rue d'Arrousets à proximité des services et commerces: supermarchés, boulangeries, établissements scolaires, transports en commun (bus ligne 10).\n\nL'immeuble comprend 16 appartements en R+2 avec 25 places de stationnements en sous-sols et jardins privatifs pour les logements en rez-de-chaussée.\n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine équipée (plaques, meubles bas et hauts, hotte) ouverte sur séjour, cellier, WC, 1 chambre avec placard et salle de bains, 1 chambre avec placard et salle d'eau, loggia.\n\n",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55601,
+  "guid": "f0abaf35-4560-4306-bd73-71192b3cedf0",
+  "reference": "55601",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c9/c9eeb9c2-da1c-4d34-be40-43af36d3f1e0/large/a65fff6f-aa1c-487e-bc1e-a588917c3d12",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c9/c9eeb9c2-da1c-4d34-be40-43af36d3f1e0/large/fe02d571-5be1-484d-8af5-bb4b1558df4b",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63473,
+   "guid": "c9eeb9c2-da1c-4d34-be40-43af36d3f1e0",
+   "reference": "63473",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 80.64,
+   "municipality": {
+    "id": 25300,
+    "postcode": "64100",
+    "code": "64102",
+    "name": "Bayonne"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "PCO",
+     "label": "Parking sous-terrain"
+    }
+   ],
+   "isKitchenEquipped": true,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 4,
+     "ordering": 4,
+     "code": "LOG",
+     "label": "Loggia"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 9124,
+   "guid": "e6104544-bbd1-4a0a-a2e5-08ef58f8ee45",
+   "reference": "9124",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2027-02-01",
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-02-01",
+  "endDateOfPublication": "2026-12-30",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "La résidence se situe rue d'Arrousets à proximité des services et commerces: supermarchés, boulangeries, établissements scolaires, transports en commun (bus ligne 10).\n\nL'immeuble comprend 16 appartements en R+2 avec 25 places de stationnements en sous-sols et jardins privatifs pour les logements en rez-de-chaussée.\n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine équipée (plaques, meubles bas et hauts, hotte) ouverte sur séjour, cellier, WC, 1 chambre avec placard et salle de bains, 1 chambre avec placard et salle d'eau, loggia.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 923.54,
+  "rentChargeAmount": 105.58,
+  "rentParkingAmount": 35.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 923.54,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
