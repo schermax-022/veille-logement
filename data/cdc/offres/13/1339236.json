@@ -1,17 +1,17 @@
 {
  "guid": "1339236",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-05T11:27:32+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-30T12:34:40+01:00",
- "absente_depuis": "2026-11-30T12:48:50+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-30T12:48:50+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-05T11:27:32+01:00",
+ "fiche_recuperee_le": "2026-12-01T12:49:20+01:00",
  "liste": {
   "guid": "1339236",
   "id_lot": "1339236",
@@ -49,8 +49,16 @@
     "valeur": "104,79 €"
    },
    {
+    "libelle": "Charges de chauffage",
+    "valeur": "40,69 €"
+   },
+   {
     "libelle": "Dépôt de garantie",
     "valeur": "640,73 €"
+   },
+   {
+    "libelle": "Facture d'énergie estimée",
+    "valeur": "244,00 €"
    },
    {
     "libelle": "Zone soumise à encadrement des loyers",
@@ -96,14 +104,14 @@
   "adresse": "105 QUAI DE PALUDATE",
   "ville": "BORDEAUX",
   "code_postal": "33800",
-  "telephone": "0972153303",
+  "telephone": "0972153167",
   "photos": [
-   "https://referentiel-photos.cdc-habitat.fr/photos/4556CD82444A8762C1258E99005D168B.jpg",
-   "https://referentiel-photos.cdc-habitat.fr/photos/47ABA38308DD361EC1258EA600350C8A.png",
    "https://referentiel-photos.cdc-habitat.fr/photos/373F9FB9972F9A48C1258EA600350FBB.png",
+   "https://referentiel-photos.cdc-habitat.fr/photos/47ABA38308DD361EC1258EA600350C8A.png",
    "https://referentiel-photos.cdc-habitat.fr/photos/A60FE3A651044D15C1258EA6003505AA.png",
    "https://referentiel-photos.cdc-habitat.fr/photos/5805FA881ED835BCC1258EA6003509E5.png",
-   "https://referentiel-photos.cdc-habitat.fr/photos/D06583453D7AA729C1258E6C0055826A.jpg"
+   "https://referentiel-photos.cdc-habitat.fr/photos/D06583453D7AA729C1258E6C0055826A.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/4556CD82444A8762C1258E99005D168B.jpg"
   ],
   "latitude": 44.82548,
   "longitude": -0.5467
