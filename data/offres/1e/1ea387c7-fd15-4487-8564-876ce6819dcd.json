@@ -1,0 +1,260 @@
+{
+ "guid": "1ea387c7-fd15-4487-8564-876ce6819dcd",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-01T15:45:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-01T15:45:49+01:00",
+ "liste": {
+  "id": 56100,
+  "guid": "1ea387c7-fd15-4487-8564-876ce6819dcd",
+  "reference": "56100",
+  "residency": {
+   "id": 6221,
+   "guid": "ce196887-3bd9-416b-b122-cbb29bbc26cf",
+   "reference": "6221",
+   "name": "TERRA NOVA - QUARTIER PAS DE LA COTE",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63955,
+   "guid": "7b18ba71-d8a6-4ee0-bb93-92be8310fc07",
+   "reference": "63955",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 62.73,
+   "municipality": {
+    "id": 13000,
+    "postcode": "33140",
+    "code": "33550",
+    "name": "Villenave-d'Ornon"
+   },
+   "description": "Nous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, salle d'eau, WC séparés, 2 terrasses."
+  },
+  "availableAt": "2026-12-11",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 996.9,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-01",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/7b/7b18ba71-d8a6-4ee0-bb93-92be8310fc07/medium/8545ff96-3634-460e-a2e1-fd6e83cd8f7d",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence se situe allée Manon Cormier à proximité des commerces et services : transports en commun (ligne de bus 87,90, TRAM C) Centre de formation, établissements scolaires, à moins de 5 min en voiture vous trouverez des supermarchés, cabinets médicaux et un accès direct à l'autoroute A630...\nL'ensemble immobilier comprend plusieurs bâtiments de 3 étages avec parking extérieur. \n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, salle d'eau, WC séparés, 2 terrasses.\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56100,
+  "guid": "1ea387c7-fd15-4487-8564-876ce6819dcd",
+  "reference": "56100",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/7b/7b18ba71-d8a6-4ee0-bb93-92be8310fc07/large/4e010d97-40e3-4b78-be1b-c7eb59ac3e3d",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/7b/7b18ba71-d8a6-4ee0-bb93-92be8310fc07/large/dda472ca-1e9a-4058-9847-38e285291697",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63955,
+   "guid": "7b18ba71-d8a6-4ee0-bb93-92be8310fc07",
+   "reference": "63955",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 62.73,
+   "municipality": {
+    "id": 13000,
+    "postcode": "33140",
+    "code": "33550",
+    "name": "Villenave-d'Ornon"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 6,
+     "ordering": 4,
+     "code": "EST",
+     "label": "Emplacement de stationnement"
+    }
+   ],
+   "isKitchenEquipped": false,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 6221,
+   "guid": "ce196887-3bd9-416b-b122-cbb29bbc26cf",
+   "reference": "6221",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-11",
+  "endDateOfPublication": "2026-12-30",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "La résidence se situe allée Manon Cormier à proximité des commerces et services : transports en commun (ligne de bus 87,90, TRAM C) Centre de formation, établissements scolaires, à moins de 5 min en voiture vous trouverez des supermarchés, cabinets médicaux et un accès direct à l'autoroute A630...\nL'ensemble immobilier comprend plusieurs bâtiments de 3 étages avec parking extérieur. \n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, salle d'eau, WC séparés, 2 terrasses.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 832.61,
+  "rentChargeAmount": 114.29,
+  "rentParkingAmount": 50.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 832.61,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
