@@ -1,17 +1,17 @@
 {
  "guid": "1e081678-43c0-41ac-aab8-29bd012c9672",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-06T15:38:01+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-19T23:45:50+01:00",
- "absente_depuis": "2026-11-20T00:01:02+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-20T00:01:02+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-06T15:38:01+01:00",
+ "fiche_recuperee_le": "2026-12-02T14:45:46+01:00",
  "liste": {
   "id": 27225,
   "guid": "1e081678-43c0-41ac-aab8-29bd012c9672",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-06",
+  "startDateOfPublication": "2026-12-02",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/47/47acbb4e-0374-4b20-83e3-2c21db10563c/medium/b6778caf-a299-43ac-b515-09e795caf955",
@@ -310,7 +310,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-01-17",
-  "endDateOfPublication": "2026-11-19",
+  "endDateOfPublication": "2026-12-31",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
   "description": "La résidence Foyer des Compagnons du Tour de France est située Avenue Jean Alfonséa, à proximité des commerces, services et transports en commun.\n\nElle comprend une salle polyvalente et ouvre droit aux APL. Pas de frais d'agence\n\nPour postuler à cette offre vous devez être jeune salarié, en CDD ou CDI,  en formation professionnelle (stagiaire ou apprenti), en mobilité professionnelle et être inscrit dans un parcours de formation.\n\nNous vous proposons cet appartement meublé et équipé comprenant une pièce à vivre avec kitchenette ouverte, salle d'eau avec WC.\n",
@@ -340,18 +340,6 @@
     "boolValue": null,
     "intStartValue": 18,
     "intEndValue": 30,
-    "listValues": []
-   },
-   {
-    "id": 1,
-    "ordering": 2,
-    "code": "ETU",
-    "label": "Etudiant",
-    "type": "BOOLEAN",
-    "group": "PROFILE",
-    "boolValue": true,
-    "intStartValue": null,
-    "intEndValue": null,
     "listValues": []
    }
   ],

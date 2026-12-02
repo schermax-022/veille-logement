@@ -1,0 +1,252 @@
+{
+ "guid": "03977c5f-856a-4668-bc0d-4278812d1062",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-02T14:45:46+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-02T14:45:46+01:00",
+ "liste": {
+  "id": 55961,
+  "guid": "03977c5f-856a-4668-bc0d-4278812d1062",
+  "reference": "55961",
+  "residency": {
+   "id": 9187,
+   "guid": "a7a260ad-9f3b-49fb-b69c-1ea81a24b067",
+   "reference": "9187",
+   "name": "API RÉSIDENCE BOURG-EN-BRESSE – SILVA",
+   "type": {
+    "id": 4,
+    "ordering": 13,
+    "code": "AUT",
+    "label": "Autres résidences",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63836,
+   "guid": "e32edeaf-eafe-4124-9915-6e0c7e80f2b2",
+   "reference": "63836",
+   "lodgingType": "TYPE",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 24.88,
+   "municipality": {
+    "id": 49,
+    "postcode": "01000",
+    "code": "01053",
+    "name": "Bourg-en-Bresse"
+   },
+   "description": "Dans une résidence services seniors récente ouverte en 2025, appartements meublés et prêts à vivre.\nSituée à 45 min de Lyon - Centre hospitalier de Bourg à 5 min en voiture. \nUne équipe présente au quotidien pour accompagner les résidents."
+  },
+  "availableAt": "2026-12-02",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 594.0,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-02",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e3/e32edeaf-eafe-4124-9915-6e0c7e80f2b2/medium/0d9aa9fb-2d44-49af-9161-6eaf12f0715b",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans une résidence services seniors récente ouverte en 2025, appartements meublés et prêts à vivre.\nSituée à 45 min de Lyon - Centre hospitalier de Bourg à 5 min en voiture. \nUne équipe présente au quotidien pour accompagner les résidents.\n\nAppartement meublé et équipé : pièce à vivre, cuisine équipée (réfrigérateur, micro-ondes, plaques de cuisson), salle d’eau individuelle avec douche. \nEau, chauffage et électricité compris dans les charges.\nClimatisation réversible dans chaque logement.\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55961,
+  "guid": "03977c5f-856a-4668-bc0d-4278812d1062",
+  "reference": "55961",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e3/e32edeaf-eafe-4124-9915-6e0c7e80f2b2/large/bbf96dbf-07e7-4c2a-9655-0e4aa0fe4453",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63836,
+   "guid": "e32edeaf-eafe-4124-9915-6e0c7e80f2b2",
+   "reference": "63836",
+   "lodgingType": "TYPE",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 24.88,
+   "municipality": {
+    "id": 49,
+    "postcode": "01000",
+    "code": "01053",
+    "name": "Bourg-en-Bresse"
+   },
+   "isFurnished": true,
+   "prmMode": null,
+   "floor": null,
+   "kitchenType": "INDIVIDUAL",
+   "toiletType": "INDIVIDUAL",
+   "bathroomType": "INDIVIDUAL",
+   "heatingMode": {
+    "id": 6,
+    "ordering": 6,
+    "code": "INE",
+    "label": "Individuel électrique",
+    "commercialLabel": "Chauffage individuel électrique non compris dans les charges"
+   },
+   "hotWaterType": "COLLECTIVE",
+   "coldWaterType": "COLLECTIVE",
+   "electricityType": "COLLECTIVE",
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 0
+  },
+  "residency": {
+   "id": 9187,
+   "guid": "a7a260ad-9f3b-49fb-b69c-1ea81a24b067",
+   "reference": "9187",
+   "livingRules": "Logement non adapté à l’accueil d’enfants.\nAnimaux : étudiés au cas par cas.\nPlace de parking en option : 35€ / mois\nDÉPÔT DE GARANTIE (1 mois avec visale, 2 mois sans visale)\nUne durée de séjour minimum 1 mois et maximum 6 mois.\n",
+   "type": {
+    "id": 4,
+    "ordering": 13,
+    "code": "AUT",
+    "label": "Autres résidences",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    },
+    {
+     "id": 10,
+     "ordering": 11,
+     "code": "COM",
+     "label": "Salle de vie commune",
+     "isIncluded": true
+    },
+    {
+     "id": 18,
+     "ordering": 19,
+     "code": "SEC",
+     "label": "Accès sécurisé",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-02",
+  "endDateOfPublication": "2027-01-30",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Dans une résidence services seniors récente ouverte en 2025, appartements meublés et prêts à vivre.\nSituée à 45 min de Lyon - Centre hospitalier de Bourg à 5 min en voiture. \nUne équipe présente au quotidien pour accompagner les résidents.\n\nAppartement meublé et équipé : pièce à vivre, cuisine équipée (réfrigérateur, micro-ondes, plaques de cuisson), salle d’eau individuelle avec douche. \nEau, chauffage et électricité compris dans les charges.\nClimatisation réversible dans chaque logement.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 484.16,
+  "rentChargeAmount": 109.84,
+  "rentParkingAmount": null,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1188.0,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
