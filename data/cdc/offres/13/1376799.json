@@ -1,17 +1,17 @@
 {
  "guid": "1376799",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-02T08:04:23+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-03T16:04:50+01:00",
- "absente_depuis": "2026-12-03T16:19:21+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-03T16:19:21+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-02T08:04:23+01:00",
+ "fiche_recuperee_le": "2026-12-04T00:04:21+01:00",
  "liste": {
   "guid": "1376799",
   "id_lot": "1376799",
@@ -34,7 +34,7 @@
   "rubrique": "Location appartement",
   "titre": "2 pièces - 4ème étage - 50m²",
   "reference": "B595-400213",
-  "adresse_complete": "12 AVENUE SIMONE VEIL - VILLENAVE D ORNON (33140)",
+  "adresse_complete": "Résidence Eklesia - 12 AVENUE SIMONE VEIL - VILLENAVE D ORNON (33140)",
   "loyer_cc_affiche": 687.51,
   "avantages": [
    "Sans honoraires"
@@ -64,6 +64,9 @@
     "Electrique"
    ],
    "Résidence et parties communes": [
+    "Balcon / Terrasse / Loggia",
+    "Ascenseur",
+    "Espaces verts",
     "Année de construction : 2027"
    ],
    "Chauffage et énergie": [
