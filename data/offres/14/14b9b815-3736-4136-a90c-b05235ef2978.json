@@ -1,17 +1,17 @@
 {
  "guid": "14b9b815-3736-4136-a90c-b05235ef2978",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-26T16:33:00+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-01T23:45:46+01:00",
- "absente_depuis": "2026-12-02T00:01:04+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-02T00:01:04+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-26T16:33:00+01:00",
+ "fiche_recuperee_le": "2026-12-03T17:15:47+01:00",
  "liste": {
   "id": 52832,
   "guid": "14b9b815-3736-4136-a90c-b05235ef2978",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-10-26",
+  "startDateOfPublication": "2026-12-03",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/11/11df8f49-3e61-4bf6-8922-f27ff162e5ae/medium/e598f8a2-49ff-4a5e-81da-902997579c27",
@@ -252,7 +252,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-01",
-  "endDateOfPublication": "2026-12-01",
+  "endDateOfPublication": "2026-12-13",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
   "description": "La résidence est réservée aux jeunes actifs âgés de 18 à 30 ans : salarié en CDD, CDI, en contrat d’apprentissage ou de professionnalisation, stagiaire rémunéré ou en mobilité professionnelle.\n\nElle est composée de 20 appartements et se situe rue de la petite hermine, à proximité des services et commerces: transports en commun, boulangeries, supermarchés, médecins, pharmacies, plages.\n\nLes démarches administratives sont simplifiées, pas d'ouverture ni de fermeture de compteurs, un préavis réduit à 8 jours.\nLogements éligibles aux APL.\n\nNous vous proposons un appartement meublé composé d'une entrée avec placard, pièce de vie avec cuisine équipée (meubles bas, plaques de cuisson, réfrigérateur), salle d'eau avec WC.\n\nPhotos non contractuelles\n\n\n",
@@ -271,20 +271,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": true,
