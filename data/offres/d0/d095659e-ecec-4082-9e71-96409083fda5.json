@@ -1,17 +1,17 @@
 {
  "guid": "d095659e-ecec-4082-9e71-96409083fda5",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-24T14:45:40+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-01T23:45:46+01:00",
- "absente_depuis": "2026-12-02T00:01:04+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-02T00:01:04+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T14:45:40+01:00",
+ "fiche_recuperee_le": "2026-12-03T15:30:57+01:00",
  "liste": {
   "id": 55471,
   "guid": "d095659e-ecec-4082-9e71-96409083fda5",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-24",
+  "startDateOfPublication": "2026-12-03",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/ee/ee3d6f83-7c33-48d0-87a2-999badcc8fb4/medium/da4bf9c2-45ad-462e-80ef-47a06677737f",
@@ -255,7 +255,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-24",
-  "endDateOfPublication": "2026-12-01",
+  "endDateOfPublication": "2026-12-10",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "La résidence est proche de l'Université Paris XI et du RER B. Les commerces sont à distance de marche pour faciliter votre quotidien : supérette, boulangerie, restaurants, ...\nAu coeur de la vallée de la Chevreuse, vous bénéficierez d'un environnement bucolique avec de nombreux espaces verts.\n\nLa date limite de dépôt de candidature n'est pas contractuelle\n\n\n",
@@ -274,32 +274,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 25,
-    "listValues": []
-   },
-   {
-    "id": 1,
-    "ordering": 2,
-    "code": "ETU",
-    "label": "Etudiant",
-    "type": "BOOLEAN",
-    "group": "PROFILE",
-    "boolValue": true,
-    "intStartValue": null,
-    "intEndValue": null,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

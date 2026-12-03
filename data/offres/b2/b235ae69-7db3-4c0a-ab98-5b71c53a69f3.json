@@ -1,17 +1,17 @@
 {
  "guid": "b235ae69-7db3-4c0a-ab98-5b71c53a69f3",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-11-29T23:45:47+01:00",
- "absente_depuis": "2026-11-30T00:01:05+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-30T00:01:05+01:00",
- "remises_en_ligne": 2,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 3,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-16T19:15:48+01:00",
+ "fiche_recuperee_le": "2026-12-03T15:30:57+01:00",
  "liste": {
   "id": 49084,
   "guid": "b235ae69-7db3-4c0a-ab98-5b71c53a69f3",
@@ -53,16 +53,16 @@
     "label": "T4",
     "commercialLabel": "T4"
    },
-   "area": 85.05,
+   "area": 85.0,
    "municipality": {
     "id": 16850,
     "postcode": "45100",
     "code": "45234",
     "name": "Orléans"
    },
-   "description": "Résidence NEUVE Quartier Hippodrome Orléans Sud \n\nAppartement NEUF T4 d'une superficie de 85 m² avec térrasse de 12.60 m²\nSitué RUE VIEILLE LEVEE 45100 ORLEANS\n\nParking couvert\nCuisine équipée d'une plaque à induction, four et hotte\n\nClasse énergétique : Certification environnementale RE2020 seuils 2025\n\nProche des écoles, collèges et lycées.\nProche tous commerces.\n\nIdéalement situé, à proximité des bords de Loire, jardin des plantes et Hippodrome d'Orléans\n\nArrêt de bus \"Champ de Mars\" ligne 7, \"Lab'O\" ligne 1\n\nLa date limite de candidature n'est pas contractuelle\nRéférence Action Logement : 56997\n"
+   "description": ""
   },
-  "availableAt": "2026-12-27",
+  "availableAt": "2026-11-21",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -70,11 +70,11 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 1085.54,
-  "areAgencyFeesRequested": false,
+  "totalRentAmountBaseBound": 1078.54,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
-  "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-16",
+  "estimatedExternalCharges": 0.0,
+  "startDateOfPublication": "2026-12-03",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/7c/7ce50c09-a1e0-45c7-af9c-4ec6dfbd21ee/medium/cca651ae-a6fb-45b9-a44b-167e15e53343",
@@ -83,7 +83,7 @@
     "dimension": "MEDIUM"
    }
   ],
-  "description": "Résidence NEUVE Quartier Hippodrome Orléans Sud \n\nAppartement NEUF T4 d'une superficie de 85 m² avec terrasse de 12.60 m²\nSitué RUE VIEILLE LEVEE 45100 ORLEANS\n\nParking couvert\nCuisine équipée d'une plaque à induction, four et hotte\n\nClasse énergétique : Certification environnementale RE2020 seuils 2025\n\nProche des écoles, collèges et lycées.\nProche tous commerces.\n\nIdéalement situé, à proximité des bords de Loire, jardin des plantes et Hippodrome d'Orléans\n\nArrêt de bus \"Champ de Mars\" ligne 7, \"Lab'O\" ligne 1\n\nLa date limite de candidature n'est pas contractuelle\nRéférence Action Logement : 56997\n\n\n",
+  "description": "Résidence NEUVE Quartier Hippodrome Orléans Sud \n\nAppartement NEUF T4 d'une superficie de 85 m² au 2ème étage avec ascenseur, terrasse de 12.60 m²\nSitué RUE VIEILLE LEVEE 45100 ORLEANS\n\nParking couvert\nCuisine équipée d'une plaque à induction, four et hotte\n\nClasse énergétique : Certification environnementale RE2020 seuils 2025\n\nProche des écoles, collèges et lycées.\nProche tous commerces.\n\nIdéalement situé, à proximité des bords de Loire, jardin des plantes et Hippodrome d'Orléans\n\nArrêt de bus \"Champ de Mars\" ligne 7, \"Lab'O\" ligne 1\n\nLa date limite de candidature n'est pas contractuelle\nRéférence Action Logement : 56997\n\n\n",
   "isRecent": true,
   "isNewLodging": true,
   "candidacy": null,
@@ -126,7 +126,7 @@
     "label": "T4",
     "commercialLabel": "T4"
    },
-   "area": 85.05,
+   "area": 85.0,
    "municipality": {
     "id": 16850,
     "postcode": "45100",
@@ -145,14 +145,14 @@
    "toiletType": null,
    "bathroomType": null,
    "heatingMode": {
-    "id": 7,
-    "ordering": 7,
-    "code": "ING",
-    "label": "Individuel gaz",
-    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
    },
-   "hotWaterType": "INDIVIDUAL",
-   "coldWaterType": "INDIVIDUAL",
+   "hotWaterType": null,
+   "coldWaterType": null,
    "electricityType": null,
    "greenhouseGasCertificate": {
     "id": 8,
@@ -166,30 +166,16 @@
     "code": "C",
     "label": "C"
    },
-   "annualEnergyExpenditure": 0.0,
-   "elevatorPresence": "UNKNOWN",
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
    "parkingCapacity": null,
-   "parkingTypes": [
-    {
-     "id": 2,
-     "ordering": 2,
-     "code": "PEX",
-     "label": "Parking extérieur"
-    }
-   ],
-   "isKitchenEquipped": true,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
    "apartmentType": null,
    "lodgingAnnexTypes": [],
-   "outdoorTypes": [
-    {
-     "id": 1,
-     "ordering": 1,
-     "code": "BAL_TER",
-     "label": "Balcon/Terrasse"
-    }
-   ],
-   "isParkingMandatory": null,
-   "numberOfRoomsHousing": 3
+   "outdoorTypes": [],
+   "isParkingMandatory": false,
+   "numberOfRoomsHousing": null
   },
   "residency": {
    "id": 8071,
@@ -210,17 +196,25 @@
     }
    },
    "lifeStyles": [],
-   "services": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
    "requiredWarrantyTypes": [],
-   "deliveredAt": "2026-12-27",
-   "constructionYear": 2026,
+   "deliveredAt": "2026-11-23",
+   "constructionYear": 2025,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-12-27",
-  "endDateOfPublication": "2026-11-29",
+  "availableAt": "2026-11-21",
+  "endDateOfPublication": "2026-12-14",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
-  "description": "Résidence NEUVE Quartier Hippodrome Orléans Sud \n\nAppartement NEUF T4 d'une superficie de 85 m² avec terrasse de 12.60 m²\nSitué RUE VIEILLE LEVEE 45100 ORLEANS\n\nParking couvert\nCuisine équipée d'une plaque à induction, four et hotte\n\nClasse énergétique : Certification environnementale RE2020 seuils 2025\n\nProche des écoles, collèges et lycées.\nProche tous commerces.\n\nIdéalement situé, à proximité des bords de Loire, jardin des plantes et Hippodrome d'Orléans\n\nArrêt de bus \"Champ de Mars\" ligne 7, \"Lab'O\" ligne 1\n\nLa date limite de candidature n'est pas contractuelle\nRéférence Action Logement : 56997\n\n\n",
+  "description": "Résidence NEUVE Quartier Hippodrome Orléans Sud \n\nAppartement NEUF T4 d'une superficie de 85 m² au 2ème étage avec ascenseur, terrasse de 12.60 m²\nSitué RUE VIEILLE LEVEE 45100 ORLEANS\n\nParking couvert\nCuisine équipée d'une plaque à induction, four et hotte\n\nClasse énergétique : Certification environnementale RE2020 seuils 2025\n\nProche des écoles, collèges et lycées.\nProche tous commerces.\n\nIdéalement situé, à proximité des bords de Loire, jardin des plantes et Hippodrome d'Orléans\n\nArrêt de bus \"Champ de Mars\" ligne 7, \"Lab'O\" ligne 1\n\nLa date limite de candidature n'est pas contractuelle\nRéférence Action Logement : 56997\n\n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -228,14 +222,14 @@
    "label": "Mensuel"
   },
   "housingFeeBaseBound": 985.54,
-  "rentChargeAmount": 100.0,
-  "rentParkingAmount": null,
+  "rentChargeAmount": 93.0,
+  "rentParkingAmount": 0.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": null,
-  "areAgencyFeesRequested": false,
+  "securityDepositAmount": 985.54,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
-  "estimatedExternalCharges": null,
-  "rentAnnexChargesIncluded": null,
+  "estimatedExternalCharges": 0.0,
+  "rentAnnexChargesIncluded": 0.0,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
