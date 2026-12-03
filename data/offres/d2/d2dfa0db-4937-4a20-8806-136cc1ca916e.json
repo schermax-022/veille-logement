@@ -1,17 +1,17 @@
 {
  "guid": "d2dfa0db-4937-4a20-8806-136cc1ca916e",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-02T23:45:45+01:00",
- "absente_depuis": "2026-12-03T00:01:14+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-03T00:01:14+01:00",
- "remises_en_ligne": 1,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 2,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-03T14:25:13+01:00",
+ "fiche_recuperee_le": "2026-12-03T16:45:47+01:00",
  "liste": {
   "id": 25114,
   "guid": "d2dfa0db-4937-4a20-8806-136cc1ca916e",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-03",
+  "startDateOfPublication": "2026-12-03",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/46/46b5f71c-6746-419a-9ea6-c21be2dd13c6/medium/612a6f8d-aef1-405b-bbe4-a7dfd99a51bc",
@@ -254,7 +254,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-05-01",
-  "endDateOfPublication": "2026-12-02",
+  "endDateOfPublication": "2027-01-06",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "SITUATION IDEALE ! \nA Verdun, 13 rue XIX BCP,  proche des commerces et des transports, venez découvrir la résidence MIRIBEL, réservée aux 18-35 ans. \nLa résidence compte 23 logements meublés dotés individuellement d'une machine à laver,  d'une cuisine, d'une salle de bain et d'un coin nuit. \nVous pourrez bénéficier d'un accompagnement social personnalisé, d'un espace bien-être/détente et d'un stationnement GRATUIT avec parking privé. \n\n\nDécouvrez cet appartement T1, au 1er étage, d'une superficie de 21.00 m².\nLe logement est composé, d'une salle de bain avec WC, d'un coin cuisine/salon et d'un espace nuit.\n\n\n",
@@ -273,20 +273,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 35,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": false,
