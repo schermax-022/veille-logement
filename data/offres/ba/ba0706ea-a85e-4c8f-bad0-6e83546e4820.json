@@ -1,17 +1,17 @@
 {
  "guid": "ba0706ea-a85e-4c8f-bad0-6e83546e4820",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-12T17:00:57+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-30T16:15:45+01:00",
- "absente_depuis": "2026-11-30T16:30:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-30T16:30:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-12T17:00:57+01:00",
+ "fiche_recuperee_le": "2026-12-03T10:31:08+01:00",
  "liste": {
   "id": 54518,
   "guid": "ba0706ea-a85e-4c8f-bad0-6e83546e4820",
@@ -70,11 +70,11 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 252.42,
+  "totalRentAmountBaseBound": 557.82,
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-12",
+  "startDateOfPublication": "2026-12-03",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/31/31951cd3-2bdf-46a5-a292-355a380d578b/medium/6c93d18f-2fce-4d82-ad55-859972d421cc",
@@ -83,7 +83,7 @@
     "dimension": "MEDIUM"
    }
   ],
-  "description": "\nRésidence RESID’ACTIF, située à proximité de la bibliothèque et de la Mairie de Fontaine. Les logements sont tous meublés et équipés.\n\nLa redevance inclut l'ensemble des charges (chauffage, électricité, eau, taxe ordures ménagères et entretien parties communes).\n\nInfrastructures à proximité (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : Bus lignes C6 – 19, Tram ligne A, Gare TER et Accès A480 à 5 minutes de la résidence.\n\n\n",
+  "description": "\nRésidence RESID’ACTIF, située à proximité de la bibliothèque et de la Mairie de Fontaine. Les logements sont tous meublés et équipés.\n\nLa redevance inclut les charges de chauffage, d'électricité, la taxe ordures ménagères et l'entretien parties communes mais l'eau est en individuel.\n\nInfrastructures à proximité (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : Bus lignes C6 – 19, Tram ligne A, Gare TER et Accès A480 à 5 minutes de la résidence.\n\n\n",
   "isRecent": false,
   "isNewLodging": false,
   "candidacy": null,
@@ -175,8 +175,8 @@
     "label": "Collectif autre",
     "commercialLabel": "Chauffage collectif autre compris dans les charges"
    },
-   "hotWaterType": "COLLECTIVE",
-   "coldWaterType": "COLLECTIVE",
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
    "electricityType": "COLLECTIVE",
    "greenhouseGasCertificate": {
     "id": 8,
@@ -279,18 +279,18 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-23",
-  "endDateOfPublication": "2026-12-11",
+  "endDateOfPublication": "2026-12-08",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
-  "description": "\nRésidence RESID’ACTIF, située à proximité de la bibliothèque et de la Mairie de Fontaine. Les logements sont tous meublés et équipés.\n\nLa redevance inclut l'ensemble des charges (chauffage, électricité, eau, taxe ordures ménagères et entretien parties communes).\n\nInfrastructures à proximité (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : Bus lignes C6 – 19, Tram ligne A, Gare TER et Accès A480 à 5 minutes de la résidence.\n\n\n",
+  "description": "\nRésidence RESID’ACTIF, située à proximité de la bibliothèque et de la Mairie de Fontaine. Les logements sont tous meublés et équipés.\n\nLa redevance inclut les charges de chauffage, d'électricité, la taxe ordures ménagères et l'entretien parties communes mais l'eau est en individuel.\n\nInfrastructures à proximité (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : Bus lignes C6 – 19, Tram ligne A, Gare TER et Accès A480 à 5 minutes de la résidence.\n\n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 247.42,
-  "rentChargeAmount": 5.0,
+  "housingFeeBaseBound": 305.4,
+  "rentChargeAmount": 252.42,
   "rentParkingAmount": null,
   "compulsoryBenefitAmount": null,
   "securityDepositAmount": 305.0,
