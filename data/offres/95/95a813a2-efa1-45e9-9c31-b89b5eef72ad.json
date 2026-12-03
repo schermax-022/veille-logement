@@ -1,0 +1,267 @@
+{
+ "guid": "95a813a2-efa1-45e9-9c31-b89b5eef72ad",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-03T16:30:59+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-03T16:30:59+01:00",
+ "liste": {
+  "id": 56490,
+  "guid": "95a813a2-efa1-45e9-9c31-b89b5eef72ad",
+  "reference": "56490",
+  "residency": {
+   "id": 9275,
+   "guid": "b15e6af9-756c-497f-a89f-f6e0ed3175f4",
+   "reference": "9275",
+   "name": "LUMI",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 64302,
+   "guid": "9c49360a-c10b-4b06-983c-e2e7640f192f",
+   "reference": "64302",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 47.2,
+   "municipality": {
+    "id": 12529,
+    "postcode": "33800",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "description": "Nous vous proposons un appartement non meublé composé d'une cuisine équipée et aménagée ouverte sur séjour donnant sur une loggia de 9m², 1 chambre, salle d'eau avec WC. "
+  },
+  "availableAt": "2027-01-18",
+  "isLodgingFirstTimeAvailable": true,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 971.36,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-03",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c49360a-c10b-4b06-983c-e2e7640f192f/medium/44911ebc-a950-47f5-afb4-1976ec0ffd5f",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence LUMI se situe Quai de Brienne à proximité des commerces et services : transports en commun (lignes de bus 1,54, ARENA, TRAM C,D et  E), établissements secondaires et supérieures, supermarchés, cliniques... accès direct à la rocade et rive droite. \n\n\nNous vous proposons un appartement non meublé composé d'une cuisine équipée et aménagée ouverte sur séjour donnant sur une loggia de 9m², 1 chambre, salle d'eau avec WC. \n\n",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56490,
+  "guid": "95a813a2-efa1-45e9-9c31-b89b5eef72ad",
+  "reference": "56490",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c49360a-c10b-4b06-983c-e2e7640f192f/large/4c944195-8e63-4d0c-addc-498db980bc5b",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c49360a-c10b-4b06-983c-e2e7640f192f/large/1f5503fa-c3d8-4c3f-aabc-0f94c5e824f2",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c49360a-c10b-4b06-983c-e2e7640f192f/large/f6d219a9-7839-4f0d-9935-3553ec129b38",
+    "urlContentType": "image/png",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c49360a-c10b-4b06-983c-e2e7640f192f/large/df3fcade-ecee-4469-a748-e310f0ea4bc1",
+    "urlContentType": "image/png",
+    "ordering": 3,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 64302,
+   "guid": "9c49360a-c10b-4b06-983c-e2e7640f192f",
+   "reference": "64302",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 47.2,
+   "municipality": {
+    "id": 12529,
+    "postcode": "33800",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 8,
+    "ordering": 8,
+    "code": "5",
+    "label": "5"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 5,
+    "ordering": 5,
+    "code": "COU",
+    "label": "Collectif urbain",
+    "commercialLabel": "Chauffage collectif urbain compris dans les charges"
+   },
+   "hotWaterType": "COLLECTIVE",
+   "coldWaterType": "COLLECTIVE",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "PEX",
+     "label": "Parking extérieur"
+    }
+   ],
+   "isKitchenEquipped": true,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 4,
+     "ordering": 4,
+     "code": "LOG",
+     "label": "Loggia"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": 0
+  },
+  "residency": {
+   "id": 9275,
+   "guid": "b15e6af9-756c-497f-a89f-f6e0ed3175f4",
+   "reference": "9275",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2027-01-18",
+   "constructionYear": 2027,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-18",
+  "endDateOfPublication": "2027-01-18",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": true,
+  "description": "La résidence LUMI se situe Quai de Brienne à proximité des commerces et services : transports en commun (lignes de bus 1,54, ARENA, TRAM C,D et  E), établissements secondaires et supérieures, supermarchés, cliniques... accès direct à la rocade et rive droite. \n\n\nNous vous proposons un appartement non meublé composé d'une cuisine équipée et aménagée ouverte sur séjour donnant sur une loggia de 9m², 1 chambre, salle d'eau avec WC. \n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 811.76,
+  "rentChargeAmount": 151.6,
+  "rentParkingAmount": 8.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 811.76,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
