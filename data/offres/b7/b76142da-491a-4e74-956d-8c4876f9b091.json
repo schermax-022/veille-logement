@@ -1,0 +1,240 @@
+{
+ "guid": "b76142da-491a-4e74-956d-8c4876f9b091",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-04T17:30:55+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-04T17:30:55+01:00",
+ "liste": {
+  "id": 55625,
+  "guid": "b76142da-491a-4e74-956d-8c4876f9b091",
+  "reference": "55625",
+  "residency": {
+   "id": 8604,
+   "guid": "f88ed5b3-4a75-4ce5-8740-35c9a8aa76e0",
+   "reference": "8604",
+   "name": "1.9924",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63493,
+   "guid": "404175d7-351b-4364-8091-252e3cea152f",
+   "reference": "63493",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 1,
+    "ordering": 2,
+    "code": "M",
+    "label": "Maison"
+   },
+   "lodgingTypology": {
+    "id": 10,
+    "ordering": 9,
+    "code": "T5",
+    "label": "T5",
+    "commercialLabel": "T5"
+   },
+   "area": 92.44,
+   "municipality": {
+    "id": 35252,
+    "postcode": "95200",
+    "code": "95585",
+    "name": "Sarcelles"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-11-05",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1492.05,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-04",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/40/404175d7-351b-4364-8091-252e3cea152f/medium/015643af-436a-4704-89f2-9e9fa7630fec",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de Sarcelles, situé rue des Noyers, maison de type T5 d'une superficie de 92 m². Le logement bénéficie d'un chauffage individuel au gaz.\n\nVous profiterez d’un cadre de vie agréable, à proximité des commerces, des établissements scolaires, des équipements sportifs et des espaces verts. La résidence est implantée dans un quartier résidentiel offrant un accès facile aux commodités du quotidien et aux principaux axes de transport.\n\nLa gare de Garges-Sarcelles (RER D) est accessible en environ 10 à 15 minutes en bus, permettant de rejoindre rapidement Paris Gare du Nord, Châtelet-Les Halles et le centre de Paris. Le secteur bénéficie également de la proximité du tramway T5.\nPlusieurs lignes de bus desservent le quartier et facilitent les déplacements vers les communes voisines.\n\nLa résidence bénéficie également d’un accès rapide à la Francilienne (A104) ainsi qu’à l’autoroute A1, accessibles en environ 10 à 15 minutes en voiture, facilitant les déplacements vers Paris, l’aéroport Paris-Charles-de-Gaulle et l’ensemble de l’Île-de-France.\n\nLogement disponible de suite (sous toutes réserves).",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 55625,
+  "guid": "b76142da-491a-4e74-956d-8c4876f9b091",
+  "reference": "55625",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/40/404175d7-351b-4364-8091-252e3cea152f/large/dac219f5-b58c-4f5c-95ac-095eac013dea",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63493,
+   "guid": "404175d7-351b-4364-8091-252e3cea152f",
+   "reference": "63493",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 1,
+    "ordering": 2,
+    "code": "M",
+    "label": "Maison"
+   },
+   "lodgingTypology": {
+    "id": 10,
+    "ordering": 9,
+    "code": "T5",
+    "label": "T5",
+    "commercialLabel": "T5"
+   },
+   "area": 92.44,
+   "municipality": {
+    "id": 35252,
+    "postcode": "95200",
+    "code": "95585",
+    "name": "Sarcelles"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 3,
+    "ordering": 3,
+    "code": "0",
+    "label": "0"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 8604,
+   "guid": "f88ed5b3-4a75-4ce5-8740-35c9a8aa76e0",
+   "reference": "8604",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2022-06-29",
+   "constructionYear": 2022,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-11-05",
+  "endDateOfPublication": "2026-12-23",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Dans la commune de Sarcelles, situé rue des Noyers, maison de type T5 d'une superficie de 92 m². Le logement bénéficie d'un chauffage individuel au gaz.\n\nVous profiterez d’un cadre de vie agréable, à proximité des commerces, des établissements scolaires, des équipements sportifs et des espaces verts. La résidence est implantée dans un quartier résidentiel offrant un accès facile aux commodités du quotidien et aux principaux axes de transport.\n\nLa gare de Garges-Sarcelles (RER D) est accessible en environ 10 à 15 minutes en bus, permettant de rejoindre rapidement Paris Gare du Nord, Châtelet-Les Halles et le centre de Paris. Le secteur bénéficie également de la proximité du tramway T5.\nPlusieurs lignes de bus desservent le quartier et facilitent les déplacements vers les communes voisines.\n\nLa résidence bénéficie également d’un accès rapide à la Francilienne (A104) ainsi qu’à l’autoroute A1, accessibles en environ 10 à 15 minutes en voiture, facilitant les déplacements vers Paris, l’aéroport Paris-Charles-de-Gaulle et l’ensemble de l’Île-de-France.\n\nLogement disponible de suite (sous toutes réserves).",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 1365.92,
+  "rentChargeAmount": 126.13,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1365.92,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
