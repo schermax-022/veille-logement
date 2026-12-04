@@ -1,0 +1,246 @@
+{
+ "guid": "0fed60b4-0b46-4f67-b3ab-7c94ae261819",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-04T10:31:01+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-04T10:31:01+01:00",
+ "liste": {
+  "id": 56497,
+  "guid": "0fed60b4-0b46-4f67-b3ab-7c94ae261819",
+  "reference": "56497",
+  "residency": {
+   "id": 7385,
+   "guid": "fad8b6a5-a0c7-4b0d-9728-3963dffc05fc",
+   "reference": "7385",
+   "name": "2303",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 64309,
+   "guid": "7238d059-56ed-4443-b589-0f20f06ce384",
+   "reference": "64309",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 24.78,
+   "municipality": {
+    "id": 30427,
+    "postcode": "77170",
+    "code": "77053",
+    "name": "Brie-Comte-Robert"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-10-22",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 499.05,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-04",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/72/7238d059-56ed-4443-b589-0f20f06ce384/medium/40b29c16-f2ac-4ad5-bc78-6d12fb1b6bb4",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La commune de Brie-Comte-Robert bénéficie de commerces et de services de proximité, de parcs, un accès aux établissements scolaires, à la culture, à divers sports et loisirs. La ville est pourvue d'un réseau de bus et un accès aux axes routiers N104 et N19. Accédez également au RER D par la commune de Combs la Ville - Quincy.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56497,
+  "guid": "0fed60b4-0b46-4f67-b3ab-7c94ae261819",
+  "reference": "56497",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/72/7238d059-56ed-4443-b589-0f20f06ce384/large/cd5f61f5-fc1c-4ef0-9435-7e28dce2f28e",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/72/7238d059-56ed-4443-b589-0f20f06ce384/large/53d3197f-174e-498c-82a0-5465387e151f",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 64309,
+   "guid": "7238d059-56ed-4443-b589-0f20f06ce384",
+   "reference": "64309",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 24.78,
+   "municipality": {
+    "id": 30427,
+    "postcode": "77170",
+    "code": "77053",
+    "name": "Brie-Comte-Robert"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 7385,
+   "guid": "fad8b6a5-a0c7-4b0d-9728-3963dffc05fc",
+   "reference": "7385",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2024-10-14",
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-10-22",
+  "endDateOfPublication": "2026-12-08",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "La commune de Brie-Comte-Robert bénéficie de commerces et de services de proximité, de parcs, un accès aux établissements scolaires, à la culture, à divers sports et loisirs. La ville est pourvue d'un réseau de bus et un accès aux axes routiers N104 et N19. Accédez également au RER D par la commune de Combs la Ville - Quincy.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 351.63,
+  "rentChargeAmount": 103.38,
+  "rentParkingAmount": 44.04,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 351.63,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
