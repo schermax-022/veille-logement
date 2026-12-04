@@ -1,0 +1,303 @@
+{
+ "guid": "ecc2e659-2b52-4350-af8c-8e0a10b4469b",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-04T12:15:45+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-04T12:15:45+01:00",
+ "liste": {
+  "id": 56554,
+  "guid": "ecc2e659-2b52-4350-af8c-8e0a10b4469b",
+  "reference": "56554",
+  "residency": {
+   "id": 1405,
+   "guid": "0ae0f348-e3c9-4ea8-9e1d-00215a42fedb",
+   "reference": "1405",
+   "name": "LIONEL LHOMME",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 64364,
+   "guid": "884d732d-50bd-46bf-bb79-9c279ca8666f",
+   "reference": "64364",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 20.08,
+   "municipality": {
+    "id": 12902,
+    "postcode": "33160",
+    "code": "33449",
+    "name": "Saint-Médard-en-Jalles"
+   },
+   "description": "Nous vous proposons un appartement meublé composé d'une pièce de vie (kitchenette, salle d'eau avec WC, lit, bureau...)\n\nPhotos non contractuelles."
+  },
+  "availableAt": "2026-12-15",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 543.07,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-04",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/88/884d732d-50bd-46bf-bb79-9c279ca8666f/medium/5cff6588-7173-4226-b044-f26a34438caa",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "\nLa résidence Lionel L'HOMME se situe rue Frédéric Delmestre au cœur du centre-ville, à proximité des commerces et services : transports en commun (lignes de bus 37,84,71, 39, G...) supermarchés, établissements scolaires, restaurants, boulangerie, cabinets médicaux, accès à la départementale desservant le Bassin d'Arcachon et Bordeaux. \n\nNous vous proposons un appartement meublé composé d'une pièce de vie (kitchenette, salle d'eau avec WC, lit, bureau...)\n\nPhotos non contractuelles.\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56554,
+  "guid": "ecc2e659-2b52-4350-af8c-8e0a10b4469b",
+  "reference": "56554",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/88/884d732d-50bd-46bf-bb79-9c279ca8666f/large/8f28b0f0-ab03-4e4c-99cc-fa293d94d832",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/88/884d732d-50bd-46bf-bb79-9c279ca8666f/large/ee537bb6-7795-460b-a1ef-9adceefec66f",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/88/884d732d-50bd-46bf-bb79-9c279ca8666f/large/5de5ff16-65b1-45e5-a31f-beb4f0c03d4d",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/88/884d732d-50bd-46bf-bb79-9c279ca8666f/large/396574b0-1b8f-4d52-9606-dc1e6e930ebc",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 64364,
+   "guid": "884d732d-50bd-46bf-bb79-9c279ca8666f",
+   "reference": "64364",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 20.08,
+   "municipality": {
+    "id": 12902,
+    "postcode": "33160",
+    "code": "33449",
+    "name": "Saint-Médard-en-Jalles"
+   },
+   "isFurnished": true,
+   "prmMode": null,
+   "floor": {
+    "id": 6,
+    "ordering": 6,
+    "code": "3",
+    "label": "3"
+   },
+   "kitchenType": "INDIVIDUAL",
+   "toiletType": "INDIVIDUAL",
+   "bathroomType": "INDIVIDUAL",
+   "heatingMode": {
+    "id": 11,
+    "ordering": 11,
+    "code": "NXX",
+    "label": "Non communiqué",
+    "commercialLabel": "Mode de chauffage non communiqué"
+   },
+   "hotWaterType": "COLLECTIVE",
+   "coldWaterType": "COLLECTIVE",
+   "electricityType": "COLLECTIVE",
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 0
+  },
+  "residency": {
+   "id": 1405,
+   "guid": "0ae0f348-e3c9-4ea8-9e1d-00215a42fedb",
+   "reference": "1405",
+   "livingRules": "Un règlement intérieur permet d'assurer les meilleures conditions de vie personnelle et collective et de garantir le bon fonctionnement de la résidence.\n\nLes animaux ne sont pas admis.",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 5,
+     "ordering": 6,
+     "code": "WFI",
+     "label": "Wifi",
+     "isIncluded": true
+    },
+    {
+     "id": 8,
+     "ordering": 9,
+     "code": "VEL",
+     "label": "Garage à vélo",
+     "isIncluded": true
+    },
+    {
+     "id": 9,
+     "ordering": 10,
+     "code": "LAV",
+     "label": "Laverie",
+     "isIncluded": true
+    },
+    {
+     "id": 10,
+     "ordering": 11,
+     "code": "COM",
+     "label": "Salle de vie commune",
+     "isIncluded": true
+    },
+    {
+     "id": 17,
+     "ordering": 18,
+     "code": "JRD",
+     "label": "Espace vert",
+     "isIncluded": true
+    },
+    {
+     "id": 18,
+     "ordering": 19,
+     "code": "SEC",
+     "label": "Accès sécurisé",
+     "isIncluded": true
+    },
+    {
+     "id": 19,
+     "ordering": 20,
+     "code": "SOC",
+     "label": "Référent social",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-15",
+  "endDateOfPublication": "2026-12-08",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "\nLa résidence Lionel L'HOMME se situe rue Frédéric Delmestre au cœur du centre-ville, à proximité des commerces et services : transports en commun (lignes de bus 37,84,71, 39, G...) supermarchés, établissements scolaires, restaurants, boulangerie, cabinets médicaux, accès à la départementale desservant le Bassin d'Arcachon et Bordeaux. \n\nNous vous proposons un appartement meublé composé d'une pièce de vie (kitchenette, salle d'eau avec WC, lit, bureau...)\n\nPhotos non contractuelles.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 543.07,
+  "rentChargeAmount": null,
+  "rentParkingAmount": null,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 543.07,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
