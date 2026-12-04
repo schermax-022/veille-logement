@@ -1,17 +1,17 @@
 {
  "guid": "469af281-27d0-4be7-8016-c225ca1398a0",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-17T08:45:41+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-24T23:45:51+01:00",
- "absente_depuis": "2026-11-25T00:01:07+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-25T00:01:07+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-17T08:45:41+01:00",
+ "fiche_recuperee_le": "2026-12-04T14:01:13+01:00",
  "liste": {
   "id": 54776,
   "guid": "469af281-27d0-4be7-8016-c225ca1398a0",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-17",
+  "startDateOfPublication": "2026-12-04",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/be/bec286f5-f305-4691-b03b-2c07c324c62a/medium/b11ebb53-a3f4-4e13-96c3-68dd5fa3c725",
@@ -83,7 +83,7 @@
     "dimension": "MEDIUM"
    }
   ],
-  "description": "Résidence PHILOME MAGNIN située  Route de Vienne 69007 LYON\nIdéalement située à Lyon 7ème. Quartier Garibaldi-Berthelot\nCommerces, supermarché, Parcs et établissements scolaires à proximité.\nTransports en commun: Tramway T2 station \"Garibaldi-Berthelot\" et Ligne C12 et 35 arrêt \"Route de Vienne\".\n\nAppartement meublé et équipé, situé au 2ème étage avec ascenseur.\nLogement disponible à partir du 30/11/26 (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de Chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n\n",
+  "description": "Résidence PHILOME MAGNIN située  Route de Vienne 69007 LYON\nIdéalement située à Lyon 7ème. Quartier Garibaldi-Berthelot\nCommerces, supermarché, Parcs et établissements scolaires à proximité.\nTransports en commun: Tramway T2 station \"Garibaldi-Berthelot\" et Ligne C12 et 35 arrêt \"Route de Vienne\".\n\nAppartement meublé et équipé, situé au 2ème étage avec ascenseur.\nLogement disponible immédiatement  (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de Chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n\n",
   "isRecent": false,
   "isNewLodging": false,
   "candidacy": null,
@@ -237,10 +237,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-30",
-  "endDateOfPublication": "2026-11-24",
+  "endDateOfPublication": "2026-12-11",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "Résidence PHILOME MAGNIN située  Route de Vienne 69007 LYON\nIdéalement située à Lyon 7ème. Quartier Garibaldi-Berthelot\nCommerces, supermarché, Parcs et établissements scolaires à proximité.\nTransports en commun: Tramway T2 station \"Garibaldi-Berthelot\" et Ligne C12 et 35 arrêt \"Route de Vienne\".\n\nAppartement meublé et équipé, situé au 2ème étage avec ascenseur.\nLogement disponible à partir du 30/11/26 (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de Chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n\n",
+  "description": "Résidence PHILOME MAGNIN située  Route de Vienne 69007 LYON\nIdéalement située à Lyon 7ème. Quartier Garibaldi-Berthelot\nCommerces, supermarché, Parcs et établissements scolaires à proximité.\nTransports en commun: Tramway T2 station \"Garibaldi-Berthelot\" et Ligne C12 et 35 arrêt \"Route de Vienne\".\n\nAppartement meublé et équipé, situé au 2ème étage avec ascenseur.\nLogement disponible immédiatement  (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de Chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -256,20 +256,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": null,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
