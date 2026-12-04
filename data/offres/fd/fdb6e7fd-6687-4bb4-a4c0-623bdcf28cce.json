@@ -1,0 +1,248 @@
+{
+ "guid": "fdb6e7fd-6687-4bb4-a4c0-623bdcf28cce",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-04T18:15:44+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-04T18:15:44+01:00",
+ "liste": {
+  "id": 56694,
+  "guid": "fdb6e7fd-6687-4bb4-a4c0-623bdcf28cce",
+  "reference": "56694",
+  "residency": {
+   "id": 6246,
+   "guid": "cbd28469-670b-4c5b-8ac2-52966bdf6d5e",
+   "reference": "6246",
+   "name": "REZE ROUSSEAU RS",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 41740,
+   "guid": "089003d4-7209-4058-a9cb-0a4e09b4b830",
+   "reference": "41740",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 22.34,
+   "municipality": {
+    "id": 16556,
+    "postcode": "44400",
+    "code": "44143",
+    "name": "Rezé"
+   },
+   "description": null
+  },
+  "availableAt": "2026-12-21",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 562.04,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-04",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/08/089003d4-7209-4058-a9cb-0a4e09b4b830/medium/7a18f709-6de2-466c-a545-b55d9cbf1989",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Quartier de Pont Rousseau, résidence sociale comprenant 46 logements du T1 au T2 meublés et équipés.\nA proximité immédiate de la Gare Ter et du Tramway Ligne 2.\nAu rez-de-chaussée, une salle commune de 50 m²\nCette résidence sociale accueillera des familles monoparentales, des personnes seules isolées et des couples\nLes résidents bénéficieront d’un accompagnement social assuré par une équipe de professionnels \nLogement T1 de 22.24 m², meublé et équipé, disponible le 21/12/2026\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56694,
+  "guid": "fdb6e7fd-6687-4bb4-a4c0-623bdcf28cce",
+  "reference": "56694",
+  "offerNumber": 2,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/08/089003d4-7209-4058-a9cb-0a4e09b4b830/large/138d9e9b-cc1d-48a6-86b6-48f77990ef37",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 41740,
+   "guid": "089003d4-7209-4058-a9cb-0a4e09b4b830",
+   "reference": "41740",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 22.34,
+   "municipality": {
+    "id": 16556,
+    "postcode": "44400",
+    "code": "44143",
+    "name": "Rezé"
+   },
+   "isFurnished": true,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "UNKNOWN",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 6246,
+   "guid": "cbd28469-670b-4c5b-8ac2-52966bdf6d5e",
+   "reference": "6246",
+   "livingRules": null,
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-21",
+  "endDateOfPublication": "2026-12-10",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Quartier de Pont Rousseau, résidence sociale comprenant 46 logements du T1 au T2 meublés et équipés.\nA proximité immédiate de la Gare Ter et du Tramway Ligne 2.\nAu rez-de-chaussée, une salle commune de 50 m²\nCette résidence sociale accueillera des familles monoparentales, des personnes seules isolées et des couples\nLes résidents bénéficieront d’un accompagnement social assuré par une équipe de professionnels \nLogement T1 de 22.24 m², meublé et équipé, disponible le 21/12/2026\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 562.04,
+  "rentChargeAmount": 0.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 562.04,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
