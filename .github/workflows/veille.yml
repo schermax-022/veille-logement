@@ -122,4 +122,13 @@ jobs:
           gh release view donnees >/dev/null 2>&1 || \
             gh release create donnees --title "Données de la veille" \
               --notes "Fichiers Excel des offres (Action Logement, In'li, CDC Habitat), mis à jour automatiquement à chaque changement."
-          gh release upload donnees export/*.xlsx --clobber
+          # GitHub renvoie parfois une erreur passagère (502) : on réessaie,
+          # puis on abandonne sans faire échouer la veille (le prochain
+          # passage republiera les fichiers).
+          for i in 1 2 3; do
+            if gh release upload donnees export/*.xlsx --clobber; then
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::Publication des fichiers Excel impossible pour l'instant (erreur GitHub), nouvel essai au prochain passage."
