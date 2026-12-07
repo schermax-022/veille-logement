@@ -1,17 +1,17 @@
 {
  "guid": "e26ed424-a1d0-45c9-94bd-d32480dcd112",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-27T09:15:43+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-06T23:45:44+01:00",
- "absente_depuis": "2026-12-07T00:01:05+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-07T00:01:05+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-27T09:15:43+01:00",
+ "fiche_recuperee_le": "2026-12-07T09:15:55+01:00",
  "liste": {
   "id": 55770,
   "guid": "e26ed424-a1d0-45c9-94bd-d32480dcd112",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-27",
+  "startDateOfPublication": "2026-12-07",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/18/18943b34-c863-4e64-941b-f641213a33cf/medium/d2be4388-c78c-429b-877b-6689ba7d7120",
@@ -266,7 +266,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-26",
-  "endDateOfPublication": "2026-12-06",
+  "endDateOfPublication": "2026-12-08",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence Les Quatre Vents se trouve à seulement 25 km de Lyon et 70 km de Grenoble. Elle est idéalement située à 15 minutes du bassin d’emploi dynamique de Saint-Quentin-Fallavier, ainsi que des principaux services de proximité. Tous les logements sont entièrement meublés et équipés pour offrir un confort optimal. \n\nLa redevance inclut l'ensemble des charges (chauffage, électricité, eau, taxe ordures ménagères et entretien parties communes).​  \n\nInfrastructures à proximités (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : ligne de bus : CAPI-RUBAN, Transisère, Gare TER à 5 minutes en voiture et axe autoroutier A43 facile d’accès. \n\nLa résidence Les Quatre Vents se trouve à seulement 25 km de Lyon et 70 km de Grenoble. Elle est idéalement située à 15 minutes du bassin d’emploi dynamique de Saint-Quentin-Fallavier, ainsi que des principaux services de proximité. Tous les logements sont entièrement meublés et équipés pour offrir un confort optimal.\nLa redevance inclut l'ensemble des charges (chauffage, électricité, eau, taxe ordures ménagères et entretien parties communes).\nInfrastructures à proximité (écoles, commerces, boulangerie, etc.) et transports en communs accessibles : ligne de bus : CAPI-RUBAN, Transisère, Gare à 5 minutes en voiture et axe autoroutier A43 facile d’accès.\n\n\n",
@@ -285,20 +285,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
