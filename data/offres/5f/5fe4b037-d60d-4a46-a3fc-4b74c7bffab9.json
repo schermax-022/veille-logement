@@ -1,17 +1,17 @@
 {
  "guid": "5fe4b037-d60d-4a46-a3fc-4b74c7bffab9",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-04T16:29:57+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-12T23:49:43+01:00",
- "absente_depuis": "2026-11-13T00:00:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-13T00:00:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-04T16:29:57+01:00",
+ "fiche_recuperee_le": "2026-12-07T15:45:51+01:00",
  "liste": {
   "id": 53905,
   "guid": "5fe4b037-d60d-4a46-a3fc-4b74c7bffab9",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-04",
+  "startDateOfPublication": "2026-12-07",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/51/51d489bf-7064-4545-96eb-71424dc39efc/medium/132ef07d-595e-42ae-a203-f20ae88401ac",
@@ -243,13 +243,15 @@
      "isIncluded": true
     }
    ],
-   "requiredWarrantyTypes": [],
+   "requiredWarrantyTypes": [
+    "LEGAL_ENTITY"
+   ],
    "deliveredAt": null,
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-02",
-  "endDateOfPublication": "2026-11-12",
+  "endDateOfPublication": "2027-01-06",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence sociale jeunes actifs située Cours Edouard Vaillant est à proximité des transports en commun (ligne C, Bus 7), des commerces et service :  médecins, pharmacies, boulangeries, supermarchés...\nPrésence d'une laverie et d'un local à vélos.\nElle donne droit aux APL - Pas de frais d'agence\n\nNous vous proposons un studio meublé et équipé composé d'un séjour, coin cuisine avec kitchenette, lit, bureau, chaise, salle de bain privative avec WC.\n\n",
@@ -268,20 +270,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
