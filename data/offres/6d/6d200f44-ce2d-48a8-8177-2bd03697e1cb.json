@@ -1,17 +1,17 @@
 {
  "guid": "6d200f44-ce2d-48a8-8177-2bd03697e1cb",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-05T15:37:10+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-14T23:45:44+01:00",
- "absente_depuis": "2026-11-15T00:01:03+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-15T00:01:03+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-05T15:37:10+01:00",
+ "fiche_recuperee_le": "2026-12-07T15:30:57+01:00",
  "liste": {
   "id": 54013,
   "guid": "6d200f44-ce2d-48a8-8177-2bd03697e1cb",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-05",
+  "startDateOfPublication": "2026-12-07",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/be/be198c30-8b38-44e8-89e3-bcb51d847957/medium/bb098347-1c44-4a86-8b58-64a9f680afc4",
@@ -238,7 +238,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-15",
-  "endDateOfPublication": "2026-11-14",
+  "endDateOfPublication": "2027-01-06",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "La résidence sociale ARAGO située rue du Romarin à Pessac est à proximité des transports en commun (tramway ligne B, Bus ligne 34), supermarchés, boulangeries, médecins, pharmacies. \n\n\nNous vous proposons un appartement meublé composé d'une pièce de vie équipée (kitchenette, cadre de lit, bureau...)\n\nPhotos non contractuelles\n\nPAS DE FRAIS D'AGENCE - PAS DE FRAIS DE DOSSIER.\nLogement ouvrant le droit aux APL.\n\n\n",
@@ -266,8 +266,8 @@
     "type": "INTEGER_INTERVAL",
     "group": "AGE",
     "boolValue": null,
-    "intStartValue": null,
-    "intEndValue": 29,
+    "intStartValue": 18,
+    "intEndValue": 30,
     "listValues": []
    }
   ],

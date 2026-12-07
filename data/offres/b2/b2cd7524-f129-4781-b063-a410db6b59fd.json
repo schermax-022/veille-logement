@@ -1,17 +1,17 @@
 {
  "guid": "b2cd7524-f129-4781-b063-a410db6b59fd",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-02T17:40:30+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-21T23:45:46+01:00",
- "absente_depuis": "2026-11-22T00:00:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-22T00:00:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-02T17:40:30+01:00",
+ "fiche_recuperee_le": "2026-12-07T15:30:57+01:00",
  "liste": {
   "id": 53588,
   "guid": "b2cd7524-f129-4781-b063-a410db6b59fd",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-02",
+  "startDateOfPublication": "2026-12-07",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/ef/efd9f067-9d7b-4b09-a910-332d8c7f88b5/medium/6a5e7385-e011-478d-afc8-3c2e84302b45",
@@ -246,7 +246,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-07",
-  "endDateOfPublication": "2026-11-21",
+  "endDateOfPublication": "2027-01-06",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence sociale ARAGO située rue du Romarin à Pessac est à proximité des transports en commun (tramway ligne B, Bus ligne 34), supermarchés, boulangeries, médecins, pharmacies. \n\nNous vous proposons un appartement équipé composé d'un lit simple pour une personne, d'un bureau, d'une chaise, d'une kitchenette (frigo, plaques de cuisson) et d'une salle de bain privative.\n\nQue vous soyez étudiant(e) avec un emploi, alternant(e), en CDD, CDI, ou intérimaire ce logement est  idéal pour vous.\n\nPAS DE FRAIS D'AGENCE - PAS DE FRAIS DE DOSSIER.\n\n Logement ouvrant le droit aux APL.\n\n",
@@ -274,8 +274,8 @@
     "type": "INTEGER_INTERVAL",
     "group": "AGE",
     "boolValue": null,
-    "intStartValue": null,
-    "intEndValue": 29,
+    "intStartValue": 18,
+    "intEndValue": 30,
     "listValues": []
    }
   ],
