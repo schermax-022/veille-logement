@@ -1,17 +1,17 @@
 {
  "guid": "96bbf044-770a-4e2d-be6c-8a364f55267f",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-24T13:30:53+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-04T23:45:45+01:00",
- "absente_depuis": "2026-12-05T00:01:09+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-05T00:01:09+01:00",
- "remises_en_ligne": 1,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 2,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-03T09:15:43+01:00",
+ "fiche_recuperee_le": "2026-12-07T09:45:45+01:00",
  "liste": {
   "id": 55458,
   "guid": "96bbf044-770a-4e2d-be6c-8a364f55267f",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-12-03",
+  "startDateOfPublication": "2026-12-07",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/25/256d9d6e-780d-4ecb-8fca-c931c1d56140/medium/4e04e237-58e4-46cb-8e08-0f0a828f8a69",
@@ -237,7 +237,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-11",
-  "endDateOfPublication": "2026-12-04",
+  "endDateOfPublication": "2026-12-08",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Résidence  Edouard VAILLANT située rue Edouard VAILLANT 69100 VILLEURBANNE.\nIdéalement située à Villeurbanne, Secteur Charpennes.\nCommerces, supermarché et établissements scolaires à proximité.\nTransports en commun: Ligne C17 et 69 et métro A station: \"Charpennes\".\n\nAppartement meublé et équipé, situé au 2ème étage avec ascenseur.\nLogement disponible courant Décembre 2026 (sous réserve de travaux) pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\nLa date limite de dépôt de candidature n’est pas contractuelle.\n",
@@ -256,20 +256,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": null,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
