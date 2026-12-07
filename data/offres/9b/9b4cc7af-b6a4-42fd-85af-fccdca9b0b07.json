@@ -1,0 +1,257 @@
+{
+ "guid": "9b4cc7af-b6a4-42fd-85af-fccdca9b0b07",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-07T10:45:46+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-07T10:45:46+01:00",
+ "liste": {
+  "id": 56802,
+  "guid": "9b4cc7af-b6a4-42fd-85af-fccdca9b0b07",
+  "reference": "56802",
+  "residency": {
+   "id": 4174,
+   "guid": "c263dfb6-c0e5-4637-a129-c3cd19d2694c",
+   "reference": "4174",
+   "name": "GRENOBLE - MARCELINE DESBORDES",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 64615,
+   "guid": "222b4f97-d45d-42e5-861e-b84f27df42e2",
+   "reference": "64615",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 66.5,
+   "municipality": {
+    "id": 14371,
+    "postcode": "38000",
+    "code": "38185",
+    "name": "Grenoble"
+   },
+   "description": "Un appartement de type 3 comprenant : une entrée avec placard, un séjour cuisine équipée, deux chambres avec placard, une salle de bains, un wc séparé, un balcon."
+  },
+  "availableAt": "2027-01-10",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 916.89,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-07",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/22/222b4f97-d45d-42e5-861e-b84f27df42e2/medium/517b8f2a-a760-4bd1-bde0-bbc454efba6b",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "RUE MARCELINE DESBORDES - GRENOBLE\nLogement disponible le 10/01/2027 (sous réserve de travaux éventuels).\n\nCette résidence est située proche du centre-ville.\nAppartement au 6iem étage - balcon - avec ascenseur - Chauffage : collectif urbain.\nInfrastructures à proximités (crèche, école, commerces etc.) et transports en commun accessibles : Bus : ligne C4, ligne C5, tram A, Tram B, Gare à 13min, Axes routiers D269A, D269E faciles d'accès.\n\nPas de frais d’agence - Dépôt de garantie égal à un mois de loyer hors charges.\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56802,
+  "guid": "9b4cc7af-b6a4-42fd-85af-fccdca9b0b07",
+  "reference": "56802",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/22/222b4f97-d45d-42e5-861e-b84f27df42e2/large/2bc919b4-7eef-42a4-a247-fb9060ffc282",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 64615,
+   "guid": "222b4f97-d45d-42e5-861e-b84f27df42e2",
+   "reference": "64615",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 66.5,
+   "municipality": {
+    "id": 14371,
+    "postcode": "38000",
+    "code": "38185",
+    "name": "Grenoble"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 9,
+    "ordering": 9,
+    "code": "6",
+    "label": "6"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 5,
+    "ordering": 5,
+    "code": "COU",
+    "label": "Collectif urbain",
+    "commercialLabel": "Chauffage collectif urbain compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "energyPerformanceCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "PCO",
+     "label": "Parking sous-terrain"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 4174,
+   "guid": "c263dfb6-c0e5-4637-a129-c3cd19d2694c",
+   "reference": "4174",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 17,
+     "ordering": 18,
+     "code": "JRD",
+     "label": "Espace vert",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-10",
+  "endDateOfPublication": "2027-01-05",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "RUE MARCELINE DESBORDES - GRENOBLE\nLogement disponible le 10/01/2027 (sous réserve de travaux éventuels).\n\nCette résidence est située proche du centre-ville.\nAppartement au 6iem étage - balcon - avec ascenseur - Chauffage : collectif urbain.\nInfrastructures à proximités (crèche, école, commerces etc.) et transports en commun accessibles : Bus : ligne C4, ligne C5, tram A, Tram B, Gare à 13min, Axes routiers D269A, D269E faciles d'accès.\n\nPas de frais d’agence - Dépôt de garantie égal à un mois de loyer hors charges.\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 756.89,
+  "rentChargeAmount": 160.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 756.89,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
