@@ -1,0 +1,248 @@
+{
+ "guid": "28aed6ad-cd52-40f6-a692-96f2524c64b3",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-07T15:15:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-07T15:15:49+01:00",
+ "liste": {
+  "id": 56719,
+  "guid": "28aed6ad-cd52-40f6-a692-96f2524c64b3",
+  "reference": "56719",
+  "residency": {
+   "id": 9304,
+   "guid": "4f96a64a-957f-48ba-ae82-e7111726e6f0",
+   "reference": "9304",
+   "name": "JADE",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 64499,
+   "guid": "01cd0e70-8995-457d-bd74-1bd0a0aa00de",
+   "reference": "64499",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 45.05,
+   "municipality": {
+    "id": 11559,
+    "postcode": "31700",
+    "code": "31150",
+    "name": "Cornebarrieu"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-02-23",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 650.95,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-07",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/01/01cd0e70-8995-457d-bd74-1bd0a0aa00de/medium/f9e973da-6c15-441e-95f7-02296d68dd7c",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Programme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC collectif Air – Eau.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n\n\n\n",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56719,
+  "guid": "28aed6ad-cd52-40f6-a692-96f2524c64b3",
+  "reference": "56719",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/01/01cd0e70-8995-457d-bd74-1bd0a0aa00de/large/d53c5b28-a48d-40ba-b4c8-2c4f7ed47733",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/01/01cd0e70-8995-457d-bd74-1bd0a0aa00de/large/fa2fdbec-0c15-4134-8bad-dcb4edcc0c77",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 64499,
+   "guid": "01cd0e70-8995-457d-bd74-1bd0a0aa00de",
+   "reference": "64499",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 45.05,
+   "municipality": {
+    "id": 11559,
+    "postcode": "31700",
+    "code": "31150",
+    "name": "Cornebarrieu"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 8,
+    "ordering": 8,
+    "code": "IPE",
+    "label": "Individuel pompe à chaleur",
+    "commercialLabel": "Pompe à chaleur électrique individuelle non comprise dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 1
+  },
+  "residency": {
+   "id": 9304,
+   "guid": "4f96a64a-957f-48ba-ae82-e7111726e6f0",
+   "reference": "9304",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2027-02-23",
+   "constructionYear": 2027,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-02-23",
+  "endDateOfPublication": "2026-12-26",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Programme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC collectif Air – Eau.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n\n\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 592.08,
+  "rentChargeAmount": 58.87,
+  "rentParkingAmount": null,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 592.08,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}

@@ -1,0 +1,248 @@
+{
+ "guid": "c20db7d1-13c1-4e03-9571-425344754936",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-07T15:15:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-07T15:15:49+01:00",
+ "liste": {
+  "id": 56087,
+  "guid": "c20db7d1-13c1-4e03-9571-425344754936",
+  "reference": "56087",
+  "residency": {
+   "id": 9205,
+   "guid": "33496192-86c8-4b73-aff4-7c71539fdfdb",
+   "reference": "9205",
+   "name": " MARQUISAT 29 ",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 63948,
+   "guid": "174836b2-cce1-4001-84c8-669b4db2fff0",
+   "reference": "63948",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 73.0,
+   "municipality": {
+    "id": 30170,
+    "postcode": "76000",
+    "code": "76540",
+    "name": "Rouen"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-08-10",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 875.05,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 60.0,
+  "startDateOfPublication": "2026-12-07",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/17/174836b2-cce1-4001-84c8-669b4db2fff0/medium/a198d756-8b9b-47a1-bb62-eb8da6ed51cb",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence Le Marquisat, située au 29 rue Marquis à Rouen, se trouve dans un environnement urbain pratique et bien desservi. Elle bénéficie de la proximité d’un réseau de transports en commun complet (métro, TEOR et bus) permettant de rejoindre facilement le centre-ville et les différents quartiers de la métropole. \nÀ quelques minutes à pied, les habitants disposent de nombreux commerces de proximité (boulangerie, pharmacie, services du quotidien) ainsi que d’un supermarché Intermarché accessible rapidement, facilitant la vie courante. \nL’ensemble offre ainsi un cadre de vie fonctionnel, avec un bon équilibre entre calme résidentiel et accès direct aux commodités essentielles.\n\nNous vous proposons un T3 de 73m² au 1er étage sans ascenseur.\nPossibilité de louer une place de stationnement, selon disponibilité: en extérieur au prix de 25€ / mois ou en sous-sol à 45€ / mois.\nLa cuisine est partiellement aménagée, avec meubles bas et plaques vitrocéramiques.\n\nLogement disponible.\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": true,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 56087,
+  "guid": "c20db7d1-13c1-4e03-9571-425344754936",
+  "reference": "56087",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/17/174836b2-cce1-4001-84c8-669b4db2fff0/large/317ded99-4743-42b7-b6b2-7a1310c6e8d6",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 63948,
+   "guid": "174836b2-cce1-4001-84c8-669b4db2fff0",
+   "reference": "63948",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 73.0,
+   "municipality": {
+    "id": 30170,
+    "postcode": "76000",
+    "code": "76540",
+    "name": "Rouen"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 3,
+    "ordering": 3,
+    "code": "NA",
+    "label": "Accessible mais non adapté PMR"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": false,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 9205,
+   "guid": "33496192-86c8-4b73-aff4-7c71539fdfdb",
+   "reference": "9205",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "1989-01-01",
+   "constructionYear": 1989,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-08-10",
+  "endDateOfPublication": "2026-12-21",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "La résidence Le Marquisat, située au 29 rue Marquis à Rouen, se trouve dans un environnement urbain pratique et bien desservi. Elle bénéficie de la proximité d’un réseau de transports en commun complet (métro, TEOR et bus) permettant de rejoindre facilement le centre-ville et les différents quartiers de la métropole. \nÀ quelques minutes à pied, les habitants disposent de nombreux commerces de proximité (boulangerie, pharmacie, services du quotidien) ainsi que d’un supermarché Intermarché accessible rapidement, facilitant la vie courante. \nL’ensemble offre ainsi un cadre de vie fonctionnel, avec un bon équilibre entre calme résidentiel et accès direct aux commodités essentielles.\n\nNous vous proposons un T3 de 73m² au 1er étage sans ascenseur.\nPossibilité de louer une place de stationnement, selon disponibilité: en extérieur au prix de 25€ / mois ou en sous-sol à 45€ / mois.\nLa cuisine est partiellement aménagée, avec meubles bas et plaques vitrocéramiques.\n\nLogement disponible.\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 705.05,
+  "rentChargeAmount": 110.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 705.05,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 60.0,
+  "rentAnnexChargesIncluded": 0.0,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
