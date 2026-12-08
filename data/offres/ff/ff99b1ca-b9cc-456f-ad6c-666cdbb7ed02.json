@@ -1,17 +1,17 @@
 {
  "guid": "ff99b1ca-b9cc-456f-ad6c-666cdbb7ed02",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-23T16:45:43+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-02T23:45:45+01:00",
- "absente_depuis": "2026-12-03T00:01:14+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-03T00:01:14+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-23T16:45:43+01:00",
+ "fiche_recuperee_le": "2026-12-08T11:31:00+01:00",
  "liste": {
   "id": 55381,
   "guid": "ff99b1ca-b9cc-456f-ad6c-666cdbb7ed02",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-23",
+  "startDateOfPublication": "2026-12-08",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/3b/3b4e6451-69ba-415a-8d0f-1842778f7200/medium/b40a5e1f-844f-47de-a266-7a578a4cf2e3",
@@ -105,6 +105,12 @@
     "url": "https://assets.logement-actionlogement.fr/lodgings/3b/3b4e6451-69ba-415a-8d0f-1842778f7200/large/44529954-b5a7-46a2-a6b9-8df3d5875815",
     "urlContentType": "image/jpeg",
     "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/3b/3b4e6451-69ba-415a-8d0f-1842778f7200/large/7e21e96a-68ca-4404-9f4d-25726952dc6f",
+    "urlContentType": "image/png",
+    "ordering": 1,
     "dimension": "LARGE"
    }
   ],
@@ -186,7 +192,14 @@
    "isKitchenEquipped": false,
    "apartmentType": null,
    "lodgingAnnexTypes": [],
-   "outdoorTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
    "isParkingMandatory": false,
    "numberOfRoomsHousing": 0
   },
@@ -216,10 +229,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-03",
-  "endDateOfPublication": "2026-12-02",
+  "endDateOfPublication": "2026-12-17",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
-  "description": "\nLa résidence se situe rue d’Aupérie à proximité des commerces et services : transports en commun (lignes de bus 31, 86, 15, Gare SNCF à environ 20min à pied), supermarchés, établissements scolaires, cabinets médicaux, jardins des Barrières…L’ensemble immobilier comprend 4 bâtiments de 2 étages sans ascenseur, parkings ouverts gratuits et possibilité de louer des garages.\n\nNous vous proposons un appartement non meublé composé d'une cuisine non équipée, séjour, 5 chambres, salle de bain, WC séparés. \n\nPossibilité de louer un box/ garage au tarif de 64.72€/mois.",
+  "description": "\nLa résidence se situe rue d’Aupérie à proximité des commerces et services : transports en commun (lignes de bus 31, 86, 15, Gare SNCF à environ 20min à pied), supermarchés, établissements scolaires, cabinets médicaux, jardins des Barrières…L’ensemble immobilier comprend 4 bâtiments de 2 étages sans ascenseur, parkings ouverts gratuits et possibilité de louer des garages.\n\nNous vous proposons un appartement non meublé composé d'une entrée avec dégagement, cellier, WC séparés, cuisine fermée, séjour, 6 chambres, salle de bain, WC séparés.\n\nPossibilité de louer un box/ garage au tarif de 64.72€/mois.",
   "paymentType": {
    "id": 2,
    "ordering": 1,
