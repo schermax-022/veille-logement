@@ -1,17 +1,17 @@
 {
  "guid": "a673f69e-2302-4819-955c-ebb4231ab04d",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-06T15:38:01+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-06T23:45:44+01:00",
- "absente_depuis": "2026-12-07T00:01:05+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-07T00:01:05+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-06T15:38:01+01:00",
+ "fiche_recuperee_le": "2026-12-08T09:15:43+01:00",
  "liste": {
   "id": 54171,
   "guid": "a673f69e-2302-4819-955c-ebb4231ab04d",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-06",
+  "startDateOfPublication": "2026-12-08",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/75/75558527-5368-4f77-983a-0493b71ceb1e/medium/5db5a32c-500d-4dfc-a5b9-28dc6290ddbc",
@@ -222,7 +222,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-16",
-  "endDateOfPublication": "2026-12-06",
+  "endDateOfPublication": "2026-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence Clos des Bateliers se situe Avenue Justin Maurice à proximité des commerces et services : transports en commun (lignes de bus 07,6...) Supermarchés, restaurants, à moins de 10 min vous trouverez des établissements supérieurs ainsi que le centre-ville d'Agen. \n\nNous vous proposons un appartement meublé composé d'une pièce de vie équipée (kitchenette, table, chaises, lit ou BZ...) salle d'eau avec WC. \n\nReste à charge internet.\n\nLogement ouvert aux APL. \nPAS DE FRAIS DE DOSSIER.\n\n",
@@ -241,20 +241,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
