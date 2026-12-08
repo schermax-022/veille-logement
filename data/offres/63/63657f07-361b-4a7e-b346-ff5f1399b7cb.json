@@ -1,0 +1,266 @@
+{
+ "guid": "63657f07-361b-4a7e-b346-ff5f1399b7cb",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-08T11:45:51+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-08T11:45:51+01:00",
+ "liste": {
+  "id": 25502,
+  "guid": "63657f07-361b-4a7e-b346-ff5f1399b7cb",
+  "reference": "25502",
+  "residency": {
+   "id": 5678,
+   "guid": "ecae1e92-166b-41dd-82ca-8eeeb54b396a",
+   "reference": "5678",
+   "name": "HEKA",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 37226,
+   "guid": "cbd0accf-892d-4742-b87d-6cc6eb6ffd2e",
+   "reference": "37226",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 97.74,
+   "municipality": {
+    "id": 12529,
+    "postcode": "33800",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "description": "Nous vous proposons cet appartement non meublé composé d'une entrée, cuisine non équipée ouverte sur séjour donnant sur loggia, 3 chambres dont une suite parentale disposant de sa salle d'eau privative avec WC, salle de bain avec baignoire, WC. "
+  },
+  "availableAt": "2026-07-29",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1270.03,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-08",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/cb/cbd0accf-892d-4742-b87d-6cc6eb6ffd2e/medium/eaaed0ba-6e69-4072-a78e-c24b748b4c6e",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Cette résidence est située 11 rue du tri postal, à proximité de nombreux commerces, infrastructures sportives et culturelles, écoles et lycées ainsi que de la gare et du TRAM. \n\n\n\nNous vous proposons cet appartement non meublé composé d'une entrée, cuisine non équipée ouverte sur séjour donnant sur loggia, 3 chambres dont une suite parentale disposant de sa salle d'eau privative avec WC, salle de bain avec baignoire, WC.\n\n",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 25502,
+  "guid": "63657f07-361b-4a7e-b346-ff5f1399b7cb",
+  "reference": "25502",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/cb/cbd0accf-892d-4742-b87d-6cc6eb6ffd2e/large/b23b052a-8468-411e-b89e-bb501c9e7904",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/cb/cbd0accf-892d-4742-b87d-6cc6eb6ffd2e/large/e2278ff2-34ff-4ad9-80eb-c26b214ccfa7",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/cb/cbd0accf-892d-4742-b87d-6cc6eb6ffd2e/large/cb0bfb81-803e-437b-9df6-a467de4c0038",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 37226,
+   "guid": "cbd0accf-892d-4742-b87d-6cc6eb6ffd2e",
+   "reference": "37226",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 97.74,
+   "municipality": {
+    "id": 12529,
+    "postcode": "33800",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 1,
+    "ordering": 1,
+    "code": "YES",
+    "label": "Oui"
+   },
+   "floor": {
+    "id": 6,
+    "ordering": 6,
+    "code": "3",
+    "label": "3"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 5,
+    "ordering": 5,
+    "code": "COU",
+    "label": "Collectif urbain",
+    "commercialLabel": "Chauffage collectif urbain compris dans les charges"
+   },
+   "hotWaterType": "COLLECTIVE",
+   "coldWaterType": "COLLECTIVE",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": 0.0,
+   "elevatorPresence": "YES",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 6,
+     "ordering": 4,
+     "code": "EST",
+     "label": "Emplacement de stationnement"
+    }
+   ],
+   "isKitchenEquipped": false,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 4,
+     "ordering": 4,
+     "code": "LOG",
+     "label": "Loggia"
+    }
+   ],
+   "isParkingMandatory": false,
+   "numberOfRoomsHousing": 3
+  },
+  "residency": {
+   "id": 5678,
+   "guid": "ecae1e92-166b-41dd-82ca-8eeeb54b396a",
+   "reference": "5678",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2026-02-28",
+   "constructionYear": 2025,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-07-29",
+  "endDateOfPublication": "2026-12-22",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Cette résidence est située 11 rue du tri postal, à proximité de nombreux commerces, infrastructures sportives et culturelles, écoles et lycées ainsi que de la gare et du TRAM. \n\n\n\nNous vous proposons cet appartement non meublé composé d'une entrée, cuisine non équipée ouverte sur séjour donnant sur loggia, 3 chambres dont une suite parentale disposant de sa salle d'eau privative avec WC, salle de bain avec baignoire, WC.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 1029.55,
+  "rentChargeAmount": 240.48,
+  "rentParkingAmount": 40.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1029.55,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
