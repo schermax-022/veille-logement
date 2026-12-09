@@ -1,17 +1,17 @@
 {
  "guid": "23677cf4-fded-4294-85cb-42660d9d76fa",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-18T19:30:57+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-25T08:15:40+01:00",
- "absente_depuis": "2026-11-25T08:30:51+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-25T08:30:51+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T08:30:53+01:00",
+ "fiche_recuperee_le": "2026-12-09T12:30:56+01:00",
  "liste": {
   "id": 55076,
   "guid": "23677cf4-fded-4294-85cb-42660d9d76fa",
@@ -60,9 +60,9 @@
     "code": "92063",
     "name": "Rueil-Malmaison"
    },
-   "description": "Exclusivité à Rueil Malmaison, appartement T3 de 63,5 m² avec balcon.  Sans frais d'agence.  Ce logement comprend un séjour, deux chambres, une cuisine ouverte et une salle de bains. Un WC séparé complète le bien.  L'immeuble de trois étages possède un ascenseur et un(e) régisseur(se).  Balcon, local à vélos, local à poussettes. Chauffage collectif. Une place de parking disponible.  Commerces à proximité. Transports en commun accessibles, notamment la station Rueil-Malmaison du RER A à environ 1 km. Grands axes routiers proches. Établissements scolaires variés dans le secteur.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
+   "description": "Exclusivité à Rueil Malmaison, appartement T3 de 63,5 m² avec balcon.  Sans frais de dossier.  Ce logement comprend un séjour, deux chambres, une cuisine ouverte et une salle de bains. Un WC séparé complète le bien.  L'immeuble de trois étages possède un ascenseur et un(e) régisseur(se).  Balcon, local à vélos, local à poussettes. Chauffage collectif. Une place de parking disponible.  Commerces à proximité. Transports en commun accessibles, notamment la station Rueil-Malmaison du RER A à environ 1 km. Grands axes routiers proches. Établissements scolaires variés dans le secteur.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-11-24",
+  "availableAt": "2026-12-09",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -192,11 +192,11 @@
    "toiletType": null,
    "bathroomType": null,
    "heatingMode": {
-    "id": 11,
-    "ordering": 11,
-    "code": "NXX",
-    "label": "Non communiqué",
-    "commercialLabel": "Mode de chauffage non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "COG",
+    "label": "Collectif gaz",
+    "commercialLabel": "Chauffage collectif gaz compris dans les charges"
    },
    "hotWaterType": "COLLECTIVE",
    "coldWaterType": "COLLECTIVE",
@@ -208,10 +208,10 @@
     "label": "C"
    },
    "energyPerformanceCertificate": {
-    "id": 2,
-    "ordering": 2,
-    "code": "B",
-    "label": "B"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "YES",
@@ -264,7 +264,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-24",
+  "availableAt": "2026-12-09",
   "endDateOfPublication": "2027-11-17",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
