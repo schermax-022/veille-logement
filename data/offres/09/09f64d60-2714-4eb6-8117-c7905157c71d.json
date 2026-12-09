@@ -1,17 +1,17 @@
 {
  "guid": "09f64d60-2714-4eb6-8117-c7905157c71d",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-10-27T11:40:53+01:00",
- "absente_depuis": "2026-10-27T12:21:19+01:00",
- "absences": 2,
- "retrait_detecte": "2026-10-27T12:21:19+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T21:17:53+02:00",
+ "fiche_recuperee_le": "2026-12-09T19:30:58+01:00",
  "liste": {
   "id": 49028,
   "guid": "09f64d60-2714-4eb6-8117-c7905157c71d",
@@ -60,7 +60,7 @@
     "code": "68166",
     "name": "Kingersheim"
    },
-   "description": "SANS FRAIS D'AGENCE NI HONORAIRES. A saisir logement dans programme neuf à Kingersheim disponible en Décembre 2026.      F4 duplex neuf de 92 m² à louer. Entrée, espace séjour / cuisine ouverte équipée, terrasse, trois chambres et un bureau, un cellier, SDB avec douche, deux WC. Chauffage et eau chaude individuel gaz. Deux parkings inclus."
+   "description": "SANS FRAIS D'AGENCE NI HONORAIRES. A saisir logement disponible dans programme neuf à Kingersheim.      F4 duplex neuf de 92 m² à louer. Entrée, espace séjour / cuisine ouverte équipée, terrasse, trois chambres et un bureau, un cellier, SDB avec douche, deux WC. Chauffage et eau chaude individuel gaz. Deux parkings inclus."
   },
   "availableAt": "2026-12-07",
   "isLodgingFirstTimeAvailable": true,
@@ -70,7 +70,7 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 1095.0,
+  "totalRentAmountBaseBound": 1065.0,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
@@ -108,9 +108,33 @@
     "dimension": "LARGE"
    },
    {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e6/e69464c5-ca75-46a8-adbc-69a57519c6bf/large/b60f111c-f48e-4c45-81eb-ad7d089ba414",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
     "url": "https://assets.logement-actionlogement.fr/lodgings/e6/e69464c5-ca75-46a8-adbc-69a57519c6bf/large/f636e01c-4379-4131-a77c-bc99b83d2635",
     "urlContentType": "image/png",
     "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e6/e69464c5-ca75-46a8-adbc-69a57519c6bf/large/29659319-a3a4-42bd-b196-738b9d6cbfa2",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e6/e69464c5-ca75-46a8-adbc-69a57519c6bf/large/69b0cec5-e01e-432d-a640-ddb3ea933e6e",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/e6/e69464c5-ca75-46a8-adbc-69a57519c6bf/large/9d3a1ded-6423-464e-886f-0e7267c071c4",
+    "urlContentType": "image/jpeg",
+    "ordering": 4,
     "dimension": "LARGE"
    }
   ],
@@ -186,7 +210,7 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": true,
-   "numberOfRoomsHousing": 1
+   "numberOfRoomsHousing": 3
   },
   "residency": {
    "id": 8068,
@@ -226,9 +250,9 @@
   },
   "housingFeeBaseBound": 900.0,
   "rentChargeAmount": 110.0,
-  "rentParkingAmount": 85.0,
+  "rentParkingAmount": 55.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": 985.0,
+  "securityDepositAmount": 955.0,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
