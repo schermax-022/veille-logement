@@ -1,17 +1,17 @@
 {
  "guid": "a581ea8b-2527-4006-b3c6-554f01047246",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-11-20T23:45:43+01:00",
- "absente_depuis": "2026-11-21T00:01:01+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-21T00:01:01+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-09T11:18:57+02:00",
+ "fiche_recuperee_le": "2026-12-09T16:01:06+01:00",
  "liste": {
   "id": 49842,
   "guid": "a581ea8b-2527-4006-b3c6-554f01047246",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-09-22",
+  "startDateOfPublication": "2026-12-09",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/fa/fae46fcf-f837-40be-8996-7fcb0bff0204/medium/90116d80-1ad2-44c2-9632-0407a48851a4",
@@ -217,7 +217,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-01",
-  "endDateOfPublication": "2026-11-15",
+  "endDateOfPublication": "2026-12-23",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
   "description": "Cette résidence neuve est située à proximité des commerces et des transports\nRER B SEVRAN BEAUDOTTES\n\n",
@@ -236,7 +236,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 4,
+    "ordering": 3,
+    "code": "FMO",
+    "label": "Famille monoparentale",
+    "type": "BOOLEAN",
+    "group": "PROFILE",
+    "boolValue": true,
+    "intStartValue": null,
+    "intEndValue": null,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": true,
