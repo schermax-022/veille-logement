@@ -1,17 +1,17 @@
 {
  "guid": "07c871e5-3803-44ab-865c-d75ebe86f3ee",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-16T14:15:47+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-17T17:15:41+01:00",
- "absente_depuis": "2026-11-17T17:30:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-17T17:30:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-16T14:15:47+01:00",
+ "fiche_recuperee_le": "2026-12-10T09:30:55+01:00",
  "liste": {
   "id": 44207,
   "guid": "07c871e5-3803-44ab-865c-d75ebe86f3ee",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-16",
+  "startDateOfPublication": "2026-12-10",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/medium/f3f6a472-1b11-4536-829b-0cf43d55e663",
@@ -102,15 +102,81 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/d36a790c-2f57-47ce-a214-139435be64c1",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/7db10be4-300b-4395-846d-cb13c4cec57a",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "LARGE"
    },
    {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/a80568d2-801a-458b-83f2-64953463de7e",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/b6295ea5-e84c-47fd-a174-e2a317981ced",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/3acbed3b-668c-4cee-8525-66daca0a800e",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/59e025b9-ad0a-4a38-b37a-ddb91e680272",
+    "urlContentType": "image/jpeg",
+    "ordering": 4,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/4f51096f-6f74-4ef2-a47f-bd67afe92970",
+    "urlContentType": "image/jpeg",
+    "ordering": 5,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/80f832e8-8c1a-40c5-b556-00ba9f9bfbb9",
+    "urlContentType": "image/jpeg",
+    "ordering": 6,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/3a46387d-0a7a-40c5-8170-b3b56169afa6",
+    "urlContentType": "image/jpeg",
+    "ordering": 7,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/cdd7ed83-72d8-4c52-bc98-565aea4a868e",
+    "urlContentType": "image/jpeg",
+    "ordering": 8,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/4217cb00-35f4-4417-844c-2446d5c0a071",
+    "urlContentType": "image/jpeg",
+    "ordering": 9,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/3dc25584-6ac6-400e-90aa-c492b5b2f298",
+    "urlContentType": "image/jpeg",
+    "ordering": 10,
+    "dimension": "LARGE"
+   },
+   {
     "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/1407b612-50cd-40f1-a8e5-d627ff4cc236",
     "urlContentType": "image/png",
-    "ordering": 1,
+    "ordering": 11,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d637ddeb-09f3-492f-a82d-237f8230259a/large/d36a790c-2f57-47ce-a214-139435be64c1",
+    "urlContentType": "image/jpeg",
+    "ordering": 12,
     "dimension": "LARGE"
    }
   ],
@@ -245,7 +311,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-08-17",
-  "endDateOfPublication": "2026-12-15",
+  "endDateOfPublication": "2027-02-07",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "A Rennes, Rue Joseph Martray, à proximité de la station de métro \"Villejean université\" (ligne A) et à 15 min du centre-ville, nous vous proposons un appartement  comprenant :  entrée, séjour, cuisine séparée, cellier, 2 wc séparés, salle de bains, 4 chambres dont 1 avec dressing et 1 avec placard et 1 avec placard et salle d'eau, terrasse, cave. \n\nRésidence avec chauffage et eau chaude collective. \n\nStationnement en sous-sol.\n\nPostulez ! L'équipe locative Action Logement vous contactera pour faire le point sur votre demande.",
