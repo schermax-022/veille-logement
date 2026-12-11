@@ -1,0 +1,241 @@
+{
+ "guid": "8f3d5330-dea3-4fac-bcdb-8ba9e932c44f",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-11T16:45:44+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-11T16:45:44+01:00",
+ "liste": {
+  "id": 57306,
+  "guid": "8f3d5330-dea3-4fac-bcdb-8ba9e932c44f",
+  "reference": "57306",
+  "residency": {
+   "id": 9368,
+   "guid": "a4af3e77-a002-4183-9f4f-d7a6c79897e9",
+   "reference": "9368",
+   "name": "LOGEMENTS BORDEAUX",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65006,
+   "guid": "c3127ac8-ba17-413e-97b5-58b2a2273677",
+   "reference": "65006",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 25.96,
+   "municipality": {
+    "id": 12525,
+    "postcode": "33000",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "description": null
+  },
+  "availableAt": "2026-12-09",
+  "isLodgingFirstTimeAvailable": true,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 547.59,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-11",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c3/c3127ac8-ba17-413e-97b5-58b2a2273677/medium/e09c3fe2-9f00-4fca-967f-1cba6aef3e97",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence se situe place d'Armagnac, à proximité des commerces et services : transports en commun (TRAM C,D et F, lignes de bus 20,35,54, H1, Gare SNCF) supermarchés, restaurants, établissements supérieurs, cabinets médicaux, accès direct à la rive droite… \n\n\nNous vous proposons un appartement meublé composé d'une pièce de vie (kitchenette équipée, placard de rangement, salle d'eau, lit, table, chaises, commode)…kit ménage, kit vaisselle, kit literie. \n\nPas de frais de dossier.",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57306,
+  "guid": "8f3d5330-dea3-4fac-bcdb-8ba9e932c44f",
+  "reference": "57306",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c3/c3127ac8-ba17-413e-97b5-58b2a2273677/large/4ed2897b-1f06-43da-acc7-1836575e33c8",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/c3/c3127ac8-ba17-413e-97b5-58b2a2273677/large/8cc99bd2-1abb-4d7e-a8e7-3358dee8162b",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65006,
+   "guid": "c3127ac8-ba17-413e-97b5-58b2a2273677",
+   "reference": "65006",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 25.96,
+   "municipality": {
+    "id": 12525,
+    "postcode": "33000",
+    "code": "33063",
+    "name": "Bordeaux"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 5,
+    "ordering": 5,
+    "code": "COU",
+    "label": "Collectif urbain",
+    "commercialLabel": "Chauffage collectif urbain compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 1
+  },
+  "residency": {
+   "id": 9368,
+   "guid": "a4af3e77-a002-4183-9f4f-d7a6c79897e9",
+   "reference": "9368",
+   "livingRules": null,
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-09",
+  "endDateOfPublication": "2026-12-16",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": true,
+  "description": "La résidence se situe place d'Armagnac, à proximité des commerces et services : transports en commun (TRAM C,D et F, lignes de bus 20,35,54, H1, Gare SNCF) supermarchés, restaurants, établissements supérieurs, cabinets médicaux, accès direct à la rive droite… \n\n\nNous vous proposons un appartement meublé composé d'une pièce de vie (kitchenette équipée, placard de rangement, salle d'eau, lit, table, chaises, commode)…kit ménage, kit vaisselle, kit literie. \n\nPas de frais de dossier.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 504.74,
+  "rentChargeAmount": 42.85,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 504.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
