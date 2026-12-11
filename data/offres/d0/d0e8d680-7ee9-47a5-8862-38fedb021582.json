@@ -1,17 +1,17 @@
 {
  "guid": "d0e8d680-7ee9-47a5-8862-38fedb021582",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-05T23:45:40+01:00",
- "absente_depuis": "2026-12-06T00:00:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-06T00:00:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-28T11:59:20+01:00",
+ "fiche_recuperee_le": "2026-12-11T11:01:06+01:00",
  "liste": {
   "id": 48141,
   "guid": "d0e8d680-7ee9-47a5-8862-38fedb021582",
@@ -62,7 +62,7 @@
    },
    "description": "Nouvelle résidence « Andre BERNARD »\r\nImmeuble de 27 logements du T2 au T4\r\nChauffage individuel gaz de ville\r\nPossibilité de louer une place de parking pour 10€\r\nAccès et parking sécurisés par un portail a télécommande\r\n\r\nLogement article 109 réservé jeunes -30 ans\r\n\r\n\r\n\r\n"
   },
-  "availableAt": "2026-12-05",
+  "availableAt": "2026-12-10",
   "isLodgingFirstTimeAvailable": null,
   "paymentType": {
    "id": 2,
@@ -74,10 +74,10 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-09-14",
+  "startDateOfPublication": "2026-12-11",
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/9a/9ae04835-2f1b-4fed-b842-5e35d5f1c0f4/medium/709345f5-1eb8-4495-b544-ce74be8c0ab6",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9a/9ae04835-2f1b-4fed-b842-5e35d5f1c0f4/medium/850e62db-11e1-4e4c-a617-b04c34634c18",
     "urlContentType": "image/png",
     "ordering": 0,
     "dimension": "MEDIUM"
@@ -102,7 +102,7 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/9a/9ae04835-2f1b-4fed-b842-5e35d5f1c0f4/large/fe8422db-7dc4-419f-bdf0-26ceb69d5421",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9a/9ae04835-2f1b-4fed-b842-5e35d5f1c0f4/large/b7b86ea7-9295-4c55-81c4-cf1769dba46a",
     "urlContentType": "image/png",
     "ordering": 0,
     "dimension": "LARGE"
@@ -210,8 +210,8 @@
    "constructionYear": 2026,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-12-05",
-  "endDateOfPublication": "2026-12-05",
+  "availableAt": "2026-12-10",
+  "endDateOfPublication": "2026-12-27",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "A VALS-PRES-LE-PUY, Rue des Marronniers, dans la résidence neuve \" Enclos Alphonse Breysse\"\nA proximité d'un arrêt de bus (ligne 20), d'une boulangerie, d'une école maternelle, à 1 km d'un centre commercial\nLogement au Rez-de-Chaussée avec terrasse de 9 m²\nPossibilité de louer une place de parking pour 10 € supplémentaire\nAccès et parking sécurisés par un portail à télécommande\n\nPlafonds de ressources PLUS\n\nCe logement vous intéresse et vous ne parvenez pas à candidater ? Merci d'envoyer un mail à locatif43.als@actionlogement.fr\n",
@@ -230,20 +230,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": null,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": false,
