@@ -1,17 +1,17 @@
 {
  "guid": "27ce201a-10df-455c-9893-90a7f3184aae",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-19T10:02:06+02:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-10-24T23:52:32+02:00",
- "absente_depuis": "2026-10-25T00:15:17+02:00",
- "absences": 2,
- "retrait_detecte": "2026-10-25T00:15:17+02:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-19T10:02:06+02:00",
+ "fiche_recuperee_le": "2026-12-11T16:15:44+01:00",
  "liste": {
   "id": 52429,
   "guid": "27ce201a-10df-455c-9893-90a7f3184aae",
@@ -65,11 +65,11 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 3460.22,
+  "totalRentAmountBaseBound": 468.44,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-10-19",
+  "startDateOfPublication": "2026-12-11",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/a6/a6264504-1c49-48db-ae7a-f3dfab8ef30a/medium/66678913-0644-441f-a7b9-d0bbb1ab576b",
@@ -195,7 +195,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-10",
-  "endDateOfPublication": "2026-10-24",
+  "endDateOfPublication": "2026-12-14",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "Bus à proximité de la résidence et direct la gare d'Evry Courcouronnes.\nCentre Commercial AGORA entre la Résidence et la gare d'Evry.\n\nLa date limite de dépôt de candidature n'est pas contractuelle",
@@ -206,7 +206,7 @@
    "label": "Mensuel"
   },
   "housingFeeBaseBound": 438.22,
-  "rentChargeAmount": 3022.0,
+  "rentChargeAmount": 30.22,
   "rentParkingAmount": null,
   "compulsoryBenefitAmount": null,
   "securityDepositAmount": 438.0,
@@ -214,20 +214,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 25,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
