@@ -1,17 +1,17 @@
 {
  "guid": "b98da9da-29fb-40bc-ac16-f7a0f7937f60",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-19T19:55:03+02:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-11T08:15:45+01:00",
- "absente_depuis": "2026-12-11T08:31:00+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-11T08:31:00+01:00",
- "remises_en_ligne": 2,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 3,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-01T19:30:57+01:00",
+ "fiche_recuperee_le": "2026-12-13T14:01:01+01:00",
  "liste": {
   "id": 52515,
   "guid": "b98da9da-29fb-40bc-ac16-f7a0f7937f60",
@@ -256,7 +256,15 @@
     }
    },
    "lifeStyles": [],
-   "services": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
    "requiredWarrantyTypes": [],
    "deliveredAt": null,
    "constructionYear": null,
