@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:24:23+02:00",
+ "fiche_recuperee_le": "2026-12-14T11:01:03+01:00",
  "liste": {
   "id": 5834,
   "guid": "2dbed4fe-ffac-4e4f-b040-67ccce7f0df7",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-14",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/4d/4db3d516-b8b8-48e4-825b-dd479aa72ef4/medium/b93bd382-9878-45da-9575-af8252cf4408",
@@ -195,7 +195,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-06-10",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "Situé dans la Maison Intergénérationnelle du Véron (logements jeunes, logements séniors et crêche)\nA 1 minute à pied du centre bourg d’Avoine\nA 7km de Chinon\n\nLogement T1 de 21 m2, avec kitchenette et mobilier. \nredevance tout compris (électricité, eau, chauffage). \nParking. \nPossibilité d'installer une machine à laver dans certains logements. \n\n",
@@ -214,7 +214,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 30,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": false,
