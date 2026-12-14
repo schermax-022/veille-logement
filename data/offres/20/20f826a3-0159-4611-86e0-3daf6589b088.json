@@ -1,0 +1,266 @@
+{
+ "guid": "20f826a3-0159-4611-86e0-3daf6589b088",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-14T10:01:12+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-14T10:01:12+01:00",
+ "liste": {
+  "id": 57503,
+  "guid": "20f826a3-0159-4611-86e0-3daf6589b088",
+  "reference": "57503",
+  "residency": {
+   "id": 5657,
+   "guid": "71209d97-7d94-4a5d-bd88-68107f718fb4",
+   "reference": "5657",
+   "name": "LGT A208",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 50801,
+   "guid": "8df3c3ae-c90e-4519-a862-fa42e3be9f62",
+   "reference": "50801",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 71.0,
+   "municipality": {
+    "id": 31040,
+    "postcode": "78250",
+    "code": "78403",
+    "name": "Mézy-sur-Seine"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-01-10",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1030.6,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 105.34,
+  "startDateOfPublication": "2026-12-14",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/8d/8df3c3ae-c90e-4519-a862-fa42e3be9f62/medium/14b4449d-cfbb-4a8f-8cd0-77165e962593",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de Mézy-sur-Seine (Rue Erambert) à proximité des commerces et des transports en commun, appartement de 3 pièces d'une superficie de 71m² situé au 1er étage.\n\nLa gare la plus proche est celle de Meulan - Hardricourt Ligne J.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57503,
+  "guid": "20f826a3-0159-4611-86e0-3daf6589b088",
+  "reference": "57503",
+  "offerNumber": 2,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/8d/8df3c3ae-c90e-4519-a862-fa42e3be9f62/large/a7b22379-147b-4a92-83ff-e44f89caef09",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/8d/8df3c3ae-c90e-4519-a862-fa42e3be9f62/large/98f4d031-3201-47ff-ba25-7b6f0d0d0aae",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/8d/8df3c3ae-c90e-4519-a862-fa42e3be9f62/large/8a8748b0-ed2b-42ca-bca1-1fdee2b06074",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/8d/8df3c3ae-c90e-4519-a862-fa42e3be9f62/large/5e420442-a1d4-4357-8e9a-728ffd62912d",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 50801,
+   "guid": "8df3c3ae-c90e-4519-a862-fa42e3be9f62",
+   "reference": "50801",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 71.0,
+   "municipality": {
+    "id": 31040,
+    "postcode": "78250",
+    "code": "78403",
+    "name": "Mézy-sur-Seine"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 5657,
+   "guid": "71209d97-7d94-4a5d-bd88-68107f718fb4",
+   "reference": "5657",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2024-01-01",
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-10",
+  "endDateOfPublication": "2026-12-28",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Dans la commune de Mézy-sur-Seine (Rue Erambert) à proximité des commerces et des transports en commun, appartement de 3 pièces d'une superficie de 71m² situé au 1er étage.\n\nLa gare la plus proche est celle de Meulan - Hardricourt Ligne J.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 806.04,
+  "rentChargeAmount": 194.55,
+  "rentParkingAmount": 30.01,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 806.04,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 105.34,
+  "rentAnnexChargesIncluded": 0.0,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
