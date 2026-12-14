@@ -1,0 +1,256 @@
+{
+ "guid": "9ef60613-bf0a-435d-8835-1b4859ef63e9",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-14T16:01:07+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-14T16:01:07+01:00",
+ "liste": {
+  "id": 45695,
+  "guid": "9ef60613-bf0a-435d-8835-1b4859ef63e9",
+  "reference": "45695",
+  "residency": {
+   "id": 6445,
+   "guid": "7f46d6e2-e08f-4834-a61d-736c7e8a2840",
+   "reference": "6445",
+   "name": "BESANCON - MIRABEAU",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 54283,
+   "guid": "730158d9-b353-4a67-b710-c5441b6efc00",
+   "reference": "54283",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 108.85,
+   "municipality": {
+    "id": 8538,
+    "postcode": "25000",
+    "code": "25056",
+    "name": "Besançon"
+   },
+   "description": "Au 1er étage, un appartement de type T4 comprenant : entrée/dégagement avec placard, 2 wc séparés, séjour, cuisine séparée, cellier, salle de bains avec douche, 3 chambres dont 1 avec dressing, 1 avec placard, 1 avec placard et salle d'eau, balcon."
+  },
+  "availableAt": "2026-11-01",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 934.75,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-14",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/73/730158d9-b353-4a67-b710-c5441b6efc00/medium/53249021-3bd8-4570-9c67-a59700f8870a",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Quartier Clairs-Soleils, proche toutes commodités\nAppartement T4 situé au 1er étage comprenant :\nEntrée avec placard, 2 WC séparés, séjour avec Balcon, cuisine séparée, cellier, salle de bains avec douche, 3 chambres dont 1 avec dressing, 1 avec placard et 1 avec placard et salle d'eau\nChauffage individuel gaz",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 45695,
+  "guid": "9ef60613-bf0a-435d-8835-1b4859ef63e9",
+  "reference": "45695",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/73/730158d9-b353-4a67-b710-c5441b6efc00/large/6a0dab50-c047-4551-ad97-ed418fc6c754",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/73/730158d9-b353-4a67-b710-c5441b6efc00/large/a3bdf672-74dc-4417-9150-8794ad202bfe",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 54283,
+   "guid": "730158d9-b353-4a67-b710-c5441b6efc00",
+   "reference": "54283",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 108.85,
+   "municipality": {
+    "id": 8538,
+    "postcode": "25000",
+    "code": "25056",
+    "name": "Besançon"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "PCO",
+     "label": "Parking sous-terrain"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 6445,
+   "guid": "7f46d6e2-e08f-4834-a61d-736c7e8a2840",
+   "reference": "6445",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 17,
+     "ordering": 18,
+     "code": "JRD",
+     "label": "Espace vert",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2009,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-11-01",
+  "endDateOfPublication": "2026-12-27",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Quartier Clairs-Soleils, proche toutes commodités\nAppartement T4 situé au 1er étage comprenant :\nEntrée avec placard, 2 WC séparés, séjour avec Balcon, cuisine séparée, cellier, salle de bains avec douche, 3 chambres dont 1 avec dressing, 1 avec placard et 1 avec placard et salle d'eau\nChauffage individuel gaz",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 757.75,
+  "rentChargeAmount": 177.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 757.75,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
