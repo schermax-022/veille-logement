@@ -1,17 +1,17 @@
 {
  "guid": "4f339a1f-f66e-4f17-93c5-20de69324f00",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-24T15:15:46+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-13T23:45:54+01:00",
- "absente_depuis": "2026-12-14T00:01:02+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-14T00:01:02+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T15:15:46+01:00",
+ "fiche_recuperee_le": "2026-12-14T07:30:55+01:00",
  "liste": {
   "id": 55470,
   "guid": "4f339a1f-f66e-4f17-93c5-20de69324f00",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-24",
+  "startDateOfPublication": "2026-12-14",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/39/39cb3102-74cd-4daf-81be-262d6f2b8023/medium/8a5bf94e-1ee6-4673-bbef-2fb91361c3d6",
@@ -108,9 +108,21 @@
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/39/39cb3102-74cd-4daf-81be-262d6f2b8023/large/ec6d2212-09d3-4e12-a98a-1b7482aa24dc",
-    "urlContentType": "image/jpeg",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/39/39cb3102-74cd-4daf-81be-262d6f2b8023/large/68da5f46-b802-49d5-ae87-b6c18af68427",
+    "urlContentType": "image/png",
     "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/39/39cb3102-74cd-4daf-81be-262d6f2b8023/large/f33013a7-7a94-478d-aa14-9d1cc453b261",
+    "urlContentType": "image/png",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/39/39cb3102-74cd-4daf-81be-262d6f2b8023/large/3c34dd4e-db92-4547-9b2f-9daca120a9a7",
+    "urlContentType": "image/png",
+    "ordering": 3,
     "dimension": "LARGE"
    }
   ],
@@ -161,16 +173,16 @@
    "coldWaterType": "INDIVIDUAL",
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "energyPerformanceCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "annualEnergyExpenditure": 0.0,
    "elevatorPresence": "NO",
@@ -181,7 +193,7 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": null,
-   "numberOfRoomsHousing": 0
+   "numberOfRoomsHousing": 2
   },
   "residency": {
    "id": 4106,
@@ -209,7 +221,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-02-15",
-  "endDateOfPublication": "2026-12-13",
+  "endDateOfPublication": "2027-01-02",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "Immeuble complètement rénové et situé 78 Rue Saint Blaise à ALENCON.\nRénovation énergétique importante.\nDPE B\nSitué au cœur du centre-ville et proche de la gare.\n\nLogement de type 3 lumineux et spacieux.\nEntrée, pièce de vie, chambre et salle de douches.\n\n\n\n",
