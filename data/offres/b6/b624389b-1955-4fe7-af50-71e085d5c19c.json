@@ -1,17 +1,17 @@
 {
  "guid": "b624389b-1955-4fe7-af50-71e085d5c19c",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-26T19:29:00+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-02T19:16:00+01:00",
- "absente_depuis": "2026-12-02T19:30:59+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-02T19:30:59+01:00",
- "remises_en_ligne": 4,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 5,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-02T08:30:57+01:00",
+ "fiche_recuperee_le": "2026-12-15T19:31:04+01:00",
  "liste": {
   "id": 35073,
   "guid": "b624389b-1955-4fe7-af50-71e085d5c19c",
@@ -62,7 +62,7 @@
    },
    "description": "Exclusivité à Ivry-sur-Seine, appartement T4 avec balcon.  Sans frais d'agence.  Ce logement offre 79,4 m² répartis en un séjour, trois chambres et une cuisine.  L'immeuble récent de 2019 comprend un ascenseur et un(e) régisseur(se).  Balcon, local à vélos et local à poussettes. Chauffage collectif au gaz. Une place de parking incluse.  Commerces à proximité. Transports en commun avec la station Ivry-Sur-Seine du RER C à 6 minutes environ. Présence d’établissements scolaires variés dans les environs. Routes principales facilement accessibles.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-12-02",
+  "availableAt": "2026-12-15",
   "isLodgingFirstTimeAvailable": true,
   "paymentType": {
    "id": 2,
@@ -101,6 +101,12 @@
   "offerNumber": 1,
   "demandGuid": null,
   "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/91/9137ff0d-4690-4bff-939a-a4a4f0cba2b0/large/a4008998-953c-4d64-a1dc-224d8805460a",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/91/9137ff0d-4690-4bff-939a-a4a4f0cba2b0/large/a5f45d04-abaa-48bd-b4e6-341bbfeb3617",
     "urlContentType": "image/jpeg",
@@ -153,12 +159,6 @@
     "url": "https://assets.logement-actionlogement.fr/lodgings/91/9137ff0d-4690-4bff-939a-a4a4f0cba2b0/large/5842be13-6553-4186-aa6d-c1bd9b809782",
     "urlContentType": "image/jpeg",
     "ordering": 8,
-    "dimension": "LARGE"
-   },
-   {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/91/9137ff0d-4690-4bff-939a-a4a4f0cba2b0/large/10e1a406-495f-49df-9283-e38cd8a8c28a",
-    "urlContentType": "image/jpeg",
-    "ordering": 9,
     "dimension": "LARGE"
    },
    {
@@ -282,7 +282,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-12-02",
+  "availableAt": "2026-12-15",
   "endDateOfPublication": "2027-03-15",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
