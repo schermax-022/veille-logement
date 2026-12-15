@@ -1,0 +1,260 @@
+{
+ "guid": "3451d8b6-8848-4a52-b70a-2a45ef02461a",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-15T14:45:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-15T14:45:49+01:00",
+ "liste": {
+  "id": 57711,
+  "guid": "3451d8b6-8848-4a52-b70a-2a45ef02461a",
+  "reference": "57711",
+  "residency": {
+   "id": 9405,
+   "guid": "8d46fb64-299a-4aa3-a410-dfea47b88f8b",
+   "reference": "9405",
+   "name": "SIMON BOYER",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65324,
+   "guid": "9c1c1405-1395-4581-b287-8f6e93488463",
+   "reference": "65324",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 58.1,
+   "municipality": {
+    "id": 15971,
+    "postcode": "42600",
+    "code": "42147",
+    "name": "Montbrison"
+   },
+   "description": "Libre début mars 2027."
+  },
+  "availableAt": "2027-03-01",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 641.58,
+  "areAgencyFeesRequested": true,
+  "agencyFeesAmount": 250.0,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-15",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c1c1405-1395-4581-b287-8f6e93488463/medium/831ee373-cd85-4809-8e6a-a0764262f183",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Résidence de deux appartements type 3 : un au premier étage et un au second étage. Façade reprise, création de balcon, chauffage individuel électrique au sol. Logements lumineux. L'immeuble est situé au coeur du quartier historique de Montbrison. Parking. Cuisine meublée. Exposition est-ouest. Proche des commerces et à proximité de la mairie.\n\nLibre début mars 2027.\n\n",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57711,
+  "guid": "3451d8b6-8848-4a52-b70a-2a45ef02461a",
+  "reference": "57711",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c1c1405-1395-4581-b287-8f6e93488463/large/d77aa6d3-68dc-4a85-a72d-fd346393de33",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9c1c1405-1395-4581-b287-8f6e93488463/large/5d0ed002-6dde-44ef-9fe8-eb421f673411",
+    "urlContentType": "image/jpeg",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65324,
+   "guid": "9c1c1405-1395-4581-b287-8f6e93488463",
+   "reference": "65324",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 58.1,
+   "municipality": {
+    "id": 15971,
+    "postcode": "42600",
+    "code": "42147",
+    "name": "Montbrison"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 6,
+    "ordering": 6,
+    "code": "INE",
+    "label": "Individuel électrique",
+    "commercialLabel": "Chauffage individuel électrique non compris dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "PEX",
+     "label": "Parking extérieur"
+    }
+   ],
+   "isKitchenEquipped": false,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 9405,
+   "guid": "8d46fb64-299a-4aa3-a410-dfea47b88f8b",
+   "reference": "9405",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": "2022-04-01"
+  },
+  "availableAt": "2027-03-01",
+  "endDateOfPublication": "2027-01-13",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Résidence de deux appartements type 3 : un au premier étage et un au second étage. Façade reprise, création de balcon, chauffage individuel électrique au sol. Logements lumineux. L'immeuble est situé au coeur du quartier historique de Montbrison. Parking. Cuisine meublée. Exposition est-ouest. Proche des commerces et à proximité de la mairie.\n\nLibre début mars 2027.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 577.1,
+  "rentChargeAmount": 15.0,
+  "rentParkingAmount": 49.48,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 577.1,
+  "areAgencyFeesRequested": true,
+  "agencyFeesAmount": 250.0,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
