@@ -1,0 +1,248 @@
+{
+ "guid": "562cb26b-d7c4-46fb-b8a4-1a7f498bed94",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-16T11:31:02+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-16T11:31:02+01:00",
+ "liste": {
+  "id": 57794,
+  "guid": "562cb26b-d7c4-46fb-b8a4-1a7f498bed94",
+  "reference": "57794",
+  "residency": {
+   "id": 9337,
+   "guid": "cdf54731-358e-4929-ab14-e6ccd8e51381",
+   "reference": "9337",
+   "name": "MEULAN EN YVELINES-BATIMENT C",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65396,
+   "guid": "435d815e-d5d2-423f-86c7-eabecf6047bd",
+   "reference": "65396",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 66.8,
+   "municipality": {
+    "id": 31038,
+    "postcode": "78250",
+    "code": "78401",
+    "name": "Meulan-en-Yvelines"
+   },
+   "description": "APPARTEMENT C02"
+  },
+  "availableAt": "2026-10-03",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1053.24,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-16",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/43/435d815e-d5d2-423f-86c7-eabecf6047bd/medium/9fc2a7dc-0e95-443d-ad54-ea6131b7ee5c",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de MEULAN EN YVELINES située rue de Tessancourt, venez découvrir un appartement de 3 pièces, au RDC (sans ascenseur) d'une superficie de 66m², le mode de chauffage étant Individuel au gaz.\nVous bénéficierez de toutes les commodités à proximité des (commerces, infrastructures éducatives et & sportives, scolaires (écoles maternelles, primaires, collèges) ), des transports en commun, Le moyen le plus rapide est le train Transilien J (ligne J) depuis Paris Saint Lazare en direction de Mantes la Jolie, services de Bus interurbains.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": true,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57794,
+  "guid": "562cb26b-d7c4-46fb-b8a4-1a7f498bed94",
+  "reference": "57794",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/43/435d815e-d5d2-423f-86c7-eabecf6047bd/large/f132008e-2ab3-44c3-b832-10f556d67417",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65396,
+   "guid": "435d815e-d5d2-423f-86c7-eabecf6047bd",
+   "reference": "65396",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 66.8,
+   "municipality": {
+    "id": 31038,
+    "postcode": "78250",
+    "code": "78401",
+    "name": "Meulan-en-Yvelines"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 3,
+    "ordering": 3,
+    "code": "0",
+    "label": "0"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 3
+  },
+  "residency": {
+   "id": 9337,
+   "guid": "cdf54731-358e-4929-ab14-e6ccd8e51381",
+   "reference": "9337",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-10-03",
+  "endDateOfPublication": "2027-01-09",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Dans la commune de MEULAN EN YVELINES située rue de Tessancourt, venez découvrir un appartement de 3 pièces, au RDC (sans ascenseur) d'une superficie de 66m², le mode de chauffage étant Individuel au gaz.\nVous bénéficierez de toutes les commodités à proximité des (commerces, infrastructures éducatives et & sportives, scolaires (écoles maternelles, primaires, collèges) ), des transports en commun, Le moyen le plus rapide est le train Transilien J (ligne J) depuis Paris Saint Lazare en direction de Mantes la Jolie, services de Bus interurbains.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 989.07,
+  "rentChargeAmount": 64.17,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 989.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
