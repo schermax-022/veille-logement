@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-27T17:15:44+01:00",
+ "fiche_recuperee_le": "2026-12-16T11:45:49+01:00",
  "liste": {
   "id": 48205,
   "guid": "79c6a443-35ee-433b-8fbb-35693e44a791",
@@ -20,7 +20,7 @@
    "id": 7981,
    "guid": "297ae004-2dcf-4498-bff8-c7547305a82c",
    "reference": "7981",
-   "name": "LE LUBERON",
+   "name": "CAVAILLON LUBERON RS",
    "type": {
     "id": 2,
     "ordering": 6,
@@ -60,9 +60,9 @@
     "code": "84035",
     "name": "Cavaillon"
    },
-   "description": ""
+   "description": null
   },
-  "availableAt": "2026-11-01",
+  "availableAt": "2027-01-01",
   "isLodgingFirstTimeAvailable": true,
   "paymentType": {
    "id": 2,
@@ -70,8 +70,8 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 503.69,
-  "areAgencyFeesRequested": false,
+  "totalRentAmountBaseBound": 508.49,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "startDateOfPublication": "2026-11-27",
@@ -84,7 +84,7 @@
    }
   ],
   "description": "Situé rue du Hameau Sainte-Anne à Cavaillon, ce logement bénéficie d’un environnement résidentiel agréable, à proximité des commerces, des établissements scolaires, des services de santé et des commodités essentielles du quotidien.\n\nLe secteur offre un cadre de vie pratique et convivial, avec un accès rapide au centre-ville, aux commerces de proximité, aux équipements sportifs et culturels ainsi qu’aux nombreux services. La proximité de la colline Saint-Jacques, de la Durance et du Luberon constitue également un véritable atout.\n\nLes transports en commun et la gare SNCF de Cavaillon permettent de rejoindre facilement Avignon, L’Isle-sur-la-Sorgue, Carpentras, Salon-de-Provence et les communes voisines.\n\nGrâce à la proximité des principaux axes routiers, les déplacements vers Avignon, Marseille, Salon-de-Provence, Pertuis et les communes environnantes sont facilités.\n\nCe logement offre un cadre de vie agréable, alliant proximité des services, nature, mobilité et bonne accessibilité au cœur du Vaucluse.\n\nLes photos ne sont pas contractuelles\n\n\n",
-  "isRecent": true,
+  "isRecent": false,
   "isNewLodging": true,
   "candidacy": null,
   "orientationCode": null,
@@ -164,16 +164,21 @@
     "name": "Cavaillon"
    },
    "isFurnished": true,
-   "prmMode": null,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
    "floor": {
     "id": 5,
     "ordering": 5,
     "code": "2",
     "label": "2"
    },
-   "kitchenType": "INDIVIDUAL",
-   "toiletType": "INDIVIDUAL",
-   "bathroomType": "INDIVIDUAL",
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
    "heatingMode": {
     "id": 9,
     "ordering": 9,
@@ -181,9 +186,9 @@
     "label": "Collectif autre",
     "commercialLabel": "Chauffage collectif autre compris dans les charges"
    },
-   "hotWaterType": "COLLECTIVE",
-   "coldWaterType": "COLLECTIVE",
-   "electricityType": "COLLECTIVE",
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
    "greenhouseGasCertificate": {
     "id": 8,
     "ordering": 8,
@@ -196,7 +201,7 @@
     "code": "NC",
     "label": "Non communiqué"
    },
-   "annualEnergyExpenditure": 0.0,
+   "annualEnergyExpenditure": null,
    "elevatorPresence": "UNKNOWN",
    "parkingCapacity": null,
    "parkingTypes": [],
@@ -205,13 +210,13 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": null,
-   "numberOfRoomsHousing": 0
+   "numberOfRoomsHousing": null
   },
   "residency": {
    "id": 7981,
    "guid": "297ae004-2dcf-4498-bff8-c7547305a82c",
    "reference": "7981",
-   "livingRules": "",
+   "livingRules": null,
    "type": {
     "id": 2,
     "ordering": 6,
@@ -226,13 +231,35 @@
     }
    },
    "lifeStyles": [],
-   "services": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    },
+    {
+     "id": 8,
+     "ordering": 9,
+     "code": "VEL",
+     "label": "Garage à vélo",
+     "isIncluded": false
+    },
+    {
+     "id": 9,
+     "ordering": 10,
+     "code": "LAV",
+     "label": "Laverie",
+     "isIncluded": false
+    }
+   ],
    "requiredWarrantyTypes": [],
-   "deliveredAt": "2026-11-01",
-   "constructionYear": 2026,
+   "deliveredAt": null,
+   "constructionYear": 1965,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-01",
+  "availableAt": "2027-01-01",
   "endDateOfPublication": "2026-12-26",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
@@ -243,18 +270,18 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 503.69,
-  "rentChargeAmount": null,
-  "rentParkingAmount": null,
+  "housingFeeBaseBound": 508.49,
+  "rentChargeAmount": 0.0,
+  "rentParkingAmount": 0.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": null,
-  "areAgencyFeesRequested": false,
+  "securityDepositAmount": 508.49,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": true,
+  "isRecent": false,
   "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
