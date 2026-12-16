@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-27T17:30:53+01:00",
+ "fiche_recuperee_le": "2026-12-16T12:45:47+01:00",
  "liste": {
   "id": 48218,
   "guid": "3eefc86a-3b77-43a0-b170-f8767d2e5e03",
@@ -60,9 +60,9 @@
     "code": "84035",
     "name": "Cavaillon"
    },
-   "description": ""
+   "description": null
   },
-  "availableAt": "2026-11-01",
+  "availableAt": "2027-01-01",
   "isLodgingFirstTimeAvailable": true,
   "paymentType": {
    "id": 2,
@@ -70,8 +70,8 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 401.68,
-  "areAgencyFeesRequested": false,
+  "totalRentAmountBaseBound": 405.49,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "startDateOfPublication": "2026-11-27",
@@ -134,16 +134,21 @@
     "name": "Cavaillon"
    },
    "isFurnished": true,
-   "prmMode": null,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
    "floor": {
     "id": 7,
     "ordering": 7,
     "code": "4",
     "label": "4"
    },
-   "kitchenType": "INDIVIDUAL",
-   "toiletType": "INDIVIDUAL",
-   "bathroomType": "INDIVIDUAL",
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
    "heatingMode": {
     "id": 9,
     "ordering": 9,
@@ -151,9 +156,9 @@
     "label": "Collectif autre",
     "commercialLabel": "Chauffage collectif autre compris dans les charges"
    },
-   "hotWaterType": "COLLECTIVE",
-   "coldWaterType": "COLLECTIVE",
-   "electricityType": "COLLECTIVE",
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
    "greenhouseGasCertificate": {
     "id": 8,
     "ordering": 8,
@@ -166,7 +171,7 @@
     "code": "NC",
     "label": "Non communiqué"
    },
-   "annualEnergyExpenditure": 0.0,
+   "annualEnergyExpenditure": null,
    "elevatorPresence": "UNKNOWN",
    "parkingCapacity": null,
    "parkingTypes": [],
@@ -175,13 +180,13 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": null,
-   "numberOfRoomsHousing": 0
+   "numberOfRoomsHousing": null
   },
   "residency": {
    "id": 7981,
    "guid": "297ae004-2dcf-4498-bff8-c7547305a82c",
    "reference": "7981",
-   "livingRules": "",
+   "livingRules": null,
    "type": {
     "id": 2,
     "ordering": 6,
@@ -196,13 +201,35 @@
     }
    },
    "lifeStyles": [],
-   "services": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    },
+    {
+     "id": 8,
+     "ordering": 9,
+     "code": "VEL",
+     "label": "Garage à vélo",
+     "isIncluded": false
+    },
+    {
+     "id": 9,
+     "ordering": 10,
+     "code": "LAV",
+     "label": "Laverie",
+     "isIncluded": false
+    }
+   ],
    "requiredWarrantyTypes": [],
-   "deliveredAt": "2026-11-01",
-   "constructionYear": 2026,
+   "deliveredAt": null,
+   "constructionYear": 1965,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-01",
+  "availableAt": "2027-01-01",
   "endDateOfPublication": "2026-12-26",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
@@ -213,18 +240,18 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 401.68,
-  "rentChargeAmount": null,
-  "rentParkingAmount": null,
+  "housingFeeBaseBound": 405.49,
+  "rentChargeAmount": 0.0,
+  "rentParkingAmount": 0.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": null,
-  "areAgencyFeesRequested": false,
+  "securityDepositAmount": 405.49,
+  "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": true,
+  "isRecent": false,
   "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
