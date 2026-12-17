@@ -1,17 +1,17 @@
 {
  "guid": "c8fbf636-6819-49a7-b406-28f7afeea58c",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-16T19:30:55+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-19T19:15:45+01:00",
- "absente_depuis": "2026-11-19T19:31:17+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-19T19:31:17+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-19T08:30:55+01:00",
+ "fiche_recuperee_le": "2026-12-17T08:31:03+01:00",
  "liste": {
   "id": 54794,
   "guid": "c8fbf636-6819-49a7-b406-28f7afeea58c",
@@ -62,7 +62,7 @@
    },
    "description": "Exclusivité - appartement 2 pièces de 50.3 m² à Bry-sur-Marne\n\n\n\n\nCet appartement offre un séjour et une cuisine, ainsi qu'une chambre.\n\n\n\n\nChauffage individuel. Une place de parking est incluse.\n\n\n\n\n"
   },
-  "availableAt": "2026-11-19",
+  "availableAt": "2026-12-17",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -77,7 +77,7 @@
   "startDateOfPublication": "2026-11-16",
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/medium/9e208749-b060-4b14-aab9-13b6c5d784ca",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/medium/9cb6a09d-cc4a-47ad-87bb-f94c2c688e69",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "MEDIUM"
@@ -102,15 +102,63 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/e96a97e6-3084-4b75-9359-a552b5c7b8a1",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/357e56d0-96de-4a35-a049-5a180c982e61",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/f008c2ef-cb8c-405f-afc3-08a718b7105c",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/6693f9b5-477d-4909-ba2c-c1dc514ef805",
     "urlContentType": "image/jpeg",
     "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/c6cc12c0-6473-49be-9c91-f1b7392593fd",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/d86cb17e-c54a-44ee-89f6-175e53cb3dc5",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/5c531b47-0877-4009-8fec-e557c1054a85",
+    "urlContentType": "image/jpeg",
+    "ordering": 4,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/efba4833-6e58-4db9-a66b-de175f35b9b5",
+    "urlContentType": "image/jpeg",
+    "ordering": 5,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/9c83cbed-7e27-4fde-a8f8-83ef99927d97",
+    "urlContentType": "image/jpeg",
+    "ordering": 6,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/131d1d8b-025c-4095-b2cf-d2d54bd5f125",
+    "urlContentType": "image/jpeg",
+    "ordering": 7,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/bed8fbbd-c9b5-41c4-8f96-07589e1ca8fa",
+    "urlContentType": "image/jpeg",
+    "ordering": 8,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/32/327f7a3b-8a6a-45e3-bc17-f5ca13cf9f45/large/296a3a11-766a-473b-a17d-1acfbbc7ccb1",
+    "urlContentType": "image/jpeg",
+    "ordering": 9,
     "dimension": "LARGE"
    }
   ],
@@ -166,16 +214,16 @@
    "coldWaterType": "COLLECTIVE",
    "electricityType": null,
    "greenhouseGasCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "energyPerformanceCertificate": {
     "id": 3,
     "ordering": 3,
     "code": "C",
     "label": "C"
-   },
-   "energyPerformanceCertificate": {
-    "id": 5,
-    "ordering": 5,
-    "code": "E",
-    "label": "E"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "YES",
@@ -213,7 +261,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-19",
+  "availableAt": "2026-12-17",
   "endDateOfPublication": "2027-11-15",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
