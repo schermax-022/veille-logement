@@ -1,0 +1,240 @@
+{
+ "guid": "6f476969-9ef4-440d-ae86-10748c572478",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-17T17:01:11+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-17T17:01:11+01:00",
+ "liste": {
+  "id": 57583,
+  "guid": "6f476969-9ef4-440d-ae86-10748c572478",
+  "reference": "57583",
+  "residency": {
+   "id": 6744,
+   "guid": "0b6c01bc-6316-4551-a97d-fc448467f029",
+   "reference": "6744",
+   "name": "2023",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65227,
+   "guid": "9ee276b9-ad8f-40d6-b3b5-2df2d5de9b1b",
+   "reference": "65227",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 42.66,
+   "municipality": {
+    "id": 35087,
+    "postcode": "94350",
+    "code": "94079",
+    "name": "Villiers-sur-Marne"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-01-08",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 915.68,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-17",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9e/9ee276b9-ad8f-40d6-b3b5-2df2d5de9b1b/medium/1dd9e231-9935-412e-81b5-c23ff4c90c94",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "À Villiers-sur-Marne, boulevard de Mulhouse, nous vous proposons un appartement de type T2, situé dans un quartier agréable, proche des commerces et des services.\n\nLe secteur bénéficie d’un accès aux transports en commun, notamment au RER E (gare de Villiers-sur-Marne – Le Plessis-Trévise) et à plusieurs lignes de bus, facilitant les déplacements vers Paris.",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57583,
+  "guid": "6f476969-9ef4-440d-ae86-10748c572478",
+  "reference": "57583",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9e/9ee276b9-ad8f-40d6-b3b5-2df2d5de9b1b/large/7a864daa-b62a-497d-9f8b-0d7843515556",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65227,
+   "guid": "9ee276b9-ad8f-40d6-b3b5-2df2d5de9b1b",
+   "reference": "65227",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 42.66,
+   "municipality": {
+    "id": 35087,
+    "postcode": "94350",
+    "code": "94079",
+    "name": "Villiers-sur-Marne"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 6744,
+   "guid": "0b6c01bc-6316-4551-a97d-fc448467f029",
+   "reference": "6744",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2020-01-14",
+   "constructionYear": 2020,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-08",
+  "endDateOfPublication": "2027-01-15",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "À Villiers-sur-Marne, boulevard de Mulhouse, nous vous proposons un appartement de type T2, situé dans un quartier agréable, proche des commerces et des services.\n\nLe secteur bénéficie d’un accès aux transports en commun, notamment au RER E (gare de Villiers-sur-Marne – Le Plessis-Trévise) et à plusieurs lignes de bus, facilitant les déplacements vers Paris.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 588.25,
+  "rentChargeAmount": 146.37,
+  "rentParkingAmount": 181.06,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 588.25,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
