@@ -1,0 +1,256 @@
+{
+ "guid": "a8ad375b-80ed-445c-bd24-7389aeedf0f7",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-17T14:45:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-17T14:45:49+01:00",
+ "liste": {
+  "id": 57831,
+  "guid": "a8ad375b-80ed-445c-bd24-7389aeedf0f7",
+  "reference": "57831",
+  "residency": {
+   "id": 3105,
+   "guid": "29893b46-a47d-41d1-948a-bf4265e36929",
+   "reference": "3105",
+   "name": "LILLE - TREVISE",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65429,
+   "guid": "f17de7f2-e690-461a-aad9-d0b78238db18",
+   "reference": "65429",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 75.17,
+   "municipality": {
+    "id": 22449,
+    "postcode": "59000",
+    "code": "59350",
+    "name": "Lille"
+   },
+   "description": "Un appartement de type 3 comprenant : une entrée / dégagement avec placard, une buanderie, une cuisine ouverte équipée, deux chambres avec placard, un séjour simple, une salle de bains, un wc séparé, une loggia."
+  },
+  "availableAt": "2027-01-15",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1119.91,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-17",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/f1/f17de7f2-e690-461a-aad9-d0b78238db18/medium/732fd6d4-b76b-49d4-befe-e0d65942895c",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A Lille, rue de Trévise, à proximité du métro \"Porte de Valenciennes\" et des axes routiers.\n\nNous vous proposons un appartement comprenant : une entrée / dégagement avec placard, une buanderie, une cuisine ouverte équipée, deux chambres avec placard, un séjour simple, une salle de bains, un wc séparé, une loggia.\n\nLe loyer charges comprises inclus un emplacement de stationnement et une cave.\n\nCondition d'éligibilité d’attribution :\nCatégorie de ménage - 2 personnes dont le plancher de ressources mensuelles dépasse 2 920€.\nCatégorie de ménage - 3 personnes dont le plancher de ressources mensuelles dépasse 3 511€.\n\nEn cas d'instruction, un conseiller prendra contact avec vous afin de vous indiquer l’éligibilité de votre dossier.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57831,
+  "guid": "a8ad375b-80ed-445c-bd24-7389aeedf0f7",
+  "reference": "57831",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/f1/f17de7f2-e690-461a-aad9-d0b78238db18/large/9c52cc7f-d8cc-4bcc-bfa1-c9cd31ddb511",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65429,
+   "guid": "f17de7f2-e690-461a-aad9-d0b78238db18",
+   "reference": "65429",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 75.17,
+   "municipality": {
+    "id": 22449,
+    "postcode": "59000",
+    "code": "59350",
+    "name": "Lille"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 13,
+    "ordering": 13,
+    "code": "10",
+    "label": "10"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 5,
+    "ordering": 5,
+    "code": "COU",
+    "label": "Collectif urbain",
+    "commercialLabel": "Chauffage collectif urbain compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "PCO",
+     "label": "Parking sous-terrain"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "CAV",
+     "label": "Cave"
+    }
+   ],
+   "outdoorTypes": [
+    {
+     "id": 4,
+     "ordering": 4,
+     "code": "LOG",
+     "label": "Loggia"
+    }
+   ],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 3105,
+   "guid": "29893b46-a47d-41d1-948a-bf4265e36929",
+   "reference": "3105",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2021,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-15",
+  "endDateOfPublication": "2027-01-15",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "A Lille, rue de Trévise, à proximité du métro \"Porte de Valenciennes\" et des axes routiers.\n\nNous vous proposons un appartement comprenant : une entrée / dégagement avec placard, une buanderie, une cuisine ouverte équipée, deux chambres avec placard, un séjour simple, une salle de bains, un wc séparé, une loggia.\n\nLe loyer charges comprises inclus un emplacement de stationnement et une cave.\n\nCondition d'éligibilité d’attribution :\nCatégorie de ménage - 2 personnes dont le plancher de ressources mensuelles dépasse 2 920€.\nCatégorie de ménage - 3 personnes dont le plancher de ressources mensuelles dépasse 3 511€.\n\nEn cas d'instruction, un conseiller prendra contact avec vous afin de vous indiquer l’éligibilité de votre dossier.\n\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 945.91,
+  "rentChargeAmount": 174.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 945.91,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
