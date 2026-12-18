@@ -1,0 +1,240 @@
+{
+ "guid": "61c98faf-2719-45cc-b256-13528c76465c",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-18T15:31:05+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-18T15:31:05+01:00",
+ "liste": {
+  "id": 57580,
+  "guid": "61c98faf-2719-45cc-b256-13528c76465c",
+  "reference": "57580",
+  "residency": {
+   "id": 9394,
+   "guid": "cab2d636-4dcd-4914-a7a4-dd7dadd81d8e",
+   "reference": "9394",
+   "name": "CHAVILLE - 32 ANATOLE FRANCE",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65225,
+   "guid": "b7a5bfb3-1f0e-4786-b9ef-c9ae73e069d7",
+   "reference": "65225",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 75.0,
+   "municipality": {
+    "id": 34972,
+    "postcode": "92370",
+    "code": "92022",
+    "name": "Chaville"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-09-12",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 996.07,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-18",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a5bfb3-1f0e-4786-b9ef-c9ae73e069d7/medium/94058686-65d1-4722-8060-c47dd120f1e2",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de Chaville (RUE ANATOLE FRANCE ), à proximité des commerces et des transports en commun, appartement de 4 pièces d'une superficie de  75m² situé au 2ème étage.\n\nChauffage collectif et sans ascenseur. \n\nLa gare la plus proche est celle de Chaville Rive Gauche (Transilien ligne N)\n\nDisponibilité prévisionnelle Décembre 2026. \n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": true,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57580,
+  "guid": "61c98faf-2719-45cc-b256-13528c76465c",
+  "reference": "57580",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a5bfb3-1f0e-4786-b9ef-c9ae73e069d7/large/73d150db-1f02-4dc0-883e-a6d8f9bd0a0f",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65225,
+   "guid": "b7a5bfb3-1f0e-4786-b9ef-c9ae73e069d7",
+   "reference": "65225",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 75.0,
+   "municipality": {
+    "id": 34972,
+    "postcode": "92370",
+    "code": "92022",
+    "name": "Chaville"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "energyPerformanceCertificate": {
+    "id": 6,
+    "ordering": 6,
+    "code": "F",
+    "label": "F"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 9394,
+   "guid": "cab2d636-4dcd-4914-a7a4-dd7dadd81d8e",
+   "reference": "9394",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "1966-01-01",
+   "constructionYear": 1966,
+   "lastRehabilitatedDate": "2024-06-30"
+  },
+  "availableAt": "2026-09-12",
+  "endDateOfPublication": "2027-01-16",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Dans la commune de Chaville (RUE ANATOLE FRANCE ), à proximité des commerces et des transports en commun, appartement de 4 pièces d'une superficie de  75m² situé au 2ème étage.\n\nChauffage collectif et sans ascenseur. \n\nLa gare la plus proche est celle de Chaville Rive Gauche (Transilien ligne N)\n\nDisponibilité prévisionnelle Décembre 2026. \n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 794.01,
+  "rentChargeAmount": 202.06,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 794.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
