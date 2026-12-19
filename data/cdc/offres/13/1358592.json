@@ -1,17 +1,17 @@
 {
  "guid": "1358592",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-03T18:05:38+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-07T17:04:02+01:00",
- "absente_depuis": "2026-12-07T17:19:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-07T17:19:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-03T18:05:38+01:00",
+ "fiche_recuperee_le": "2026-12-19T17:49:47+01:00",
  "liste": {
   "guid": "1358592",
   "id_lot": "1358592",
@@ -54,18 +54,23 @@
    {
     "libelle": "Dépôt de garantie",
     "valeur": "1 667,00 €"
+   },
+   {
+    "libelle": "Facture d'énergie estimée",
+    "valeur": "563,00 €"
    }
   ],
   "gamme": "Logement intermédiaire",
   "les_plus": [
    "Ascenseur",
    "Eau chaude comprise",
-   "Parking"
+   "Eau froide comprise"
   ],
   "caracteristiques": {
    "Logement": [
     "Ascenseur",
     "Eau chaude comprise",
+    "Eau froide comprise",
     "Parking",
     "Visiophonie",
     "Gaz",
@@ -81,7 +86,13 @@
   "code_postal": "92190",
   "telephone": "0972153271",
   "photos": [
-   "https://referentiel-photos.cdc-habitat.fr/photos/BCDE4A543E856815C1258EC2005C445B.jpg"
+   "https://referentiel-photos.cdc-habitat.fr/photos/E439AAE68ECC6BBEC1258EB200326520.png",
+   "https://referentiel-photos.cdc-habitat.fr/photos/BCDE4A543E856815C1258EC2005C445B.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/6F1F81BA9FF4C519C1258EC8003B6AEF.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/FAEC9B90F3999FFBC1258E7D004DDF02.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/C2A939E47CE41600C1258E7D004DD69B.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/638914C79344B3A5C1258E7D004DBD56.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/E5CB272F1310B97CC1258E7D004DBFAC.jpg"
   ],
   "latitude": 48.82114,
   "longitude": 2.22887
