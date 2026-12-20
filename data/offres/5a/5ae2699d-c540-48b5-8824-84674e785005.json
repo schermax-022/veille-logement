@@ -1,17 +1,17 @@
 {
  "guid": "5ae2699d-c540-48b5-8824-84674e785005",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-13T12:19:55+02:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-10-14T19:05:15+02:00",
- "absente_depuis": "2026-10-14T20:02:20+02:00",
- "absences": 2,
- "retrait_detecte": "2026-10-14T20:02:20+02:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-14T08:41:57+02:00",
+ "fiche_recuperee_le": "2026-12-20T12:30:54+01:00",
  "liste": {
   "id": 51878,
   "guid": "5ae2699d-c540-48b5-8824-84674e785005",
@@ -60,9 +60,9 @@
     "code": "92044",
     "name": "Levallois-Perret"
    },
-   "description": "Exclusivité - appartement 3 pièces de 52.0 m² à LEVALLOIS PERRET  Sans frais d'agence.  L'appartement comprend notamment un séjour, une cuisine et deux chambres.  Le bâtiment présente la présence d'un ascenseur et se situe au 3e étage.  Chauffage collectif.  Le bien est desservi par la ligne 3 du métro avec les stations Pont de Levallois - Bécon et Anatole France à proximité. Commerces autour du bien."
+   "description": "Exclusivité - appartement 3 pièces de 52.0 m² à LEVALLOIS PERRET  Sans frais d'agence.  L'appartement comprend notamment un séjour, une cuisine et deux chambres.  Le bâtiment présente la présence d'un ascenseur et se situe au 3e étage.  Chauffage collectif.  Le bien est desservi par la ligne 3 du métro avec les stations Pont de Levallois - Bécon et Anatole France à proximité. Commerces autour du bien.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-10-14",
+  "availableAt": "2026-12-20",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -77,7 +77,7 @@
   "startDateOfPublication": "2026-10-13",
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/medium/c042f96a-7081-4fb7-9183-94844588fcc5",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/medium/1e13ecdd-0603-4420-b330-81354ab1803c",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "MEDIUM"
@@ -102,21 +102,105 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/4da6bd23-11f2-4b88-a948-69e6f5a3710e",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/98fc65cb-f717-4953-a043-57f72c691d10",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/3ed25725-c8d1-4d96-ab67-f562c6e08280",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/42da6ed7-c17a-4a7e-b107-39e137cf4153",
     "urlContentType": "image/jpeg",
     "ordering": 1,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/c921c51c-eb1a-44a1-9ea8-2aad1cda0f33",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/5571ad51-a224-424c-bfe6-6eb43ff800e9",
     "urlContentType": "image/jpeg",
     "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/ec3c6f2b-3543-45bd-bd2e-eacfc057ad05",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/f360e8fc-d075-420c-a57c-3f2d9b18ddaf",
+    "urlContentType": "image/jpeg",
+    "ordering": 4,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/2496681f-9fde-40f6-8580-2ff50d90f6aa",
+    "urlContentType": "image/jpeg",
+    "ordering": 5,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/01d66ad1-45d6-489c-9718-aafcbc7f2d92",
+    "urlContentType": "image/jpeg",
+    "ordering": 6,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/550502db-1b56-4427-b47a-9ea21070e2e6",
+    "urlContentType": "image/jpeg",
+    "ordering": 7,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/66e95d3a-cdb0-47b7-901d-faa9789ec84c",
+    "urlContentType": "image/jpeg",
+    "ordering": 8,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/182af6e5-956f-498d-91fb-41d7fc5f026b",
+    "urlContentType": "image/jpeg",
+    "ordering": 9,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/58aaa49e-a38a-4cf2-9d24-0533f1e3e1a6",
+    "urlContentType": "image/jpeg",
+    "ordering": 10,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/2be8b7f4-0b2f-4e32-9c9e-5521308a35a3",
+    "urlContentType": "image/jpeg",
+    "ordering": 11,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/ad60d75b-e39c-42a6-abe7-3701c640c0e7",
+    "urlContentType": "image/jpeg",
+    "ordering": 12,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/f6d86ba9-8020-4042-a2a8-4f222baa962b",
+    "urlContentType": "image/jpeg",
+    "ordering": 13,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/74614900-644b-4d29-98ed-bfe183c37ba1",
+    "urlContentType": "image/jpeg",
+    "ordering": 14,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/33fb08fb-4774-4577-a61c-f9a0b42cdc1e",
+    "urlContentType": "image/jpeg",
+    "ordering": 15,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d6/d633e761-0e52-4a2b-8f24-397b7be9b960/large/a0a341eb-fd12-4d8e-9fa1-ef8c82e8a5a9",
+    "urlContentType": "image/jpeg",
+    "ordering": 16,
     "dimension": "LARGE"
    }
   ],
@@ -184,7 +268,7 @@
     "label": "D"
    },
    "annualEnergyExpenditure": null,
-   "elevatorPresence": "YES",
+   "elevatorPresence": "NO",
    "parkingCapacity": null,
    "parkingTypes": [],
    "isKitchenEquipped": false,
@@ -192,7 +276,7 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": false,
-   "numberOfRoomsHousing": 1
+   "numberOfRoomsHousing": 2
   },
   "residency": {
    "id": 4292,
@@ -219,7 +303,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-10-14",
+  "availableAt": "2026-12-20",
   "endDateOfPublication": "2027-10-12",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,

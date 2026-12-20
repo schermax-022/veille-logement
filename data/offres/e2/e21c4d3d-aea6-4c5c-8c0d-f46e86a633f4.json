@@ -1,17 +1,17 @@
 {
  "guid": "e21c4d3d-aea6-4c5c-8c0d-f46e86a633f4",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-09T19:30:58+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-16T08:15:44+01:00",
- "absente_depuis": "2026-12-16T08:30:59+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-16T08:30:59+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-15T08:30:57+01:00",
+ "fiche_recuperee_le": "2026-12-20T12:30:54+01:00",
  "liste": {
   "id": 57248,
   "guid": "e21c4d3d-aea6-4c5c-8c0d-f46e86a633f4",
@@ -62,7 +62,7 @@
    },
    "description": "A LOUER - BEZONS  IN'LI vous propose ce studio de 31,20 m² disponible à la location. Situé au 1er étage il est composé d'une entrée avec rangement, d'un séjour et kitchenette ouverte, d'une salle d'eau et WC.  Chauffage collectif gaz.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-12-15",
+  "availableAt": "2026-12-20",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -77,8 +77,8 @@
   "startDateOfPublication": "2026-12-09",
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/medium/9d460bc2-d037-4111-bca3-05d86b28c711",
-    "urlContentType": "image/png",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/medium/d7e7ad12-2504-432b-8ce0-c789d9673315",
+    "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "MEDIUM"
    }
@@ -102,15 +102,27 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/5fb1f664-ef82-4b6b-b94d-fc28a4e6e18d",
-    "urlContentType": "image/png",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/4be7af13-7c57-4961-960d-99b5ed9788fe",
+    "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/c907dbce-d4d0-4e3c-863b-20c8b796db1f",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/477e3637-81bf-4026-8e34-227ed329b0da",
     "urlContentType": "image/jpeg",
     "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/592ca7c9-db6d-4ea7-9b59-14823ccf649d",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/9c/9cdf284c-73bf-4643-b0d8-8cf62abaa535/large/eaa19934-2781-4219-aec0-cbce59bff9ba",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
     "dimension": "LARGE"
    }
   ],
@@ -166,16 +178,16 @@
    "coldWaterType": "COLLECTIVE",
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "energyPerformanceCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "YES",
@@ -213,7 +225,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-12-15",
+  "availableAt": "2026-12-20",
   "endDateOfPublication": "2027-12-08",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
