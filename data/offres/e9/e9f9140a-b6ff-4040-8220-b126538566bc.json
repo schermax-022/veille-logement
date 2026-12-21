@@ -1,0 +1,235 @@
+{
+ "guid": "e9f9140a-b6ff-4040-8220-b126538566bc",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-21T14:15:54+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-21T14:15:54+01:00",
+ "liste": {
+  "id": 57822,
+  "guid": "e9f9140a-b6ff-4040-8220-b126538566bc",
+  "reference": "57822",
+  "residency": {
+   "id": 9398,
+   "guid": "4d35cc45-7d34-4e9e-a968-984dce1d92f0",
+   "reference": "9398",
+   "name": "LE CLOS DES 4 VENTS",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65420,
+   "guid": "7d6d479b-9f86-40ef-b42a-c3eb40917ccd",
+   "reference": "65420",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 76.09,
+   "municipality": {
+    "id": 35382,
+    "postcode": "97400",
+    "code": "97411",
+    "name": "Saint-Denis"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-01-28",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1205.51,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-21",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/7d/7d6d479b-9f86-40ef-b42a-c3eb40917ccd/medium/b4ce2bf0-ba59-44e4-b8d8-496ff94064c3",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A LOUER DANS UNE RESIDENCE NEUVE - LE CLOS DES 4 VENTS\n\nCette résidence offre un cadre de vie agréable et confortable, adapté aux besoins du quotidien. Située à Sainte-Clotilde, la résidence Le CLOS DES 4 VENTS bénéficie d'un emplacement privilégié à proximité des commerces, des établissements scolaires, des transports en commun et des principaux services.\nAdresse : 1 Rue des quatre vents\nLivraison prévisionnelle (sous réserve) : janvier 2027\n\n",
+  "isRecent": true,
+  "isNewLodging": true,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 57822,
+  "guid": "e9f9140a-b6ff-4040-8220-b126538566bc",
+  "reference": "57822",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/7d/7d6d479b-9f86-40ef-b42a-c3eb40917ccd/large/43e24875-da5a-46af-9891-ee949b65342d",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65420,
+   "guid": "7d6d479b-9f86-40ef-b42a-c3eb40917ccd",
+   "reference": "65420",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 76.09,
+   "municipality": {
+    "id": 35382,
+    "postcode": "97400",
+    "code": "97411",
+    "name": "Saint-Denis"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 11,
+    "ordering": 11,
+    "code": "NXX",
+    "label": "Non communiqué",
+    "commercialLabel": "Mode de chauffage non communiqué"
+   },
+   "hotWaterType": "COLLECTIVE",
+   "coldWaterType": "COLLECTIVE",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 9398,
+   "guid": "4d35cc45-7d34-4e9e-a968-984dce1d92f0",
+   "reference": "9398",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2027-01-28",
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-28",
+  "endDateOfPublication": "2027-01-09",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "A LOUER DANS UNE RESIDENCE NEUVE - LE CLOS DES 4 VENTS\n\nCette résidence offre un cadre de vie agréable et confortable, adapté aux besoins du quotidien. Située à Sainte-Clotilde, la résidence Le CLOS DES 4 VENTS bénéficie d'un emplacement privilégié à proximité des commerces, des établissements scolaires, des transports en commun et des principaux services.\nAdresse : 1 Rue des quatre vents\nLivraison prévisionnelle (sous réserve) : janvier 2027\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 1070.37,
+  "rentChargeAmount": 135.14,
+  "rentParkingAmount": null,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1070.37,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": true,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
