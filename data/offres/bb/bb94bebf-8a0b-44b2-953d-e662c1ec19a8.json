@@ -1,0 +1,248 @@
+{
+ "guid": "bb94bebf-8a0b-44b2-953d-e662c1ec19a8",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-21T10:45:49+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-21T10:45:49+01:00",
+ "liste": {
+  "id": 58156,
+  "guid": "bb94bebf-8a0b-44b2-953d-e662c1ec19a8",
+  "reference": "58156",
+  "residency": {
+   "id": 9342,
+   "guid": "a4986b28-c316-44e7-bce2-a5cb054638f5",
+   "reference": "9342",
+   "name": "LIMAY - ROBESPIERRE-.",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65665,
+   "guid": "076c4c84-86c3-4270-9650-00a2daaa9e2b",
+   "reference": "65665",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 73.12,
+   "municipality": {
+    "id": 29656,
+    "postcode": "75017",
+    "code": "75117",
+    "name": "Paris 17e Arrondissement"
+   },
+   "description": "Appartement de type 3 situé en centre ville"
+  },
+  "availableAt": "2026-12-11",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1853.79,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-21",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/07/076c4c84-86c3-4270-9650-00a2daaa9e2b/medium/c63084e9-1196-41d9-b7b0-d9c431cc9b53",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de PARIS 17ème située rue Jacques Kellner, nous vous proposons un appartement de 3 pièces, au 6ème étage (avec ascenseur) d'une superficie de 73 m², le mode de chauffage étant Collectif au gaz.\nVous bénéficierez de toutes les commodités à proximité des (commerces, infrastructures éducatives et & sportives, scolaires (écoles maternelles, primaires, collèges), des transports en commun, vous pouvez emprunter plusieurs métros ainsi qu'un service de Bus interurbains qui désertent plusieurs quartiers ainsi que des villes voisines.\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": true,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58156,
+  "guid": "bb94bebf-8a0b-44b2-953d-e662c1ec19a8",
+  "reference": "58156",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/07/076c4c84-86c3-4270-9650-00a2daaa9e2b/large/9e0f6609-680b-4cd1-a3e9-a535a02cf375",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65665,
+   "guid": "076c4c84-86c3-4270-9650-00a2daaa9e2b",
+   "reference": "65665",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 73.12,
+   "municipality": {
+    "id": 29656,
+    "postcode": "75017",
+    "code": "75117",
+    "name": "Paris 17e Arrondissement"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 9,
+    "ordering": 9,
+    "code": "6",
+    "label": "6"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 1,
+    "ordering": 1,
+    "code": "COG",
+    "label": "Collectif gaz",
+    "commercialLabel": "Chauffage collectif gaz compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "energyPerformanceCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 3
+  },
+  "residency": {
+   "id": 9342,
+   "guid": "a4986b28-c316-44e7-bce2-a5cb054638f5",
+   "reference": "9342",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 1992,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-11",
+  "endDateOfPublication": "2027-01-04",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Dans la commune de PARIS 17ème située rue Jacques Kellner, nous vous proposons un appartement de 3 pièces, au 6ème étage (avec ascenseur) d'une superficie de 73 m², le mode de chauffage étant Collectif au gaz.\nVous bénéficierez de toutes les commodités à proximité des (commerces, infrastructures éducatives et & sportives, scolaires (écoles maternelles, primaires, collèges), des transports en commun, vous pouvez emprunter plusieurs métros ainsi qu'un service de Bus interurbains qui désertent plusieurs quartiers ainsi que des villes voisines.\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 1596.67,
+  "rentChargeAmount": 257.12,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 1596.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
