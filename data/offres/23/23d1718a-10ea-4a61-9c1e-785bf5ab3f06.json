@@ -1,17 +1,17 @@
 {
  "guid": "23d1718a-10ea-4a61-9c1e-785bf5ab3f06",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-24T16:01:11+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-15T09:15:46+01:00",
- "absente_depuis": "2026-12-15T09:30:58+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-15T09:30:58+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T16:01:11+01:00",
+ "fiche_recuperee_le": "2026-12-21T14:46:05+01:00",
  "liste": {
   "id": 53040,
   "guid": "23d1718a-10ea-4a61-9c1e-785bf5ab3f06",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-24",
+  "startDateOfPublication": "2026-12-21",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/fc/fc7a80e0-78e4-445e-8892-eff34d057720/medium/390cc1e4-671a-4c71-a154-0a8c3b8fab99",
@@ -84,7 +84,7 @@
    }
   ],
   "description": "Situé avenue de Saint-Menet dans le 11e arrondissement de Marseille, ce logement bénéficie d’un environnement pratique, à proximité des commerces, des établissements scolaires, des services de santé et des commodités nécessaires au quotidien.\n\nLe secteur de Saint-Menet offre un cadre de vie mêlant habitat résidentiel, commerces et zones d’activités. Sa situation à l’est de Marseille permet de profiter des services de proximité tout en bénéficiant d’un accès facilité aux communes voisines et aux espaces naturels environnants.\n\nLes transports en commun permettent de rejoindre les différents quartiers de Marseille ainsi que les communes de l’est de la métropole, notamment Aubagne, selon les dessertes disponibles.\n\nLa proximité de l’autoroute A50 et des axes routiers structurants facilite les déplacements vers le centre de Marseille, Aubagne, La Penne-sur-Huveaune et les principaux pôles d’activité du secteur.\n\nCe logement offre un cadre de vie fonctionnel, alliant proximité des services, mobilité et accessibilité au sein de la métropole marseillaise. \n\nPossibilité de louer un stationnement en supplément du loyer : \n- Parking simple 43,46€ \n- Parking double 53,57€ ",
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "candidacy": null,
   "orientationCode": null,
@@ -108,7 +108,7 @@
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/fc/fc7a80e0-78e4-445e-8892-eff34d057720/large/74b9c662-28a9-4eb0-8be7-114e58dc2e48",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/fc/fc7a80e0-78e4-445e-8892-eff34d057720/large/c8d859b0-dded-4d4f-bf1a-db988891f6f9",
     "urlContentType": "image/png",
     "ordering": 1,
     "dimension": "LARGE"
@@ -166,16 +166,16 @@
    "coldWaterType": null,
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
    },
    "energyPerformanceCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "YES",
@@ -210,7 +210,7 @@
    "services": [],
    "requiredWarrantyTypes": [],
    "deliveredAt": null,
-   "constructionYear": null,
+   "constructionYear": 2026,
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-01-21",
@@ -235,7 +235,7 @@
   "rentAnnexChargesIncluded": null,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
