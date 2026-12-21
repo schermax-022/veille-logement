@@ -1,17 +1,17 @@
 {
  "guid": "4988d848-4747-4e23-b30f-42216dad7bea",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-10T19:52:52+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-20T14:30:55+01:00",
- "absente_depuis": "2026-11-20T14:45:43+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-20T14:45:43+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-10T19:52:52+01:00",
+ "fiche_recuperee_le": "2026-12-21T12:01:15+01:00",
  "liste": {
   "id": 52885,
   "guid": "4988d848-4747-4e23-b30f-42216dad7bea",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-10",
+  "startDateOfPublication": "2026-12-21",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/11/11213115-f8d1-4251-bef8-aff4983217f7/medium/b4758c1e-bcc2-4f0d-b5b5-4442338305ad",
@@ -84,7 +84,7 @@
    }
   ],
   "description": "Situé rue André Allar dans le 15e arrondissement de Marseille, ce logement bénéficie d’un environnement urbain en développement, à proximité des commerces, des établissements scolaires, des services de santé et des commodités essentielles du quotidien.\n\nLe secteur profite de la dynamique des quartiers nord de Marseille et de la proximité de plusieurs zones d’activités et pôles commerciaux. Les habitants peuvent également accéder aux équipements sportifs et culturels ainsi qu’aux services des quartiers environnants.\n\nLes transports en commun permettent de rejoindre le centre-ville, la gare Saint-Charles et les différents secteurs de l’agglomération, selon les dessertes disponibles.\n\nLa proximité des axes routiers, notamment l’A55 et les grands boulevards, facilite les déplacements vers le centre de Marseille, les quartiers nord, Marignane et les communes de l’ouest de la métropole.\n\nCe logement offre un cadre de vie pratique, alliant proximité des services, accès aux pôles d’activité et mobilité au sein de la métropole marseillaise.",
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "candidacy": null,
   "orientationCode": null,
@@ -166,16 +166,16 @@
    "coldWaterType": null,
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
    },
    "energyPerformanceCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "YES",
@@ -210,7 +210,7 @@
    "services": [],
    "requiredWarrantyTypes": [],
    "deliveredAt": null,
-   "constructionYear": null,
+   "constructionYear": 2026,
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-01-20",
@@ -235,7 +235,7 @@
   "rentAnnexChargesIncluded": null,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
