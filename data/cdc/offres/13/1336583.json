@@ -1,25 +1,25 @@
 {
  "guid": "1336583",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-17T15:49:02+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-19T16:19:25+01:00",
- "absente_depuis": "2026-11-19T16:49:11+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-19T16:49:11+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-17T15:49:02+01:00",
+ "fiche_recuperee_le": "2026-12-22T19:35:33+01:00",
  "liste": {
   "guid": "1336583",
   "id_lot": "1336583",
   "id_article": "1362539",
   "categorie": "intermediaire",
   "loyer_cc": 707.64,
-  "latitude": 44.82574,
-  "longitude": -0.54675,
+  "latitude": 44.82552,
+  "longitude": -0.54652,
   "programme": "19404",
   "url": "https://www.cdc-habitat.fr/annonces-immobilieres/location/nouvelle-aquitaine/gironde/bordeaux/1336583",
   "resume": "2 pièces - 7ème étage - 48m²",
@@ -57,7 +57,7 @@
    },
    {
     "libelle": "Facture d'énergie estimée",
-    "valeur": "311,00 €"
+    "valeur": "272,00 €"
    },
    {
     "libelle": "Zone soumise à encadrement des loyers",
@@ -77,8 +77,17 @@
    }
   ],
   "gamme": "Logement intermédiaire",
-  "les_plus": [],
+  "les_plus": [
+   "Eau chaude comprise",
+   "Cuisine aménagée",
+   "Gaz"
+  ],
   "caracteristiques": {
+   "Logement": [
+    "Eau chaude comprise",
+    "Cuisine aménagée",
+    "Gaz"
+   ],
    "Résidence et parties communes": [
     "Balcon / Terrasse / Loggia",
     "Ascenseur",
@@ -92,22 +101,26 @@
   },
   "dpe": {
    "classe": "A",
-   "valeur": 62.0
+   "valeur": 59.0
   },
   "ges": {
    "classe": "A",
    "valeur": null
   },
-  "description": "2 pièces –\n7ème étage – 48m²\n707,64 €\nVoir ce logement\n2 pièces –\n9ème étage – 48m²\n782,89 €\nVoir ce logement\n2 pièces –\n4ème étage – 48m²\n782,99 €\nVoir ce logement\nDécouvrir la résidence",
+  "description": "SANS HONORAIRES.\nT2 QUAI PALUDATE dans résidence neuve comprenant entrée, séjour avec cuisine ouverte, salle de bains avec wc, chambre et balcon.\nChauffage compris et proche des commodités.\nZone soumise à encadrement des loyers\nloyer de référence majoré : 748,80 EUR\nloyer de base : 600,00 EUR\ncomplément de loyer : 0,00 EUR\nRéférence à rappeler lors de nos échanges : B303 - 393672\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
   "adresse": "66 BOULEVARD DES FRERES MOGA",
   "ville": "BORDEAUX",
   "code_postal": "33800",
   "telephone": "0972153303",
   "photos": [
-   "https://referentiel-photos.cdc-habitat.fr/photos/4618DD89126218B4C1258E9800679B1D.jpg"
+   "https://referentiel-photos.cdc-habitat.fr/photos/4618DD89126218B4C1258E9800679B1D.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/313D570697B43C89C1258EB2004FC0FC.png",
+   "https://referentiel-photos.cdc-habitat.fr/photos/65E18553D301249FC1258EB2004FB9E2.png",
+   "https://referentiel-photos.cdc-habitat.fr/photos/94A1D02A7ADEC779C1258EB2004FB6E1.png",
+   "https://referentiel-photos.cdc-habitat.fr/photos/8078B1D3CE61D83EC1258E8E0050D005.jpg"
   ],
-  "latitude": 44.82574,
-  "longitude": -0.54675
+  "latitude": 44.82552,
+  "longitude": -0.54652
  },
  "fiche_essais": 0
 }
