@@ -10,7 +10,7 @@
  "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
- "fiche_statut": "ok",
+ "fiche_statut": "erreur : HTTP 410 sur /demands/public/offer-showcase-details : {\"code\":\"DEM44E410\",\"data\":null,\"message\":\"La donnée recherchée n'est plus disponible\"}",
  "fiche_recuperee_le": "2026-12-21T15:45:58+01:00",
  "liste": {
   "id": 50179,
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-12-21",
+  "startDateOfPublication": null,
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/0c/0c470af2-90d6-4220-8a31-97fbf809eb45/medium/de4a3328-4fb6-4bcf-8ff3-8bc20e138768",
@@ -241,5 +241,5 @@
   "rentType": "RENT_STANDARD",
   "totalRentAmountMax": null
  },
- "fiche_essais": 0
+ "fiche_essais": 1
 }
