@@ -1,17 +1,17 @@
 {
  "guid": "1013207f-0135-4907-a6fe-fbbebdb3983f",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-08T15:15:44+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-08T15:15:44+01:00",
+ "fiche_recuperee_le": "2026-12-22T11:16:02+01:00",
  "liste": {
   "id": 56964,
   "guid": "1013207f-0135-4907-a6fe-fbbebdb3983f",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-12-08",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/3e/3e894ac5-261e-44e0-b641-1c05ca2453c2/medium/ac3b16bc-2034-4798-9c03-b90580ebec05",
@@ -187,7 +187,7 @@
    "id": 1566,
    "guid": "212b799a-a13f-40dc-acd7-ba4956deaec4",
    "reference": "1566",
-   "livingRules": "Animaux non admis.\nGarantie VISALE à souscrire si éligible.\nDépôt de garantie à verser dès la signature de bail.\nModalités de fonctionnement internes à valider.",
+   "livingRules": "Animaux non admis\nDépôt de garantie à verser dès la signature de bail\nModalités de fonctionnement internes à valider",
    "type": {
     "id": 2,
     "ordering": 6,
@@ -275,7 +275,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-01-01",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2026-12-31",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Résidence de 2022,  située rue Crépet 69007 LYON.\nIdéalement située à Lyon 7ème. Quartier Jean Macé.\nCommerces, supermarché et établissements scolaires à proximité.\nTransports en commun: Métro B station: \"Jean Macé\".\n \nAppartement meublé et équipé, situé au 5 ème étage avec ascenseur.\nLogement disponible à partir du 01/01/2027 pour une redevance mensuelle incluant les charges générales, une provision d’eau chaude et d’eau froide, une provision de chauffage et l’électricité.\nLe mode de chauffage est collectif.\n\nMerci de situer l'environnement avant de postuler à une offre.\nLa date limite de dépôt de candidature n’est pas contractuelle.\n\nAnimaux non admis\nDépôt de garantie à verser dès la signature de bail\n\n\n\n\n",
@@ -294,32 +294,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   },
-   {
-    "id": 1,
-    "ordering": 2,
-    "code": "ETU",
-    "label": "Etudiant",
-    "type": "BOOLEAN",
-    "group": "PROFILE",
-    "boolValue": true,
-    "intStartValue": null,
-    "intEndValue": null,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
