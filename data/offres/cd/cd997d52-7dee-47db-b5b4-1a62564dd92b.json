@@ -1,17 +1,17 @@
 {
  "guid": "cd997d52-7dee-47db-b5b4-1a62564dd92b",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T22:17:18+02:00",
+ "fiche_recuperee_le": "2026-12-22T16:01:27+01:00",
  "liste": {
   "id": 3950,
   "guid": "cd997d52-7dee-47db-b5b4-1a62564dd92b",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/09/0902a4e2-1e8d-4e92-811c-c47cc07b40ce/medium/ce144890-6888-4a6b-9d2e-33d284811e87",
@@ -254,7 +254,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-10-31",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-21",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La Résidence offre un cadre de vie idéal pour les jeunes actifs en mobilité. Située en plein cœur de Nantes, quartier Graslin / Cours Cambronne, cette résidence est parfaite pour ceux qui cherchent un logement pratique et convivial. La résidence Belem propose des logements fonctionnels ainsi que des espaces communs entièrement refaits (salle d’animation, espace ateliers cuisine, patio …) \nPrésence de professionnels qui vous accompagnent dans vos démarches, vous orientent pour accéder à vos droits et peuvent vous guider dans votre projet.\n\nLogement meuble et équipé\n\n",
@@ -273,20 +273,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
