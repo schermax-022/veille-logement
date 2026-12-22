@@ -4,14 +4,14 @@
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-22T14:15:50+01:00",
- "absente_depuis": "2026-12-22T14:31:02+01:00",
- "absences": 1,
+ "absente_depuis": null,
+ "absences": 0,
  "retrait_detecte": null,
  "remises_en_ligne": 0,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:47:43+02:00",
+ "fiche_recuperee_le": "2026-12-22T14:45:52+01:00",
  "liste": {
   "id": 5391,
   "guid": "e090fe08-12ab-49f3-b951-d3c38b36f346",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": true,
   "agencyFeesAmount": 10.0,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/b8/b834a17d-2a29-4d3a-88bb-fd6a27bf3637/medium/9f5fd5c7-f76e-4655-9870-ff9a060c202e",
@@ -249,10 +249,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-01-16",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "Résidence de 98 logements de 20 et 30 m2, équipés et meublés. \nA 30 minutes  à pieds du centre ville\n\n",
+  "description": "Résidence construite en 2017, de 98 logements, T1 de 20 et 30 m2\nSalle d’eau (douche, lavabo, miroir) et WC individuels,\nMobilier de base (lit, literie, table-bureau, chaise, cubes de rangement, armoire-penderie intégrée),\nKitchenettes avec évier inox et meuble sous évier,\nRéfrigérateur à la location ou à l’achat (10€ par mois), et plaques non fournies avec possibilité d'achat à la résidence.\nParking sous-terrain de 33 places avec garage deux roues.\nEspace collectif : cuisine commune à disposition, salle de détente avec tv, jeux, espace extérieur, laverie, parking, wifi, local vélo.\nPrésence d’un veilleur de nuit et week-end et système de vidéosurveillance 24/24\nAccès à la résidence par lecteur de badge sur les entrées principales,\nWIFI dans les espaces collectifs,\nLaverie sur place.\nA 30 minutes à pieds du centre ville, FRAIS D'ADHESION A L'ASSOCIATION DE 5 euros/SEMESTRE \n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -268,7 +268,20 @@
   "agencyFeesAmount": 10.0,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 29,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
