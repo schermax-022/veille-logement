@@ -1,17 +1,17 @@
 {
  "guid": "8ff26761-4bb9-4e5b-bd6b-cfc970602f9d",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:52:02+02:00",
+ "fiche_recuperee_le": "2026-12-22T16:15:47+01:00",
  "liste": {
   "id": 4882,
   "guid": "8ff26761-4bb9-4e5b-bd6b-cfc970602f9d",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/a3/a3b6c00c-bc16-4ccb-be94-322b4a40d0a0/medium/6a00e746-6390-4abb-a528-dffd771b5e65",
@@ -261,7 +261,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-12-18",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-21",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence propose 20 logements meublés équipés d’une kitchenette, d’une salle d’eau, d’un mobilier sur mesure très fonctionnel. L’immeuble est situé à Saint-Brévin-Les-Pins à proximité des commerces, des équipements culturels et de nombreux services. La résidence du Bodon dispose de places de parking. Elle s’anime au sein des espaces de convivialité spécifiquement dédiés à la rencontre et à l’échange au rythme des soirées régulièrement proposées.\n\nLogement meublé T1 de 19.78m² comprenant lit, table, chaises, coin cuisine avec 2 plaques de cuisson, évier petit réfrigérateur et des rangements.\nSalle d'eau privative avec WC et lavabo. \n\nPossibilité place de parking pour 25 € par mois.",
@@ -280,20 +280,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

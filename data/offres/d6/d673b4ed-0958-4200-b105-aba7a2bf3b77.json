@@ -1,17 +1,17 @@
 {
  "guid": "d673b4ed-0958-4200-b105-aba7a2bf3b77",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:24:23+02:00",
+ "fiche_recuperee_le": "2026-12-22T16:15:47+01:00",
  "liste": {
   "id": 9375,
   "guid": "d673b4ed-0958-4200-b105-aba7a2bf3b77",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/42/42b8a5c4-8555-464a-9383-88e6fc057de1/medium/219a9201-ceb9-4ebf-9d63-5afc5476dd1d",
@@ -271,7 +271,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-06-02",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-21",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
   "description": "La Résidence des Jardins du Tanchet est située aux Sables-d'Olonne, à deux pas de la mer.\nElle propose des logements studios, meublés et équipés de 20 m2, idéalement conçu pour répondre aux besoin des jeunes actifs.\nLa résidence comporte également des espaces communs : une laverie, un garage pour 2 roues et un parking privé sécurisé.\nLes charges (eau, électricité, chauffage) sont incluses dans le montant du loyer.\n\nStudio meublé Neuf  de 20 m² comprenant une cuisine et pièce de vie aménagées, une salle d’eau et un WC individuel disponible début juin 2025.\n\n",
@@ -290,20 +290,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": true,

@@ -1,17 +1,17 @@
 {
  "guid": "fdb7bec4-1e0a-44b9-9ca9-9c872be6db8c",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-14T23:45:49+01:00",
- "absente_depuis": "2026-12-15T00:01:08+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-15T00:01:08+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:24:23+02:00",
+ "fiche_recuperee_le": "2026-12-22T16:15:47+01:00",
  "liste": {
   "id": 27796,
   "guid": "fdb7bec4-1e0a-44b9-9ca9-9c872be6db8c",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-15",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/a5/a5e35491-4ba9-41cc-a844-a9dfdbabeb33/medium/b1855eb5-3386-42f4-84f0-57b3c6072e65",
@@ -239,7 +239,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-12-12",
-  "endDateOfPublication": "2026-12-14",
+  "endDateOfPublication": "2027-12-21",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Aux portes de Nantes, située Route de Clisson, la résidence « la Tonnelière » disposant d'un grand jardin vous propose des logements meublés et conventionnés à l’APL. Vous pouvez y séjourner en toute indépendance, quelques jours ou plusieurs mois.\nA 2 minutes à pied, vous accéderez à la station de tram/train (10 minutes du centre-ville de Nantes). Autour de la résidence, vous aurez accès à un vaste choix d’activités et loisirs.\n\nLogement T1' de 22 m², meublé et équipé\n\n",
@@ -258,20 +258,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
