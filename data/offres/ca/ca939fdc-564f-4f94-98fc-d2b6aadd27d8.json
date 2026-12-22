@@ -1,0 +1,249 @@
+{
+ "guid": "ca939fdc-564f-4f94-98fc-d2b6aadd27d8",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-22T15:31:01+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-22T15:31:01+01:00",
+ "liste": {
+  "id": 58411,
+  "guid": "ca939fdc-564f-4f94-98fc-d2b6aadd27d8",
+  "reference": "58411",
+  "residency": {
+   "id": 5349,
+   "guid": "cbc5ec77-7fb4-475c-8b2d-502762df17f1",
+   "reference": "5349",
+   "name": "LES DEUX RIVES",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65852,
+   "guid": "d0145cf0-fedb-4293-8568-132099a12b7a",
+   "reference": "65852",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 82.06,
+   "municipality": {
+    "id": 25454,
+    "postcode": "64700",
+    "code": "64260",
+    "name": "Hendaye"
+   },
+   "description": "Nous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, 3 chambres avec placard, salle de bain, WC séparés. \n\nUn stationnement aérien est disponible au loyer de 64.79€/mois, charges comprises."
+  },
+  "availableAt": "2026-12-17",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1112.49,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-22",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d0/d0145cf0-fedb-4293-8568-132099a12b7a/medium/c3a4d1d4-3546-40c5-80b9-1c26d65f1de6",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "La résidence se situe route Départementale 912, à la frontière Espagnole et à proximité des commerces et services ; transports en commun (Gare SNCF, bus 4,15..), établissement scolaire, supermarchés, parcours de randonnées...L'ensemble immobilier 3 bâtiments de 2 étages sans ascenseur, équipés de garages et un parking extérieur. \n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, 3 chambres avec placard, salle de bain, WC séparés. \n\nUn stationnement aérien est disponible au loyer de 64.79€/mois, charges comprises.\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58411,
+  "guid": "ca939fdc-564f-4f94-98fc-d2b6aadd27d8",
+  "reference": "58411",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/d0/d0145cf0-fedb-4293-8568-132099a12b7a/large/e12e6464-e139-4f21-adad-c3c91a548eec",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65852,
+   "guid": "d0145cf0-fedb-4293-8568-132099a12b7a",
+   "reference": "65852",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 82.06,
+   "municipality": {
+    "id": 25454,
+    "postcode": "64700",
+    "code": "64260",
+    "name": "Hendaye"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 1,
+    "ordering": 1,
+    "code": "RDC",
+    "label": "Rez-de-chaussée"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 6,
+    "ordering": 6,
+    "code": "INE",
+    "label": "Individuel électrique",
+    "commercialLabel": "Chauffage individuel électrique non compris dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 6,
+     "ordering": 4,
+     "code": "EST",
+     "label": "Emplacement de stationnement"
+    }
+   ],
+   "isKitchenEquipped": false,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [
+    {
+     "id": 1,
+     "ordering": 1,
+     "code": "BAL_TER",
+     "label": "Balcon/Terrasse"
+    }
+   ],
+   "isParkingMandatory": false,
+   "numberOfRoomsHousing": 3
+  },
+  "residency": {
+   "id": 5349,
+   "guid": "cbc5ec77-7fb4-475c-8b2d-502762df17f1",
+   "reference": "5349",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-17",
+  "endDateOfPublication": "2027-01-05",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "La résidence se situe route Départementale 912, à la frontière Espagnole et à proximité des commerces et services ; transports en commun (Gare SNCF, bus 4,15..), établissement scolaire, supermarchés, parcours de randonnées...L'ensemble immobilier 3 bâtiments de 2 étages sans ascenseur, équipés de garages et un parking extérieur. \n\nNous vous proposons un appartement non meublé composé d'une entrée avec placard, cuisine non équipée ouverte sur séjour, 3 chambres avec placard, salle de bain, WC séparés. \n\nUn stationnement aérien est disponible au loyer de 64.79€/mois, charges comprises.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 959.45,
+  "rentChargeAmount": 153.04,
+  "rentParkingAmount": 70.4,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 959.45,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
