@@ -1,17 +1,17 @@
 {
  "guid": "e3db4e35-752a-4f91-a08a-9ff802fc3b30",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-27T15:45:45+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-29T14:15:42+01:00",
- "absente_depuis": "2026-11-29T14:30:57+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-29T14:30:57+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-27T15:45:45+01:00",
+ "fiche_recuperee_le": "2026-12-22T11:01:13+01:00",
  "liste": {
   "id": 55894,
   "guid": "e3db4e35-752a-4f91-a08a-9ff802fc3b30",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-27",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/30/308d4bf5-28b2-4ae1-914e-8986849908bc/medium/2fdea09d-20db-4df5-83c6-a5332647341b",
@@ -188,7 +188,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-12",
-  "endDateOfPublication": "2026-12-12",
+  "endDateOfPublication": "2026-12-27",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "A 10 minutes à pied du métro PERE LACHAISE ligne 2 - Cette résidence est entourée de commerces de proximité : supérette, boulangerie, restaurants, ....\nSquare et jardin à distance de marche.\n\nLa date limite de dépôt de candidature n'est pas contractuelle",
@@ -207,20 +207,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
