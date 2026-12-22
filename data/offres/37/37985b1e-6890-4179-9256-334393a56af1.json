@@ -1,17 +1,17 @@
 {
  "guid": "37985b1e-6890-4179-9256-334393a56af1",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-19T09:31:00+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-19T09:31:00+01:00",
+ "fiche_recuperee_le": "2026-12-22T09:31:01+01:00",
  "liste": {
   "id": 54948,
   "guid": "37985b1e-6890-4179-9256-334393a56af1",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-19",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/medium/c6884c79-fa72-4cd2-98c0-8d1eb2cc33f6",
@@ -102,39 +102,93 @@
   "demandGuid": null,
   "pictures": [
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/f4535d2d-7b84-4409-985b-a376bb2190ef",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/c0740550-6c0a-4379-ae9b-63007c88b774",
     "urlContentType": "image/jpeg",
     "ordering": 0,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/002c00ef-0c61-4cda-996f-8a6acab9e0c0",
-    "urlContentType": "image/jpeg",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/3d3c152b-cf49-40d5-8402-2ec455f46fb4",
+    "urlContentType": "image/png",
     "ordering": 1,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/a73d2f65-60c2-4b02-99f0-065ecf13ebfc",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/e4eefd55-852e-4708-82e4-c108972f4e0c",
     "urlContentType": "image/jpeg",
     "ordering": 2,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/ae2a27ba-d679-4031-898d-ec8854592637",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/51c8c642-1bcd-4d3e-b275-6a87bd29d2ec",
     "urlContentType": "image/jpeg",
     "ordering": 3,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/af7f2e35-31ae-4676-b8f8-b5a61dff743d",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/a73d2f65-60c2-4b02-99f0-065ecf13ebfc",
     "urlContentType": "image/jpeg",
     "ordering": 4,
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/8208859a-b243-4341-9a2f-c2c49ea54c62",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/4fa4ec06-7042-44dc-82c4-7581d4771306",
     "urlContentType": "image/jpeg",
     "ordering": 5,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/792ecb45-f14d-4f7a-94e6-6508509215b0",
+    "urlContentType": "image/jpeg",
+    "ordering": 6,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/ae2a27ba-d679-4031-898d-ec8854592637",
+    "urlContentType": "image/jpeg",
+    "ordering": 7,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/ca5a2e5b-3898-4fad-9ddc-be78b6ada023",
+    "urlContentType": "image/jpeg",
+    "ordering": 8,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/db6461cb-e4ef-49f5-8b00-1559d3cba5b7",
+    "urlContentType": "image/jpeg",
+    "ordering": 9,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/b1edebb1-5f8b-4f81-b610-7f82422059a3",
+    "urlContentType": "image/jpeg",
+    "ordering": 10,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/e6bbcd14-30b5-4cfb-916d-8a82865732cc",
+    "urlContentType": "image/jpeg",
+    "ordering": 11,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/af7f2e35-31ae-4676-b8f8-b5a61dff743d",
+    "urlContentType": "image/jpeg",
+    "ordering": 12,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/8208859a-b243-4341-9a2f-c2c49ea54c62",
+    "urlContentType": "image/jpeg",
+    "ordering": 13,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/6d/6d0622b4-47d1-4019-a13f-51a5d92c7f20/large/23057fd9-042b-4f69-b413-fcbeb379068e",
+    "urlContentType": "image/jpeg",
+    "ordering": 14,
     "dimension": "LARGE"
    }
   ],
@@ -248,7 +302,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-01",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-01-20",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "A PLEUVEN, route de Clohars-Fouesnant, dans un pavillon, nous vous proposons une chambre au rez-de-chaussée comprenant un lit , une salle d'eau privative et WC, un petit dressing. La maison meublée, comprend: une pièce de vie commune, une cuisine aménagée et équipée, et une buanderie. Une cave privative et sécurisée est à votre disposition.\n\nLes charges comprennent l'eau, le chauffage, l'électricité, internet.\n\nProche des commerces et services (boulangerie, cabinet médical et différents commerces...)\n\nLogement soumis à la garantie Visale.\n\n\n",
