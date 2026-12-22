@@ -1,0 +1,248 @@
+{
+ "guid": "106acfcb-be40-421a-a239-f7f03ebe2873",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-22T07:01:11+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-22T07:01:11+01:00",
+ "liste": {
+  "id": 58290,
+  "guid": "106acfcb-be40-421a-a239-f7f03ebe2873",
+  "reference": "58290",
+  "residency": {
+   "id": 5116,
+   "guid": "dbc8d4e7-a3c9-4ee5-8cb2-27109d3eb625",
+   "reference": "5116",
+   "name": "ALIDADE",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 33212,
+   "guid": "12d12e35-c668-4239-bb50-c22adc5f5a09",
+   "reference": "33212",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 84.32,
+   "municipality": {
+    "id": 35378,
+    "postcode": "97419",
+    "code": "97408",
+    "name": "La Possession"
+   },
+   "description": "RESIDENCE \" ALIDADE\"  : \r\n \r\nDIXIT O.I, SHLMR le Groupe ACTION LOGEMENT vous propose à la location ce T4 dans la résidence « ALIDADE » située à « la POSSESSION » secteur ZAC MOULIN JOLI.\r\n\r\nCette résidence sécurisée et calme, propose une qualité de cadre de vie tout en étant proche des commodités et à quelques minutes de la voie express et des zones d’activité. \r\n"
+  },
+  "availableAt": "2026-12-20",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 898.01,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-22",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/12/12d12e35-c668-4239-bb50-c22adc5f5a09/medium/25338c8e-a284-470e-99e7-6a58f9d3f9db",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A LOUER - Appartement T4 dans la résidence « ALIDADE » située à la POSSESSION  secteur ZAC MOULIN JOLI.\n\nCette résidence sécurisée et calme, propose une qualité de cadre de vie tout en étant proche des commodités et à quelques minutes de la voie express et des zones d’activité. \n",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58290,
+  "guid": "106acfcb-be40-421a-a239-f7f03ebe2873",
+  "reference": "58290",
+  "offerNumber": 2,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/12/12d12e35-c668-4239-bb50-c22adc5f5a09/large/9cc5ad07-3b38-49dd-8ad0-515889d1b679",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/12/12d12e35-c668-4239-bb50-c22adc5f5a09/large/4d6cbf0c-b35e-4c81-88e7-a928764c6da0",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 33212,
+   "guid": "12d12e35-c668-4239-bb50-c22adc5f5a09",
+   "reference": "33212",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 9,
+    "ordering": 8,
+    "code": "T4",
+    "label": "T4",
+    "commercialLabel": "T4"
+   },
+   "area": 84.32,
+   "municipality": {
+    "id": 35378,
+    "postcode": "97419",
+    "code": "97408",
+    "name": "La Possession"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 1,
+    "ordering": 1,
+    "code": "YES",
+    "label": "Oui"
+   },
+   "floor": null,
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 11,
+    "ordering": 11,
+    "code": "NXX",
+    "label": "Non communiqué",
+    "commercialLabel": "Mode de chauffage non communiqué"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 4,
+     "ordering": 5,
+     "code": "NC",
+     "label": "Non communiqué"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 4
+  },
+  "residency": {
+   "id": 5116,
+   "guid": "dbc8d4e7-a3c9-4ee5-8cb2-27109d3eb625",
+   "reference": "5116",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-20",
+  "endDateOfPublication": "2027-01-02",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "A LOUER - Appartement T4 dans la résidence « ALIDADE » située à la POSSESSION  secteur ZAC MOULIN JOLI.\n\nCette résidence sécurisée et calme, propose une qualité de cadre de vie tout en étant proche des commodités et à quelques minutes de la voie express et des zones d’activité. \n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 803.57,
+  "rentChargeAmount": 94.44,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 803.57,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
