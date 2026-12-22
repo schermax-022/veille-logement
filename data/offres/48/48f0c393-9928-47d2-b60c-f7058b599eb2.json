@@ -1,17 +1,17 @@
 {
  "guid": "48f0c393-9928-47d2-b60c-f7058b599eb2",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-02T16:40:14+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-10T12:45:24+01:00",
- "absente_depuis": "2026-11-10T19:52:52+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-10T19:52:52+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-02T16:40:14+01:00",
+ "fiche_recuperee_le": "2026-12-22T14:31:02+01:00",
  "liste": {
   "id": 53470,
   "guid": "48f0c393-9928-47d2-b60c-f7058b599eb2",
@@ -62,7 +62,7 @@
    },
    "description": ""
   },
-  "availableAt": "2026-11-28",
+  "availableAt": "2026-12-18",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-02",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/0e/0eb18ec6-f63f-49e5-b114-5ecf62f4d1f1/medium/40cf8dc5-3b5a-429d-b8f7-255721621e7e",
@@ -166,16 +166,16 @@
    "coldWaterType": null,
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 1,
-    "ordering": 1,
-    "code": "A",
-    "label": "A"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "energyPerformanceCertificate": {
-    "id": 1,
-    "ordering": 1,
-    "code": "A",
-    "label": "A"
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "NO",
@@ -213,8 +213,8 @@
    "constructionYear": 2021,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-28",
-  "endDateOfPublication": "2026-12-01",
+  "availableAt": "2026-12-18",
+  "endDateOfPublication": "2027-01-05",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Dans la commune de Montévrain, bénéficiez de nombreux commerces, restaurants, un accès aux établissements scolaires, à la culture, à divers sports, loisirs dont un grand parc d'attractions. Accédez aux transports en commun RER A par les communes voisines, un réseau de bus et un accès aux axes routiers D934, D231 menant à l'A4, A104 et A140.",

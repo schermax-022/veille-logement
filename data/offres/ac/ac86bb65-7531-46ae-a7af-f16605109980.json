@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:52:02+02:00",
+ "fiche_recuperee_le": "2026-12-22T14:31:02+01:00",
  "liste": {
   "id": 6182,
   "guid": "ac86bb65-7531-46ae-a7af-f16605109980",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": true,
   "agencyFeesAmount": 10.0,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-22",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/4b/4b32f228-6018-4017-905d-a1badc04a7b4/medium/6455f086-e0e2-4253-9007-7bc651c4bfae",
@@ -242,10 +242,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-02-19",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "Résidence de 98 logements de 20 et 30 m2, équipés et meublés. \nA 30 minutes  à pieds du centre ville\n\n",
+  "description": "Résidence construite en 2017, de 98 logements, T1 de 20 et 30 m2\nSalle d’eau (douche, lavabo, miroir) et WC individuels,\nMobilier de base (lit, literie, table-bureau, chaise, cubes de rangement, armoire-penderie intégrée),\nKitchenettes avec évier inox et meuble sous évier,\nRéfrigérateur à la location ou à l’achat (10€ par mois), et plaques non fournies avec possibilité d'achat à la résidence.\nParking sous-terrain de 33 places avec garage deux roues.\nEspace collectif : cuisine commune à disposition, salle de détente avec tv, jeux, espace extérieur, laverie, parking, wifi, local vélo.\nPrésence d’un veilleur de nuit et week-end et système de vidéosurveillance 24/24\nAccès à la résidence par lecteur de badge sur les entrées principales,\nWIFI dans les espaces collectifs,\nLaverie sur place.\nA 30 minutes à pieds du centre ville, FRAIS D'ADHESION A L'ASSOCIATION DE 5 euros/SEMESTRE \n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -261,7 +261,20 @@
   "agencyFeesAmount": 10.0,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 29,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
