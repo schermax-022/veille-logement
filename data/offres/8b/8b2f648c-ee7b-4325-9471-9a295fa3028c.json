@@ -1,17 +1,17 @@
 {
  "guid": "8b2f648c-ee7b-4325-9471-9a295fa3028c",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-22T23:45:48+01:00",
- "absente_depuis": "2026-12-23T00:01:10+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-23T00:01:10+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T22:46:42+02:00",
+ "fiche_recuperee_le": "2026-12-23T09:31:17+01:00",
  "liste": {
   "id": 28464,
   "guid": "8b2f648c-ee7b-4325-9471-9a295fa3028c",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-23",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/a3/a3e9c10f-37ac-44fc-8966-63e71398ffdf/medium/3f17a0cf-bd67-4261-8a9e-235784ee426a",
@@ -267,7 +267,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-23",
-  "endDateOfPublication": "2026-12-22",
+  "endDateOfPublication": "2027-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La Résidence de Ligné se situe dans un quartier résidentiel du bourg de Ligné et à proximité des services (commerces, mairie, bibliothèque…) et propose 7 logements meublés, de 15 m² ou 20 m², pour des jeunes.  \nChaque logement est meublé et équipé : espace de vie avec lit, table, chaise, kitchenette équipée (évier, 2 plaques électriques, réfrigérateur), salle de douche, toilettes et rangements.\nLa résidence est sécurisée (badge) et propose en complément des espaces collectifs (salle d’animation avec coin cuisine, terrasse).\n\nLogement T1'  de  20 m², meublé et équipé, disponible de suite\n\n",
@@ -286,20 +286,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

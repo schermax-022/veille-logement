@@ -1,17 +1,17 @@
 {
  "guid": "11b63485-1ee0-439f-9a9e-98515525123b",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-22T23:45:48+01:00",
- "absente_depuis": "2026-12-23T00:01:10+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-23T00:01:10+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T18:07:27+02:00",
+ "fiche_recuperee_le": "2026-12-23T09:31:17+01:00",
  "liste": {
   "id": 28425,
   "guid": "11b63485-1ee0-439f-9a9e-98515525123b",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-23",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/91/91708dfd-f2b5-450a-8ac8-b53852a62487/medium/c4f05764-997f-4cd4-bcc0-4d5ccb5412f2",
@@ -242,7 +242,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-12-23",
-  "endDateOfPublication": "2026-12-22",
+  "endDateOfPublication": "2027-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La Résidence d’Ancenis-Saint-Géréon se situe à proximité de la gare et des services (commerces, mairie, France Services, médiathèque, salles de sport, cinéma…) et propose 37 logements meublés, de type studios, T1 ou T1 bis, pour des jeunes dont 8 logements pour 2 personnes (couple sans enfant ou colocation).\nLes logements font entre 15 m² et 30 m² selon la typologie. Chaque logement est meublé et équipé : espace de vie avec lit, table, chaise, kitchenette équipée (évier, 2 plaques à induction, réfrigérateur), salle de douche, toilettes et rangements.\nLa résidence est sécurisée (badge) et propose en complément des espaces collectifs (salle d’animation, espace cuisine, terrasse).\n\n\nLogement T1  de 15 m², meublé et équipé, disponible de suite\n\n",
@@ -261,20 +261,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
