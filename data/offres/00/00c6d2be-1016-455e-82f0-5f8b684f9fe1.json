@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:20:21+02:00",
+ "fiche_recuperee_le": "2026-12-23T09:45:53+01:00",
  "liste": {
   "id": 6154,
   "guid": "00c6d2be-1016-455e-82f0-5f8b684f9fe1",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/46/46dd639b-c9a6-4714-8ac6-b62bb6db2101/medium/8e7d9f92-a62f-4d28-8b1d-b6af504883fb",
@@ -78,7 +78,7 @@
     "dimension": "MEDIUM"
    }
   ],
-  "description": "Résidence sociale située à Ingré, proche du tramway, des axes routiers et des commerces de proximité.\nCette résidence est composée de 160 logements meublés (chambre et T1) dans un environnement calme, avec douche et wc. \nLa présence d'une équipe permet d'être accompagné, et répondre aux questions des résidents\n\nT1 meublé de 25 m², \nkitchenette équipée avec plaques électriques et frigo, \nlit simple, \ntable et chaises\nsalle d'eau avec wc\n\ndraps fournis qui peuvent etre changés tous les 15 jours, \nvaisselle non fournie ",
+  "description": "Résidence sociale située à Ingré, proche du tramway, des axes routiers et des commerces de proximité.\nCette résidence est composée de 160 logements meublés (chambre et T1) dans un environnement calme.\nLa présence d'une équipe permet d'être accompagné, et répondre aux questions des résidents\n\nT1 meublé de 25 m², \nKitchenette équipée avec plaques électriques et frigo, \nlit simple, \ntable et chaises\nsalle d'eau avec wc\n\ndraps fournis qui peuvent etre changés tous les 15 jours, \nvaisselle non fournie ",
   "isRecent": true,
   "isNewLodging": false,
   "candidacy": null,
@@ -210,10 +210,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-02-17",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "Résidence sociale située à Ingré, proche du tramway, des axes routiers et des commerces de proximité.\nCette résidence est composée de 160 logements meublés (chambre et T1) dans un environnement calme, avec douche et wc. \nLa présence d'une équipe permet d'être accompagné, et répondre aux questions des résidents\n\n",
+  "description": "Résidence sociale située à Ingré, proche du tramway, des axes routiers et des commerces de proximité.\nCette résidence est composée de 160 logements meublés (chambre et T1) dans un environnement calme.\nLa présence d'une équipe permet d'être accompagné, et répondre aux questions des résidents\n\nT1 meublé de 25 m², \nKitchenette équipée avec plaques électriques et frigo, \nlit simple, \ntable et chaises\nsalle d'eau avec wc\n\ndraps fournis qui peuvent etre changés tous les 15 jours, \nvaisselle non fournie ",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -229,7 +229,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 18,
+    "intEndValue": null,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": true,
   "isNewLodging": false,

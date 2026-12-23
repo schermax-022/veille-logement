@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:47:43+02:00",
+ "fiche_recuperee_le": "2026-12-23T09:45:53+01:00",
  "liste": {
   "id": 5392,
   "guid": "4a79b3fd-c63b-4e38-b294-573476f1493d",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/ad/ad77de0f-5864-4cee-8db0-27e34b437f6b/medium/ab0d6bb1-0e16-4c25-900a-4cec3c9d2dd3",
@@ -247,10 +247,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-01-16",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "Le principal transport en commun est le bus qui va en direction de Châteauroux et inversement : en moyenne 3 liaisons par jour et également un service de transports à la demande.\n\nStudio meublé de 18 m², dans résidence de meublés pour salariés entre 18 et 30 ans.\nSalle de sport, wifi, laverie, espaces collectifs.\n\n",
+  "description": "Résidence de 40 logements meublés.\nA 400 mètres du centre de ville / à 5 minutes à pied. A 300 mètres de l’arrêt de bus : ligne départementale de l’Indre « l’aile bleue » ligne F.\n\nUne connexion wifi est possible dans le logement\nUn service de laverie comprenant un lave linge et un sèche linge\nUne place de parking\n\nChaque logement est meublé et comprend une kitchenette et une salle de bains indépendante.\n\n Vous devez apportez votre linge de lit ( draps , couvertures) et votre vaisselle.\n\n Pour tous les logements, les charges (eau,électricité ordures ménagères, taxe habitation ) sont comprises dans la redevance.\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -266,7 +266,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 30,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
