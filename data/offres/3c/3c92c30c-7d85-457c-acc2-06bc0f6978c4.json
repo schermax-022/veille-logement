@@ -1,0 +1,243 @@
+{
+ "guid": "3c92c30c-7d85-457c-acc2-06bc0f6978c4",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-23T16:01:08+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-23T16:01:08+01:00",
+ "liste": {
+  "id": 58438,
+  "guid": "3c92c30c-7d85-457c-acc2-06bc0f6978c4",
+  "reference": "58438",
+  "residency": {
+   "id": 3878,
+   "guid": "c4c28f8d-656e-4d0d-91fe-0a3ae089ee93",
+   "reference": "3878",
+   "name": "LES TERRASSES D'ARDUENNA",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65866,
+   "guid": "06ae0715-8487-4e9e-bbf9-78c3da776cef",
+   "reference": "65866",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 44.59,
+   "municipality": {
+    "id": 11959,
+    "postcode": "31100",
+    "code": "31555",
+    "name": "Toulouse"
+   },
+   "description": "Avec un stationnement couvert. "
+  },
+  "availableAt": "2027-01-23",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 634.54,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-23",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/06/06ae0715-8487-4e9e-bbf9-78c3da776cef/medium/8e789b6d-dd44-4a9b-b26a-4ee9ea69ec5c",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Résidence située Chemin de Ramelet Moundi à Toulouse (31100), composée de petits immeubles de trois étages maximum, à la limite des quartiers Lardenne et Les Pradettes. Elle bénéficie d’un environnement pratique, à proximité de l’hippodrome, de la base de loisirs de La Ramée, des établissements scolaires et des commerces de proximité.\n\nDesservie par le réseau de bus, la résidence profite également d’un accès aux principaux axes routiers, dont le périphérique (sortie 27), l’autoroute A64 et la rocade Arc-en-Ciel.\n\nProvision eau froide incluse dans le montant des charges. Logement avec un parking couvert.\n\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58438,
+  "guid": "3c92c30c-7d85-457c-acc2-06bc0f6978c4",
+  "reference": "58438",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/06/06ae0715-8487-4e9e-bbf9-78c3da776cef/large/550bc551-09c6-475b-a22c-db9b042aaad3",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/06/06ae0715-8487-4e9e-bbf9-78c3da776cef/large/2462fab8-ef2f-4e1b-87e8-09c852543909",
+    "urlContentType": "image/png",
+    "ordering": 1,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65866,
+   "guid": "06ae0715-8487-4e9e-bbf9-78c3da776cef",
+   "reference": "65866",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 44.59,
+   "municipality": {
+    "id": 11959,
+    "postcode": "31100",
+    "code": "31555",
+    "name": "Toulouse"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": null,
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": 1,
+   "parkingTypes": [
+    {
+     "id": 6,
+     "ordering": 4,
+     "code": "EST",
+     "label": "Emplacement de stationnement"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": true,
+   "numberOfRoomsHousing": 1
+  },
+  "residency": {
+   "id": 3878,
+   "guid": "c4c28f8d-656e-4d0d-91fe-0a3ae089ee93",
+   "reference": "3878",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2018,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-23",
+  "endDateOfPublication": "2027-01-11",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Résidence située Chemin de Ramelet Moundi à Toulouse (31100), composée de petits immeubles de trois étages maximum, à la limite des quartiers Lardenne et Les Pradettes. Elle bénéficie d’un environnement pratique, à proximité de l’hippodrome, de la base de loisirs de La Ramée, des établissements scolaires et des commerces de proximité.\n\nDesservie par le réseau de bus, la résidence profite également d’un accès aux principaux axes routiers, dont le périphérique (sortie 27), l’autoroute A64 et la rocade Arc-en-Ciel.\n\nProvision eau froide incluse dans le montant des charges. Logement avec un parking couvert.\n\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 500.19,
+  "rentChargeAmount": 81.01,
+  "rentParkingAmount": 53.34,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 500.19,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
