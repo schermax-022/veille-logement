@@ -1,17 +1,17 @@
 {
  "guid": "2119dc17-969a-42f3-846d-4e36e1873f2e",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T21:45:29+02:00",
+ "fiche_recuperee_le": "2026-12-23T08:45:48+01:00",
  "liste": {
   "id": 3931,
   "guid": "2119dc17-969a-42f3-846d-4e36e1873f2e",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/7c/7c67333c-2df0-4b50-83ea-56d154b9aee7/medium/03f3b73c-3f91-431d-8ebf-7f162c41ef61",
@@ -236,7 +236,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-10-30",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "Située au cœur de la charmante ville de Chalonnes-sur-Loire, la résidence LOIRE LAYON vous offre un cadre de vie exceptionnel, alliant confort moderne et tranquillité. Emplacement idéal : Proche des commerces, écoles, et des transports en commun, tout en étant à quelques pas des rives de la Loire. Logements meublés et équipés\n\n",
@@ -255,20 +255,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

@@ -1,17 +1,17 @@
 {
  "guid": "930d811d-5206-4710-a387-baa53cfbf4eb",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:20:21+02:00",
+ "fiche_recuperee_le": "2026-12-23T08:45:48+01:00",
  "liste": {
   "id": 4349,
   "guid": "930d811d-5206-4710-a387-baa53cfbf4eb",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/5a/5a2d218f-85e7-438d-8d2e-9bc5fafc11d6/medium/a5edaaea-f170-4e44-ab52-2dccda296786",
@@ -221,7 +221,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-11-22",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "CHEMILLE EN ANJOU, dans cette résidence sociale composée de 20 logements, vous trouverez 15 studios, 4 Type 1 et 1 type 2. Equipement collectif: salle d'animation collective, laverie, garage deux-roues, jardin. Durée de séjour de 24 mois maximum.\nLes logements sont équipés de kitchenette.\n\nLogement meublé de 47m² équipé d'une kitchenette, 2 chambres individuelles, salle de bains et WC communs. \n\n",
@@ -240,20 +240,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

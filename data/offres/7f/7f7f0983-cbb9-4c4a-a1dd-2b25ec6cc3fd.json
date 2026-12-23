@@ -1,17 +1,17 @@
 {
  "guid": "7f7f0983-cbb9-4c4a-a1dd-2b25ec6cc3fd",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-18T23:45:55+01:00",
- "absente_depuis": "2026-12-19T00:01:12+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-19T00:01:12+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:52:02+02:00",
+ "fiche_recuperee_le": "2026-12-23T08:45:48+01:00",
  "liste": {
   "id": 4345,
   "guid": "7f7f0983-cbb9-4c4a-a1dd-2b25ec6cc3fd",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-19",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/70/70dfb4de-b639-4fe3-9b51-04bdd5292ad4/medium/9565b62d-983c-4ae3-81cf-7716710c0fdb",
@@ -222,7 +222,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-07-31",
-  "endDateOfPublication": "2026-12-18",
+  "endDateOfPublication": "2027-12-22",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence Habitat Jeunes les Pâquerettes est située proche de la gare SNCF et du centre ville. D'une Capacité de 104 logements, elle offre aux jeunes de 16 à 30 ans un habitat correspondant à leurs besoins : chambre meublée ou studio équipé, avec accès Wifi et salle de bains individuelle ainsi que de nombreux services en direction des jeunes.\n53 chambres avec salle de bains individuelles, 33 T1', 10 T1bis et 2 T2 en colocation\nLoyer toutes charges comprises (eau, électricité, chauffage). Aide au Logement (APL) dès le premier mois.\nRésidence actuellement en réhabilitation avec une fin de travaux prévue fin juillet 2025.\n\nLogement composé de 2 chambres individuelles meublées et équipées d'un lavabo et une pièce de vie avec kitchenette. Douche et wc communs.\n\n",
@@ -241,20 +241,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
