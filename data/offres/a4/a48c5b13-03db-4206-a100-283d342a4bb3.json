@@ -1,0 +1,244 @@
+{
+ "guid": "a48c5b13-03db-4206-a100-283d342a4bb3",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-23T20:45:50+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-23T20:45:50+01:00",
+ "liste": {
+  "id": 58540,
+  "guid": "a48c5b13-03db-4206-a100-283d342a4bb3",
+  "reference": "58540",
+  "residency": {
+   "id": 9472,
+   "guid": "1c2039bc-98a5-44e6-b295-a7d9b5c26a29",
+   "reference": "9472",
+   "name": "CURES ",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65928,
+   "guid": "96d5babd-5bc0-4cd4-b944-90ca0dfafbc5",
+   "reference": "65928",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 33.0,
+   "municipality": {
+    "id": 16849,
+    "postcode": "45000",
+    "code": "45234",
+    "name": "Orléans"
+   },
+   "description": "Appartement type 2 meublé de 33 m², au rez de chaussée,\nséjour avec canapé-lit, table basse et meuble TV,\ncuisine meublée et équipée d'un four, frigo, plaques, micro-ondes,\nchambre avec lit de 140 cm, \nsalle d'eau, wc séparés.\ndraps et couette fournis, \nvaisselle fournie, \nserviettes de toilettes fournies\naspirateur."
+  },
+  "availableAt": "2027-01-07",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 540.0,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-23",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/96/96d5babd-5bc0-4cd4-b944-90ca0dfafbc5/medium/b726d2c8-8c65-47b7-a3d5-d6dc3d96a783",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Rue des Curés à Orléans 45000 \nDans le secteur ouest du centre-ville, \nà moins de 10 minutes à pied des commerces du cœur historique et à environ 10 à 12 minutes à pied du nœud de tramway De Gaulle;\nTramway ligne B. Desserte de proximité autour de la rue des Curés avec une amplitude large,\nGare SNCF à 20 à pied.\n\nAppartement type 2 meublé de 33 m², au rez de chaussée,\nséjour avec canapé-lit, table basse et meuble TV,\ncuisine meublée et équipée d'un four, frigo, plaques, micro-ondes,\nchambre avec lit de 140 cm, \nsalle d'eau, wc séparés.\ndraps et couette fournis, \nvaisselle fournie, \nserviettes de toilettes fournies\naspirateur.\n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58540,
+  "guid": "a48c5b13-03db-4206-a100-283d342a4bb3",
+  "reference": "58540",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/96/96d5babd-5bc0-4cd4-b944-90ca0dfafbc5/large/5847fe9e-c92b-4e98-9a91-629b1db15dc2",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65928,
+   "guid": "96d5babd-5bc0-4cd4-b944-90ca0dfafbc5",
+   "reference": "65928",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 33.0,
+   "municipality": {
+    "id": 16849,
+    "postcode": "45000",
+    "code": "45234",
+    "name": "Orléans"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 1,
+    "ordering": 1,
+    "code": "RDC",
+    "label": "Rez-de-chaussée"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 6,
+    "ordering": 6,
+    "code": "INE",
+    "label": "Individuel électrique",
+    "commercialLabel": "Chauffage individuel électrique non compris dans les charges"
+   },
+   "hotWaterType": "INDIVIDUAL",
+   "coldWaterType": "INDIVIDUAL",
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "energyPerformanceCertificate": {
+    "id": 5,
+    "ordering": 5,
+    "code": "E",
+    "label": "E"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 5,
+     "ordering": 6,
+     "code": "NON",
+     "label": "Pas de stationnement"
+    }
+   ],
+   "isKitchenEquipped": true,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 9472,
+   "guid": "1c2039bc-98a5-44e6-b295-a7d9b5c26a29",
+   "reference": "9472",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [
+    "VISALE"
+   ],
+   "deliveredAt": null,
+   "constructionYear": null,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-07",
+  "endDateOfPublication": "2027-01-31",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "Rue des Curés à Orléans 45000 \nDans le secteur ouest du centre-ville, \nà moins de 10 minutes à pied des commerces du cœur historique et à environ 10 à 12 minutes à pied du nœud de tramway De Gaulle;\nTramway ligne B. Desserte de proximité autour de la rue des Curés avec une amplitude large,\nGare SNCF à 20 à pied.\n\nAppartement type 2 meublé de 33 m², au rez de chaussée,\nséjour avec canapé-lit, table basse et meuble TV,\ncuisine meublée et équipée d'un four, frigo, plaques, micro-ondes,\nchambre avec lit de 140 cm, \nsalle d'eau, wc séparés.\ndraps et couette fournis, \nvaisselle fournie, \nserviettes de toilettes fournies\naspirateur.\n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 510.0,
+  "rentChargeAmount": 30.0,
+  "rentParkingAmount": null,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 510.0,
+  "areAgencyFeesRequested": false,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
