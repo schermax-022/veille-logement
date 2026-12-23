@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-03T17:01:05+01:00",
+ "fiche_recuperee_le": "2026-12-23T14:01:10+01:00",
  "liste": {
   "id": 56493,
   "guid": "59d51257-6568-47bf-875f-f2617ff5a0d9",
@@ -70,7 +70,7 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 1798.19,
+  "totalRentAmountBaseBound": 1500.56,
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
@@ -183,10 +183,10 @@
    "parkingCapacity": 1,
    "parkingTypes": [
     {
-     "id": 2,
-     "ordering": 2,
-     "code": "PEX",
-     "label": "Parking extérieur"
+     "id": 1,
+     "ordering": 1,
+     "code": "PCO",
+     "label": "Parking sous-terrain"
     }
    ],
    "isKitchenEquipped": true,
@@ -244,11 +244,11 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 1465.46,
-  "rentChargeAmount": 324.73,
+  "housingFeeBaseBound": 1179.56,
+  "rentChargeAmount": 313.0,
   "rentParkingAmount": 8.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": 1465.46,
+  "securityDepositAmount": 1465.56,
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
