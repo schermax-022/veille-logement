@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T19:24:23+02:00",
+ "fiche_recuperee_le": "2026-12-23T20:30:57+01:00",
  "liste": {
   "id": 1138,
   "guid": "ee61a5f4-d95f-4d2c-bbd3-2dd793b93380",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-23",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/69/69febdce-a6a1-41eb-bd9a-0de0daf0c531/medium/0da0eb75-81ba-452e-aade-c177036eec28",
@@ -238,7 +238,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-06-17",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "Dans un environnement calme et verdoyant, la résidence l'Escale compte 82 logements T1, T1bis,T2 et T3 afin d'accueillir les jeunes en insertion professionnelle et les actifs à partir de 16 ans.\n\nTous les appartements sont meublés :\nUne pièce de vie (lit, meuble TV, meuble de rangement, prises TV). \nUne kitchenette (réfrigérateur, plaques de cuisson, évier, rangement sous évier, table, chaises). \nUne salle d’eau et WC.\nLa résidence comporte également des espaces communs avec une laverie avec machine à laver et sèche-linge, un garage pour 2 roues, un parking.\n\nToutes les parties collectives sont équipés d’un système de vidéosurveillance.\n\n",
@@ -257,7 +257,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": null,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
