@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T21:45:29+02:00",
+ "fiche_recuperee_le": "2026-12-24T14:16:09+01:00",
  "liste": {
   "id": 4497,
   "guid": "05db0f09-91a9-46e3-9f49-6c083056eb34",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-24",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/be/be923f63-11a5-449f-a9d3-f46754277878/medium/871db39e-6c12-4bf3-80cc-8473047284ab",
@@ -250,10 +250,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-11-29",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "88 Logements au coeur de la ville de Châteaudun. La résidence habitat jeunes Charles Brennus a pour vocation d'héberger temporairement un public jeune de 16 à 30 ans en insertion professionnelle (CDD, CDI, Stagiaires, Apprentissage, etc.).\nChambre de 11 m² avec lavabo, penderie, lit.\nwc, douche, cuisine en commun.\nrestaurant au sein de la résidence. demi pension ou pension complète proposées.\n\n",
+  "description": "rue Anatole France, 28200 Châteaudun \nPour jeunes de 16 à 29 ans en activité, alternance\n\ncommerces alimentaires, boulangeries, banques, bureaux de poste et structures de santé concentrés autour de la place du 18 Octobre, de la rue de la République et du boulevard Kellermann\n\n88 chambres meublées de 11 m² avec lavabo, penderie, lit.\nwc, douche, cuisine en commun\ncuisine partagée, laverie (payante), salle de sport, coin détente avec terrasse/jardin, salle de cinéma et jeux (billard, baby-foot, ping-pong).\n\nrestaurant au sein de la résidence. demi pension ou pension complète proposées.\n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -269,7 +269,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 30,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

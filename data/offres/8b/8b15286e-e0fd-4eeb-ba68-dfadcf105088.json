@@ -1,17 +1,17 @@
 {
  "guid": "8b15286e-e0fd-4eeb-ba68-dfadcf105088",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-12T17:20:23+02:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-10-19T16:25:13+02:00",
- "absente_depuis": "2026-10-19T17:06:04+02:00",
- "absences": 2,
- "retrait_detecte": "2026-10-19T17:06:04+02:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-12T17:20:23+02:00",
+ "fiche_recuperee_le": "2026-12-24T14:16:09+01:00",
  "liste": {
   "id": 51062,
   "guid": "8b15286e-e0fd-4eeb-ba68-dfadcf105088",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-10-12",
+  "startDateOfPublication": "2026-12-24",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/a6/a68e14df-aa99-436d-8116-92067dd1d8ed/medium/99e8a585-c6cd-4455-a0be-e904df715b7c",
@@ -84,7 +84,7 @@
    }
   ],
   "description": "Situé impasse de la Tourelle dans le 14ᵉ arrondissement de Marseille, ce logement bénéficie d’un environnement agréable, à proximité des commerces, des établissements scolaires, des services de santé et des commodités essentielles du quotidien.\n\nLe secteur offre un cadre de vie urbain et pratique, avec différents commerces, services et équipements accessibles dans les quartiers environnants. Le 14ᵉ arrondissement permet également de rejoindre les principaux pôles de vie et d’activités de Marseille.\n\nLes transports en commun facilitent les déplacements vers le centre-ville, les autres arrondissements et les communes voisines, selon les dessertes disponibles.\n\nLa proximité des principaux axes routiers, notamment l’A7 et les voies structurantes du nord de Marseille, permet de rejoindre facilement le centre de Marseille, les zones d’activités et les communes environnantes.\n\nCe logement offre ainsi un cadre de vie pratique, alliant proximité des services, mobilité et accessibilité au sein de la métropole marseillaise.",
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": false,
   "candidacy": null,
   "orientationCode": null,
@@ -172,16 +172,16 @@
    "coldWaterType": null,
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
    },
    "energyPerformanceCertificate": {
-    "id": 8,
-    "ordering": 8,
-    "code": "NC",
-    "label": "Non communiqué"
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "NO",
@@ -192,7 +192,7 @@
    "lodgingAnnexTypes": [],
    "outdoorTypes": [],
    "isParkingMandatory": null,
-   "numberOfRoomsHousing": 4
+   "numberOfRoomsHousing": null
   },
   "residency": {
    "id": 8297,
@@ -216,7 +216,7 @@
    "services": [],
    "requiredWarrantyTypes": [],
    "deliveredAt": null,
-   "constructionYear": null,
+   "constructionYear": 2026,
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-12-18",
@@ -241,7 +241,7 @@
   "rentAnnexChargesIncluded": null,
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": false,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,

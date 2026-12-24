@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T21:17:53+02:00",
+ "fiche_recuperee_le": "2026-12-24T14:16:09+01:00",
  "liste": {
   "id": 4332,
   "guid": "10596fbc-648a-49e7-b864-b572dda5752c",
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-06-26",
+  "startDateOfPublication": "2026-12-24",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/85/85a4f457-e6eb-4ac9-85d9-1decb1759fb2/medium/e6dec743-9207-469c-874b-d19cc8e41a83",
@@ -230,10 +230,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2024-11-21",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
-  "description": "\nChambre meublée : un lit une personne, une table de nuit, un bureau, une chaise et une armoire. alle de bains et wc individuels, restauration sur place.\nPossibilité de réserver à la nuitée, à la semaine, ou au mois.\n\nLaverie collective\nWIFI\nEspaces collectifs (salle jeunes, salle télévision, terrain de tennis, terrain de pétanque, barbecue...)\n\nChambre meublée avec salle de bains et wc individuels, restauration sur place.\nPossibilité de réserver à la nuitée, à la semaine, ou au mois.\n\n",
+  "description": "\nChambre meublée : un lit une personne, une table de nuit, un bureau, une chaise et une armoire. Salle de bains et wc individuels, restauration sur place.\nPossibilité de réserver à la nuitée, à la semaine, ou au mois.\n\nLaverie collective\nWIFI\nEspaces collectifs (salle jeunes, salle télévision, terrain de tennis, terrain de pétanque, barbecue...)\n\nChambre meublée avec salle de bains et wc individuels, restauration sur place.\nPossibilité de réserver à la nuitée, à la semaine, ou au mois.\n\n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
@@ -249,7 +249,20 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 30,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
