@@ -1,16 +1,16 @@
 {
  "guid": "7cfd34d5-6abf-4737-acb9-08e00ca59f25",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-18T13:15:43+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-24T23:45:51+01:00",
- "absente_depuis": "2026-11-25T00:01:07+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-25T00:01:07+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
- "fiche_statut": "ok",
+ "fiche_statut": "erreur : HTTP 410 sur /demands/public/offer-showcase-details : {\"code\":\"DEM44E410\",\"data\":null,\"message\":\"La donnée recherchée n'est plus disponible\"}",
  "fiche_recuperee_le": "2026-11-18T13:15:43+01:00",
  "liste": {
   "id": 54887,
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-18",
+  "startDateOfPublication": "2026-12-24",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/1c/1c6cd316-88c0-4450-8068-7ec5cd5b64fd/medium/10b5869b-55cd-402e-8a06-9592e6425789",
@@ -236,5 +236,5 @@
   "rentType": "RENT_STANDARD",
   "totalRentAmountMax": null
  },
- "fiche_essais": 0
+ "fiche_essais": 1
 }
