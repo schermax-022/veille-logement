@@ -1,17 +1,17 @@
 {
  "guid": "823733",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-04T08:19:00+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-04T09:03:55+01:00",
- "absente_depuis": "2026-12-04T09:18:46+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-04T09:18:46+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-04T08:19:00+01:00",
+ "fiche_recuperee_le": "2026-12-24T11:19:42+01:00",
  "liste": {
   "guid": "823733",
   "id_lot": "823733",
@@ -63,12 +63,16 @@
   "gamme": "Logement intermédiaire",
   "les_plus": [
    "Ascenseur",
-   "Visiophonie"
+   "Eau chaude comprise",
+   "Eau froide comprise"
   ],
   "caracteristiques": {
    "Logement": [
     "Ascenseur",
-    "Visiophonie"
+    "Eau chaude comprise",
+    "Eau froide comprise",
+    "Visiophonie",
+    "Balcon"
    ],
    "Résidence et parties communes": [
     "Balcon / Terrasse / Loggia",
@@ -88,12 +92,17 @@
    "classe": "B",
    "valeur": 7.0
   },
-  "description": "2 pièces –\n6ème étage – 43m²\n700,75 €\nVoir ce logement\nDécouvrir la résidence",
+  "description": "SANS HONORAIRES.\nT2 lumineux à louer ? VENISSIEUX / PARILLY\nAppartement T2 situé 12 rue Simone Veil, au sein d?une résidence récente.\nDescription :\n- Séjour avec cuisine ouverte 20m²\n- 1 chambre de 12m²\n- Salle de bain + WC\n- Balcon de 5m²\n- Parking inclus\nSurface : 43m²\nLoyer : 700 EUR charges comprises\nDépôt de garantie : 569 EUR\nDisponibilité : Immédiate\nRéférence à rappeler lors de nos échanges : 0012 - 001397\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
   "adresse": "12 RUE SIMONE VEIL",
   "ville": "VENISSIEUX",
   "code_postal": "69200",
   "telephone": "0972153171",
-  "photos": [],
+  "photos": [
+   "https://referentiel-photos.cdc-habitat.fr/photos/2A5BABD1DE92A3F9C12589CC00485982.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/8D64B08B3A25BB35C1258B7F0033F234.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/0DF1BD0A5FA8D1DCC1258B7F0033EF8E.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/4FC19B71959F3655C1258B7F0033F7BD.jpg"
+  ],
   "latitude": 45.71627,
   "longitude": 4.87939
  },
