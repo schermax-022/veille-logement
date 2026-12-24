@@ -1,0 +1,240 @@
+{
+ "guid": "4fcdd0e1-af07-49f3-b302-f6afdd16ea13",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-24T14:31:01+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-24T14:31:01+01:00",
+ "liste": {
+  "id": 58150,
+  "guid": "4fcdd0e1-af07-49f3-b302-f6afdd16ea13",
+  "reference": "58150",
+  "residency": {
+   "id": 7919,
+   "guid": "80b11830-1600-4a57-bb42-cc446d7d596e",
+   "reference": "7919",
+   "name": "RESIDENCE AZUR LODGES",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 65663,
+   "guid": "5313ca6e-7adb-4884-ae65-c3fd6a954b49",
+   "reference": "65663",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 59.08,
+   "municipality": {
+    "id": 32764,
+    "postcode": "83250",
+    "code": "83071",
+    "name": "La Londe-les-Maures"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-12-09",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 905.55,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-24",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/53/5313ca6e-7adb-4884-ae65-c3fd6a954b49/medium/731bf5bc-7911-46b7-ac0b-bfdf5ec1b589",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Situé rue de la Forge à La Londe-les-Maures, cet appartement profite d'un emplacement pratique, permettant de bénéficier des nombreuses commodités et infrastructures proposées par la commune.\n\nLa Londe-les-Maures offre un large choix de commerces et de services essentiels au quotidien, notamment des supermarchés, boulangeries, pharmacies, établissements scolaires, professionnels de santé et équipements sportifs. Le centre-ville, ses commerces, ses marchés et ses restaurants contribuent également à faciliter la vie quotidienne.\n\nLes déplacements sont facilités par les transports interurbains du réseau ZOU!, qui assurent des liaisons vers Hyères, Bormes-les-Mimosas, Le Lavandou et les communes environnantes. La gare SNCF de Hyères complète cette offre de mobilité.\n\nPour les déplacements en voiture, l'accès aux principaux axes routiers, notamment la D98 et la D559, permet de rejoindre Hyères, Le Lavandou et les principaux pôles d'activité du secteur. Les connexions vers l'autoroute A570 facilitent également les déplacements vers Toulon.\n\nLa proximité des plages, du port de plaisance et des nombreux espaces de loisirs constitue également un avantage appréciable.\n\nUn emplacement pratique, réunissant commerces, services, transports et facilité de déplacement au quotidien.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58150,
+  "guid": "4fcdd0e1-af07-49f3-b302-f6afdd16ea13",
+  "reference": "58150",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/53/5313ca6e-7adb-4884-ae65-c3fd6a954b49/large/8900a9eb-d58a-4f6e-bcb4-47e4a857f295",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 65663,
+   "guid": "5313ca6e-7adb-4884-ae65-c3fd6a954b49",
+   "reference": "65663",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 59.08,
+   "municipality": {
+    "id": 32764,
+    "postcode": "83250",
+    "code": "83071",
+    "name": "La Londe-les-Maures"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 3,
+    "ordering": 3,
+    "code": "NA",
+    "label": "Accessible mais non adapté PMR"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 7919,
+   "guid": "80b11830-1600-4a57-bb42-cc446d7d596e",
+   "reference": "7919",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2026,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-12-09",
+  "endDateOfPublication": "2027-01-16",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Situé rue de la Forge à La Londe-les-Maures, cet appartement profite d'un emplacement pratique, permettant de bénéficier des nombreuses commodités et infrastructures proposées par la commune.\n\nLa Londe-les-Maures offre un large choix de commerces et de services essentiels au quotidien, notamment des supermarchés, boulangeries, pharmacies, établissements scolaires, professionnels de santé et équipements sportifs. Le centre-ville, ses commerces, ses marchés et ses restaurants contribuent également à faciliter la vie quotidienne.\n\nLes déplacements sont facilités par les transports interurbains du réseau ZOU!, qui assurent des liaisons vers Hyères, Bormes-les-Mimosas, Le Lavandou et les communes environnantes. La gare SNCF de Hyères complète cette offre de mobilité.\n\nPour les déplacements en voiture, l'accès aux principaux axes routiers, notamment la D98 et la D559, permet de rejoindre Hyères, Le Lavandou et les principaux pôles d'activité du secteur. Les connexions vers l'autoroute A570 facilitent également les déplacements vers Toulon.\n\nLa proximité des plages, du port de plaisance et des nombreux espaces de loisirs constitue également un avantage appréciable.\n\nUn emplacement pratique, réunissant commerces, services, transports et facilité de déplacement au quotidien.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 788.23,
+  "rentChargeAmount": 117.32,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 788.23,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
