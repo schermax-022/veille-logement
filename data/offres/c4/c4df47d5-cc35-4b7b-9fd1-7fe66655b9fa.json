@@ -1,17 +1,17 @@
 {
  "guid": "c4df47d5-cc35-4b7b-9fd1-7fe66655b9fa",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-29T12:44:42+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-25T08:15:40+01:00",
- "absente_depuis": "2026-11-25T08:30:51+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-25T08:30:51+01:00",
- "remises_en_ligne": 2,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 3,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T08:30:53+01:00",
+ "fiche_recuperee_le": "2026-12-24T19:31:05+01:00",
  "liste": {
   "id": 43817,
   "guid": "c4df47d5-cc35-4b7b-9fd1-7fe66655b9fa",
@@ -60,9 +60,9 @@
     "code": "94042",
     "name": "Joinville-le-Pont"
    },
-   "description": "Exclusivité à Joinville-le-Pont, appartement T2.  Sans frais d'agence.  L'appartement comprend un séjour, une cuisine indépendante ainsi que d'une chambre.   Situé au troisième et dernier étage , sans ascenseur ni régisseur.  Chauffage individuel. Une place de parking incluse.  Quartier desservi par le RER A (10min à pieds), station Joinville-Le-Pont à 642 mètres. Commerces à proximité. Grandes voies de circulation accessibles.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
+   "description": "Exclusivité - appartement 2 pièces de 50 m² à Joinville-le-Pont  Sans frais d'agence.  Ce logement comprend un séjour et une chambre, ainsi qu'une cuisine.  Le bien se situe au 3e étage d'un immeuble de 3 étages. La présence d'un gardien est assurée.  Chauffage individuel. Une place de parking est incluse.  Quartier dynamique avec commerces à proximité. RER ligne A, station Joinville-Le-Pont, accessible aisément.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-11-24",
+  "availableAt": "2026-12-24",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -108,6 +108,12 @@
     "dimension": "LARGE"
    },
    {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a329ca-77fc-4f87-8738-1d11e935fcb2/large/ad8fea3f-e624-4b29-9db6-65434ab7ffc1",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   },
+   {
     "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a329ca-77fc-4f87-8738-1d11e935fcb2/large/c24be62b-065f-42de-8563-8741a6f5f0fa",
     "urlContentType": "image/jpeg",
     "ordering": 1,
@@ -135,12 +141,6 @@
     "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a329ca-77fc-4f87-8738-1d11e935fcb2/large/1eb9c3c3-21df-49d5-8d04-5f896ce3d9ed",
     "urlContentType": "image/jpeg",
     "ordering": 6,
-    "dimension": "LARGE"
-   },
-   {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/b7/b7a329ca-77fc-4f87-8738-1d11e935fcb2/large/31181c94-6f0a-4f7c-8f93-25f38408d89d",
-    "urlContentType": "image/jpeg",
-    "ordering": 7,
     "dimension": "LARGE"
    }
   ],
@@ -196,16 +196,16 @@
    "coldWaterType": "INDIVIDUAL",
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 3,
-    "ordering": 3,
-    "code": "C",
-    "label": "C"
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
    },
    "energyPerformanceCertificate": {
-    "id": 5,
-    "ordering": 5,
-    "code": "E",
-    "label": "E"
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
    },
    "annualEnergyExpenditure": null,
    "elevatorPresence": "NO",
@@ -243,7 +243,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-11-24",
+  "availableAt": "2026-12-24",
   "endDateOfPublication": "2027-07-08",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
