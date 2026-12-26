@@ -1,17 +1,17 @@
 {
  "guid": "1375530",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-24T17:34:02+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-17T11:34:52+01:00",
- "absente_depuis": "2026-12-17T12:19:59+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-17T12:19:59+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-24T17:34:02+01:00",
+ "fiche_recuperee_le": "2026-12-26T11:34:43+01:00",
  "liste": {
   "guid": "1375530",
   "id_lot": "1375530",
@@ -58,11 +58,20 @@
   ],
   "gamme": "Logement à loyer libre",
   "les_plus": [
-   "Ascenseur"
+   "Ascenseur",
+   "Eau chaude comprise",
+   "Eau froide comprise"
   ],
   "caracteristiques": {
    "Logement": [
-    "Ascenseur"
+    "Ascenseur",
+    "Eau chaude comprise",
+    "Eau froide comprise",
+    "Garage",
+    "Visiophonie",
+    "Autre",
+    "Terrasse",
+    "TEOM inclus"
    ],
    "Résidence et parties communes": [
     "Balcon / Terrasse / Loggia",
@@ -82,12 +91,17 @@
    "classe": "B",
    "valeur": 6.0
   },
-  "description": "Les logements disposent d'une terrasse ou d'un jardin, d'un stationnement en sous sol et (ou) d'un parking extérieur. Certains offrent une superbe vue sur le canal.",
+  "description": "SANS HONORAIRES.\nA louer sans honoraires!\nNous vous proposons ce magnifique T3 de 68m² au 2e étage avec ascenseurs dans l'impasse de la\nrue des emailleries à Hoenheim.\nLe logement possède une grande salle de bain avec baignoire, des WV séparé et de nombreux rangements\nDans les charges sont inclus l'eau froide et l'eau chaude\nRéférence à rappeler lors de nos échanges : 5695 - 240708\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
   "adresse": "7B rue des Emailleries",
   "ville": "HOENHEIM",
   "code_postal": "67800",
   "telephone": "0972153300",
-  "photos": [],
+  "photos": [
+   "https://referentiel-photos.cdc-habitat.fr/photos/4486CA51142463E8C1258B800033D0E8.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/528D202B47FC4AEBC12582F3004863E6.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/97AC40D5B12CC771C12585FC0054DC10.jpg",
+   "https://referentiel-photos.cdc-habitat.fr/photos/AC6DB360E633FC36C12582F300505205.jpg"
+  ],
   "latitude": 48.62361,
   "longitude": 7.75647
  },
