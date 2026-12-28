@@ -1,0 +1,242 @@
+{
+ "guid": "d12b2603-000f-4b03-a1e0-3a02cff3990f",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-28T17:01:19+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-28T17:01:19+01:00",
+ "liste": {
+  "id": 58780,
+  "guid": "d12b2603-000f-4b03-a1e0-3a02cff3990f",
+  "reference": "58780",
+  "residency": {
+   "id": 5589,
+   "guid": "bca30039-0e41-482b-90ee-2357642987da",
+   "reference": "5589",
+   "name": "RHOMY",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 36497,
+   "guid": "2cb78d74-5273-416e-84ef-c6afbbc52c94",
+   "reference": "36497",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 43.12,
+   "municipality": {
+    "id": 27588,
+    "postcode": "69330",
+    "code": "69282",
+    "name": "Meyzieu"
+   },
+   "description": null
+  },
+  "availableAt": "2027-01-23",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 621.47,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-28",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/2c/2cb78d74-5273-416e-84ef-c6afbbc52c94/medium/dc5adb82-1c08-46cc-9b5a-17df1cdb3064",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Résidence neuve RHOMY située sur la commune de Meyzieu AVENUE DU CARREAU.\nProche du centre-ville de MEYZIEU.\nCommerces, supermarché et établissements scolaires à proximité.\nTransports en commun : Ligne 67 arrêt \"Meyzieu Salle des fêtes\", Tram T3 arrêt « Meyzieu gare ».\n\nAppartement situé au 2 ème étage de la résidence avec ascenseur, se compose d'un séjour ouvert sur une cuisine, 1 chambre, une salle de bains et toilettes.\nLe chauffage est individuel au gaz.\nLogement disponible au 23/01/27 (sous réserve de la fin des travaux).\n\nMerci de situer l’environnement avant un éventuel positionnement.\nLa date limite de dépôt des candidatures n'est pas contractuelle.\n",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58780,
+  "guid": "d12b2603-000f-4b03-a1e0-3a02cff3990f",
+  "reference": "58780",
+  "offerNumber": 2,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/2c/2cb78d74-5273-416e-84ef-c6afbbc52c94/large/8d8af7d8-7e5e-497d-b5f9-7cae49e67087",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 36497,
+   "guid": "2cb78d74-5273-416e-84ef-c6afbbc52c94",
+   "reference": "36497",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 43.12,
+   "municipality": {
+    "id": 27588,
+    "postcode": "69330",
+    "code": "69282",
+    "name": "Meyzieu"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 4,
+     "ordering": 5,
+     "code": "NC",
+     "label": "Non communiqué"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 5589,
+   "guid": "bca30039-0e41-482b-90ee-2357642987da",
+   "reference": "5589",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2025,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-23",
+  "endDateOfPublication": "2027-01-26",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Résidence neuve RHOMY située sur la commune de Meyzieu AVENUE DU CARREAU.\nProche du centre-ville de MEYZIEU.\nCommerces, supermarché et établissements scolaires à proximité.\nTransports en commun : Ligne 67 arrêt \"Meyzieu Salle des fêtes\", Tram T3 arrêt « Meyzieu gare ».\n\nAppartement situé au 2 ème étage de la résidence avec ascenseur, se compose d'un séjour ouvert sur une cuisine, 1 chambre, une salle de bains et toilettes.\nLe chauffage est individuel au gaz.\nLogement disponible au 23/01/27 (sous réserve de la fin des travaux).\n\nMerci de situer l’environnement avant un éventuel positionnement.\nLa date limite de dépôt des candidatures n'est pas contractuelle.\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 580.72,
+  "rentChargeAmount": 40.75,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 595.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
