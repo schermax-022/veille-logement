@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-22T16:01:27+01:00",
+ "fiche_recuperee_le": "2026-12-28T15:15:57+01:00",
  "liste": {
   "id": 4008,
   "guid": "1a6a3fd8-ef0c-492c-8153-01a1059610b5",
@@ -65,7 +65,7 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 588.41,
+  "totalRentAmountBaseBound": 595.18,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
@@ -265,16 +265,29 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 588.41,
+  "housingFeeBaseBound": 595.18,
   "rentChargeAmount": null,
   "rentParkingAmount": null,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": null,
+  "securityDepositAmount": 595.18,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [],
+  "offerTargetPopulations": [
+   {
+    "id": 3,
+    "ordering": 1,
+    "code": "AGE",
+    "label": "Âge",
+    "type": "INTEGER_INTERVAL",
+    "group": "AGE",
+    "boolValue": null,
+    "intStartValue": 16,
+    "intEndValue": 29,
+    "listValues": []
+   }
+  ],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
