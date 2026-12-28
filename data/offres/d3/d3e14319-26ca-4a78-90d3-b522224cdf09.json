@@ -1,0 +1,248 @@
+{
+ "guid": "d3e14319-26ca-4a78-90d3-b522224cdf09",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-28T16:15:53+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": "envoyee",
+ "alerte_envoyee_le": "2026-12-28T16:17:55+01:00",
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-28T16:15:53+01:00",
+ "liste": {
+  "id": 58640,
+  "guid": "d3e14319-26ca-4a78-90d3-b522224cdf09",
+  "reference": "58640",
+  "residency": {
+   "id": 5663,
+   "guid": "1b190464-c04e-4138-84a8-ae9b7cbf96ae",
+   "reference": "5663",
+   "name": "LGT 56",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 66015,
+   "guid": "b0438847-200f-476a-a402-c84fd230de78",
+   "reference": "66015",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 33.0,
+   "municipality": {
+    "id": 29658,
+    "postcode": "75019",
+    "code": "75119",
+    "name": "Paris 19e Arrondissement"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-01-29",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 875.53,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 76.93,
+  "startDateOfPublication": "2026-12-28",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/b0/b0438847-200f-476a-a402-c84fd230de78/medium/6f9ca828-0663-4c55-8d17-1a8bc46ec834",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Dans la commune de Paris 19ème (Rue d'Aubervilliers), résidence à proximité des commerces, des transports en commun, à environ 6 minutes à pied : de la station de métro \"Stalingrad\" lignes 2-5-7, à 15 mn de la gare de \"Rosa Parks\" (RER E), à 20 mn des gares : Gare du Nord / Gare de l'Est. ",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58640,
+  "guid": "d3e14319-26ca-4a78-90d3-b522224cdf09",
+  "reference": "58640",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/b0/b0438847-200f-476a-a402-c84fd230de78/large/534aadf0-8492-42a0-a6fc-84f6ea616531",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 66015,
+   "guid": "b0438847-200f-476a-a402-c84fd230de78",
+   "reference": "66015",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 3,
+    "ordering": 2,
+    "code": "T1",
+    "label": "T1",
+    "commercialLabel": "T1"
+   },
+   "area": 33.0,
+   "municipality": {
+    "id": 29658,
+    "postcode": "75019",
+    "code": "75119",
+    "name": "Paris 19e Arrondissement"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 13,
+    "ordering": 13,
+    "code": "10",
+    "label": "10"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 6,
+    "ordering": 6,
+    "code": "INE",
+    "label": "Individuel électrique",
+    "commercialLabel": "Chauffage individuel électrique non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": false,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 5663,
+   "guid": "1b190464-c04e-4138-84a8-ae9b7cbf96ae",
+   "reference": "5663",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "1978-01-01",
+   "constructionYear": 1978,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-29",
+  "endDateOfPublication": "2027-01-03",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Dans la commune de Paris 19ème (Rue d'Aubervilliers), résidence à proximité des commerces, des transports en commun, à environ 6 minutes à pied : de la station de métro \"Stalingrad\" lignes 2-5-7, à 15 mn de la gare de \"Rosa Parks\" (RER E), à 20 mn des gares : Gare du Nord / Gare de l'Est. ",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 779.99,
+  "rentChargeAmount": 95.54,
+  "rentParkingAmount": 103.55,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 779.99,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": 76.93,
+  "rentAnnexChargesIncluded": 0.0,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
