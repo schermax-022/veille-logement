@@ -1,17 +1,17 @@
 {
  "guid": "dccf5ccb-fa25-466f-9b8d-21003a6771d3",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-19T15:15:48+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-10T23:45:49+01:00",
- "absente_depuis": "2026-12-11T00:01:10+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-11T00:01:10+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-23T16:01:05+01:00",
+ "fiche_recuperee_le": "2026-12-28T10:31:00+01:00",
  "liste": {
   "id": 55162,
   "guid": "dccf5ccb-fa25-466f-9b8d-21003a6771d3",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-19",
+  "startDateOfPublication": "2026-12-28",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/0f/0f5332f0-b6c5-42f5-aeca-31f8dc6ed3a9/medium/46182ec3-9d16-4363-9f38-9f38ab188e07",
@@ -262,7 +262,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-11-30",
-  "endDateOfPublication": "2026-12-10",
+  "endDateOfPublication": "2027-01-03",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
   "description": "La résidence Cité des Métiers située Avenue de Canéjan à proximité des transports en commun (Tram B, bus ligne 55,39,74 et 77), commerces et services : boulangerie, pharmacie...\n\nElle ouvre droit aux APL - pas frais d'agence \n\nNous vous proposons cet appartement équipé d'un lit simple (1 personne), d'un bureau, chaise, kitchenette avec frigo, plaques de cuisson et d'une salle de bain privative.\n\n\n\n",
@@ -281,20 +281,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
