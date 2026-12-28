@@ -1,17 +1,17 @@
 {
  "guid": "a6b18efe-dd7f-44eb-ad9d-df70f46e93fa",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-07T15:15:49+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-26T23:45:51+01:00",
- "absente_depuis": "2026-12-27T00:01:24+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-27T00:01:24+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-07T15:15:49+01:00",
+ "fiche_recuperee_le": "2026-12-28T09:31:02+01:00",
  "liste": {
   "id": 56717,
   "guid": "a6b18efe-dd7f-44eb-ad9d-df70f46e93fa",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-12-07",
+  "startDateOfPublication": "2026-12-28",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/57/5729c6d3-ca34-4d73-b7a5-ac4ed7f63ac8/medium/c5606497-5030-4a42-a88a-c1571a29c4d2",
@@ -174,8 +174,15 @@
    },
    "annualEnergyExpenditure": 0.0,
    "elevatorPresence": "NO",
-   "parkingCapacity": null,
-   "parkingTypes": [],
+   "parkingCapacity": 2,
+   "parkingTypes": [
+    {
+     "id": 6,
+     "ordering": 4,
+     "code": "EST",
+     "label": "Emplacement de stationnement"
+    }
+   ],
    "isKitchenEquipped": null,
    "apartmentType": null,
    "lodgingAnnexTypes": [],
@@ -187,7 +194,7 @@
      "label": "Balcon/Terrasse"
     }
    ],
-   "isParkingMandatory": null,
+   "isParkingMandatory": true,
    "numberOfRoomsHousing": 2
   },
   "residency": {
@@ -216,10 +223,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-02-23",
-  "endDateOfPublication": "2026-12-26",
+  "endDateOfPublication": "2027-01-04",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
-  "description": "Programme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC collectif Air – Eau.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n",
+  "description": "Programme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC collectif Air – Eau.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif. Stationnement inclus dans le loyer charges comprises.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
