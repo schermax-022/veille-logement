@@ -1,17 +1,17 @@
 {
  "guid": "5d6f1fce-00ef-4bc8-a5ee-47de176113e5",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-12-07T14:45:46+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-26T23:45:51+01:00",
- "absente_depuis": "2026-12-27T00:01:24+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-27T00:01:24+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-12-07T14:45:46+01:00",
+ "fiche_recuperee_le": "2026-12-28T09:15:52+01:00",
  "liste": {
   "id": 56708,
   "guid": "5d6f1fce-00ef-4bc8-a5ee-47de176113e5",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-12-07",
+  "startDateOfPublication": "2026-12-28",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/63/63bcc097-6562-424b-a862-a366ed2083e1/medium/c10b76f8-591f-4e5d-867e-85d874efa44a",
@@ -169,8 +169,14 @@
    },
    "annualEnergyExpenditure": 0.0,
    "elevatorPresence": "NO",
-   "parkingCapacity": null,
+   "parkingCapacity": 2,
    "parkingTypes": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "PEX",
+     "label": "Parking extérieur"
+    },
     {
      "id": 3,
      "ordering": 3,
@@ -200,7 +206,7 @@
      "label": "Jardin"
     }
    ],
-   "isParkingMandatory": null,
+   "isParkingMandatory": true,
    "numberOfRoomsHousing": 3
   },
   "residency": {
@@ -229,10 +235,10 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2027-02-23",
-  "endDateOfPublication": "2026-12-26",
+  "endDateOfPublication": "2027-01-04",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
-  "description": "\nProgramme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC Air - Eau avec ballon intégré.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n",
+  "description": "\nProgramme neuf composé de villas et d’appartements situé Avenue Jean Mermoz à Cornebarrieu. La commune dispose de commerces, d’établissements scolaires et de services de proximité. \n\nCornebarrieu bénéficie d’une desserte par le réseau de bus, notamment les lignes 74 et 75, ainsi que d’une situation privilégiée à proximité de l’aéroport de Toulouse-Blagnac et des pôles d’emplois de Blagnac et Toulouse.\n\nBien équipé d’un chauffage individuel PAC Air - Eau avec ballon intégré.\n\nPlans, visuels et surfaces données à titre indicatif et non contractuel. L'agencement, les surfaces et la disposition des pièces peuvent-être modifiés.\n\nLes montants des loyers et des charges sont donnés à titre prévisionnel et indicatif. Stationnement inclus dans le loyer charges comprises.\n\nDate prévisionnelle de livraison, susceptible d’évoluer en fonction de l’avancement des travaux. \n",
   "paymentType": {
    "id": 2,
    "ordering": 1,
