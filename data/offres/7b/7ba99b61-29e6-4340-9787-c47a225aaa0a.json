@@ -11,7 +11,7 @@
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T18:14:49+02:00",
+ "fiche_recuperee_le": "2026-12-29T16:15:54+01:00",
  "liste": {
   "id": 29321,
   "guid": "7ba99b61-29e6-4340-9787-c47a225aaa0a",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": false,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-01-09",
+  "startDateOfPublication": "2026-12-29",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/7e/7e52cbef-1c59-474d-b9b9-aa3e25d25b36/medium/6c3e9cf2-b898-44c8-bffa-909a56dddab1",
@@ -84,7 +84,7 @@
    }
   ],
   "description": "La résidence neuve Les Épicéas, dont la livraison est prévue en juin 2026, est idéalement située à Rodez.\nElle se trouve à cinq minutes à pied de l’université et de l’IUT, à 20 mètres d’un arrêt de bus (lignes C, D et F) et à 10 mn à pied de la gare SNCF.\nDestinée aux jeunes actifs de moins de 30 ans exclusivement, elle propose des logements de type 1 de 24 m² avec kitchenette et salle de bain, entièrement meublés avec lit, table, chaises et le nécessaire de cuisine.\nSelon les disponibilités, il est possible de louer un garage pour 36 €/mois ou une place de parking pour 28 €/mois.\nPas de frais de dossier - Eau et chauffage compris dans le prix.",
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "candidacy": null,
   "orientationCode": null,
@@ -225,12 +225,12 @@
    "requiredWarrantyTypes": [
     "LEGAL_ENTITY"
    ],
-   "deliveredAt": null,
-   "constructionYear": null,
+   "deliveredAt": "2026-06-15",
+   "constructionYear": 2026,
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-06-15",
-  "endDateOfPublication": "2026-12-31",
+  "endDateOfPublication": "2027-12-28",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": true,
   "description": "La résidence neuve Les Épicéas, dont la livraison est prévue en juin 2026, est idéalement située à Rodez.\nElle se trouve à cinq minutes à pied de l’université et de l’IUT, à 20 mètres d’un arrêt de bus (lignes C, D et F) et à 10 mn à pied de la gare SNCF.\nDestinée aux jeunes actifs de moins de 30 ans exclusivement, elle propose des logements de type 1 de 24 m² avec kitchenette et salle de bain, entièrement meublés avec lit, table, chaises et le nécessaire de cuisine.\nSelon les disponibilités, il est possible de louer un garage pour 36 €/mois ou une place de parking pour 28 €/mois.\nPas de frais de dossier - Eau et chauffage compris dans le prix.",
@@ -249,22 +249,9 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": null,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
-  "isRecent": false,
+  "isRecent": true,
   "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
