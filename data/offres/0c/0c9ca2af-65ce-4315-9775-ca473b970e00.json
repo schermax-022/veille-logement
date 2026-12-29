@@ -1,0 +1,262 @@
+{
+ "guid": "0c9ca2af-65ce-4315-9775-ca473b970e00",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-29T15:01:14+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-29T15:01:14+01:00",
+ "liste": {
+  "id": 58793,
+  "guid": "0c9ca2af-65ce-4315-9775-ca473b970e00",
+  "reference": "58793",
+  "residency": {
+   "id": 576,
+   "guid": "78a434b0-0769-478d-ad7c-77d78cee7878",
+   "reference": "576",
+   "name": "MARSEILLE D. MILHAUD",
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   }
+  },
+  "lodging": {
+   "id": 19073,
+   "guid": "4049f0b0-df71-4a67-9b5e-93618588906e",
+   "reference": "19073",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 20.5,
+   "municipality": {
+    "id": 4468,
+    "postcode": "13013",
+    "code": "13213",
+    "name": "Marseille 13e Arrondissement"
+   },
+   "description": null
+  },
+  "availableAt": "2027-01-05",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 514.1,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-29",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/40/4049f0b0-df71-4a67-9b5e-93618588906e/medium/a3285f7a-59f7-4bc6-a077-3953421bc78d",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Cette résidence « MARSEILLE D. MILHAUD » située au 100 Traverse Charles Susini MARSEILLE (13013) qui avoisine toutes les commodités (supermarchés, établissements scolaires, bus : arrêt N. Appert à proximité) dispose de logements meublés (avec parkings), équipés et propose les services suivants en option : laverie, nettoyage du logement, fourniture de linge de toilette.\n\nNous vous proposons un appartement de Type 1' d’une superficie de 20 m² au 1er étage (ascenseur non communiqué). \nLa redevance CC (comprend : chauffage, électricité, eau, taxe ordures ménagères et entretien des parties communes) est de : 493.19 euros.     \nDépôt de garantie :  493.19 euros\n\nChauffage : Collectif. \n\nLe logement sera disponible à compter du : 03/01/2025\n\nConsommations énergétiques : NC\nEmissions de gaz à effet de serre : NC",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58793,
+  "guid": "0c9ca2af-65ce-4315-9775-ca473b970e00",
+  "reference": "58793",
+  "offerNumber": 2,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/40/4049f0b0-df71-4a67-9b5e-93618588906e/large/c95e956d-b50e-4907-bffc-901f657c73fa",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 19073,
+   "guid": "4049f0b0-df71-4a67-9b5e-93618588906e",
+   "reference": "19073",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 4,
+    "ordering": 3,
+    "code": "T1P",
+    "label": "T1'",
+    "commercialLabel": "T1'"
+   },
+   "area": 20.5,
+   "municipality": {
+    "id": 4468,
+    "postcode": "13013",
+    "code": "13213",
+    "name": "Marseille 13e Arrondissement"
+   },
+   "isFurnished": true,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 9,
+    "ordering": 9,
+    "code": "CAU",
+    "label": "Collectif autre",
+    "commercialLabel": "Chauffage collectif autre compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "energyPerformanceCertificate": {
+    "id": 8,
+    "ordering": 8,
+    "code": "NC",
+    "label": "Non communiqué"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "UNKNOWN",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "PEX",
+     "label": "Parking extérieur"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 576,
+   "guid": "78a434b0-0769-478d-ad7c-77d78cee7878",
+   "reference": "576",
+   "livingRules": null,
+   "type": {
+    "id": 2,
+    "ordering": 6,
+    "code": "RSC",
+    "label": "Résidence sociale",
+    "product": {
+     "id": 1,
+     "guid": "40ce59b9-265f-45da-b8b6-3396d06fe66c",
+     "ordering": 1,
+     "code": "TEMP",
+     "label": "Patrimoine Temporaire"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 20,
+     "ordering": 3,
+     "code": "RSR",
+     "label": "Responsable de résidence",
+     "isIncluded": true
+    },
+    {
+     "id": 9,
+     "ordering": 10,
+     "code": "LAV",
+     "label": "Laverie",
+     "isIncluded": false
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 1991,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-05",
+  "endDateOfPublication": "2027-01-05",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Cette résidence « MARSEILLE D. MILHAUD » située au 100 Traverse Charles Susini MARSEILLE (13013) qui avoisine toutes les commodités (supermarchés, établissements scolaires, bus : arrêt N. Appert à proximité) dispose de logements meublés (avec parkings), équipés et propose les services suivants en option : laverie, nettoyage du logement, fourniture de linge de toilette.\n\nNous vous proposons un appartement de Type 1' d’une superficie de 20 m² au 1er étage (ascenseur non communiqué). \nLa redevance CC (comprend : chauffage, électricité, eau, taxe ordures ménagères et entretien des parties communes) est de : 493.19 euros.     \nDépôt de garantie :  493.19 euros\n\nChauffage : Collectif. \n\nLe logement sera disponible à compter du : 03/01/2025\n\nConsommations énergétiques : NC\nEmissions de gaz à effet de serre : NC",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 514.1,
+  "rentChargeAmount": 0.0,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 514.1,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
