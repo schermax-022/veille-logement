@@ -1,0 +1,250 @@
+{
+ "guid": "ddb05373-43f9-430a-8320-c366497abb3f",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-30T17:01:13+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-30T17:01:13+01:00",
+ "liste": {
+  "id": 58889,
+  "guid": "ddb05373-43f9-430a-8320-c366497abb3f",
+  "reference": "58889",
+  "residency": {
+   "id": 6145,
+   "guid": "c3be2c58-de94-44b7-8abd-f6e9088fa080",
+   "reference": "6145",
+   "name": "SERENITY",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 66201,
+   "guid": "2cfeb412-dc73-4b89-9a9d-72af118daab8",
+   "reference": "66201",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 45.75,
+   "municipality": {
+    "id": 39,
+    "postcode": "01700",
+    "code": "01043",
+    "name": "Beynost"
+   },
+   "description": null
+  },
+  "availableAt": "2027-01-29",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 582.19,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-30",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/2c/2cfeb412-dc73-4b89-9a9d-72af118daab8/medium/df288c28-750d-4318-8e95-81937d9abd32",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "Sur la commune de BEYNOST, appartement T2  de 46 m² situé 120 chemin des Bottes.\n\nIl comprend : entrée, cuisine ouverte sur le séjour donnant accès à un balcon, une chambre, salle de bains et WC séparé.\n\nChauffage individuel au gaz. \n\nDisponible le 28/01/2027\n\nPossibilité de louer une place de stationnement en supplément. (16.07 €/mois)\n\nLa commune de BEYNOST dispose d'écoles, d'un collège, pharmacie, boulangerie, grandes surfaces, laboratoire d'analyse ...\n\nBeynost bénéficie d'une situation géographique très avantageuse et propice au développement économique. En effet, Beynost se trouve au centre d'un réseau de communications routières et autoroutières exceptionnel : à 1/4 h de Lyon par la A 42 et à 3/4h de Bourg en Bresse, à proximité du contournement Est de Lyon (A 46) et relié à l'Aéroport de Lyon-Saint-Exupéry (A432).\n\nLa gare de BEYNOST se trouve à environ 2 km du logement.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58889,
+  "guid": "ddb05373-43f9-430a-8320-c366497abb3f",
+  "reference": "58889",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/2c/2cfeb412-dc73-4b89-9a9d-72af118daab8/large/e2a838e5-0113-4873-a3c1-fbe7b0598c20",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 66201,
+   "guid": "2cfeb412-dc73-4b89-9a9d-72af118daab8",
+   "reference": "66201",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 45.75,
+   "municipality": {
+    "id": 39,
+    "postcode": "01700",
+    "code": "01043",
+    "name": "Beynost"
+   },
+   "isFurnished": false,
+   "prmMode": null,
+   "floor": {
+    "id": 5,
+    "ordering": 5,
+    "code": "2",
+    "label": "2"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "NO",
+   "parkingCapacity": null,
+   "parkingTypes": [
+    {
+     "id": 4,
+     "ordering": 5,
+     "code": "NC",
+     "label": "Non communiqué"
+    }
+   ],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": 2
+  },
+  "residency": {
+   "id": 6145,
+   "guid": "c3be2c58-de94-44b7-8abd-f6e9088fa080",
+   "reference": "6145",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [
+    {
+     "id": 2,
+     "ordering": 2,
+     "code": "GRD",
+     "label": "Gardien",
+     "isIncluded": true
+    }
+   ],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 2022,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-29",
+  "endDateOfPublication": "2027-01-28",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "Sur la commune de BEYNOST, appartement T2  de 46 m² situé 120 chemin des Bottes.\n\nIl comprend : entrée, cuisine ouverte sur le séjour donnant accès à un balcon, une chambre, salle de bains et WC séparé.\n\nChauffage individuel au gaz. \n\nDisponible le 28/01/2027\n\nPossibilité de louer une place de stationnement en supplément. (16.07 €/mois)\n\nLa commune de BEYNOST dispose d'écoles, d'un collège, pharmacie, boulangerie, grandes surfaces, laboratoire d'analyse ...\n\nBeynost bénéficie d'une situation géographique très avantageuse et propice au développement économique. En effet, Beynost se trouve au centre d'un réseau de communications routières et autoroutières exceptionnel : à 1/4 h de Lyon par la A 42 et à 3/4h de Bourg en Bresse, à proximité du contournement Est de Lyon (A 46) et relié à l'Aéroport de Lyon-Saint-Exupéry (A432).\n\nLa gare de BEYNOST se trouve à environ 2 km du logement.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 539.96,
+  "rentChargeAmount": 42.23,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 554.0,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
