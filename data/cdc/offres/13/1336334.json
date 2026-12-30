@@ -1,17 +1,17 @@
 {
  "guid": "1336334",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T23:55:34+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-15T14:34:27+01:00",
- "absente_depuis": "2026-12-15T14:49:15+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-15T14:49:15+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-08T01:48:47+02:00",
+ "fiche_recuperee_le": "2026-12-30T08:03:34+01:00",
  "liste": {
   "guid": "1336334",
   "id_lot": "1336334",
@@ -55,6 +55,10 @@
    {
     "libelle": "Dépôt de garantie",
     "valeur": "693,75 €"
+   },
+   {
+    "libelle": "Facture d'énergie estimée",
+    "valeur": "314,00 €"
    },
    {
     "libelle": "Zone soumise à encadrement des loyers",
@@ -108,8 +112,8 @@
    "https://referentiel-photos.cdc-habitat.fr/photos/412D0F6FD510322CC1258E3500468B2D.jpg",
    "https://referentiel-photos.cdc-habitat.fr/photos/1B8B0B54C0F98E34C1258E4300553EC3.jpg"
   ],
-  "latitude": 44.82574,
-  "longitude": -0.54675
+  "latitude": 44.82552,
+  "longitude": -0.54652
  },
  "fiche_essais": 0
 }
