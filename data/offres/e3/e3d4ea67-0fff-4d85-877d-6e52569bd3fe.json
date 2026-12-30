@@ -1,0 +1,240 @@
+{
+ "guid": "e3d4ea67-0fff-4d85-877d-6e52569bd3fe",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-30T14:45:51+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-30T14:45:51+01:00",
+ "liste": {
+  "id": 52389,
+  "guid": "e3d4ea67-0fff-4d85-877d-6e52569bd3fe",
+  "reference": "52389",
+  "residency": {
+   "id": 8493,
+   "guid": "2fdb5c6b-c575-490a-b350-6c1fc73d1fff",
+   "reference": "8493",
+   "name": "1.3882",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 59878,
+   "guid": "711fe181-ed31-4f04-b146-ca7689e5615c",
+   "reference": "59878",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 63.68,
+   "municipality": {
+    "id": 30522,
+    "postcode": "77230",
+    "code": "77153",
+    "name": "Dammartin-en-Goële"
+   },
+   "description": ""
+  },
+  "availableAt": "2026-09-08",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 1168.59,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-30",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/71/711fe181-ed31-4f04-b146-ca7689e5615c/medium/9ad06fc3-c543-4a9c-a054-eaa0067085eb",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A DAMMARTIN EN GOELE (Avenue du Maréchal Leclerc), nous vous proposons un appartement de 3 pièces d'une superficie de 63 m² situé au 4ème étage avec ascenseur.\nChauffage Collectif Gaz\nTransport : La commune est desservie par la gare de Dammartin - Juilly - Saint-Mard, située à Saint-Mard et desservie par les trains de la ligne K du Transilien\nDisponibilité prévisionnelle à compter du 08/09/2026 (sous toutes réserves).\nLogement soumis au plafond de ressources LLI. \nPour plus de précisions, rendez-vous sur le site https://www.actionlogement.fr/logement-social/dossiers/plafond-de-ressources-calcul\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 52389,
+  "guid": "e3d4ea67-0fff-4d85-877d-6e52569bd3fe",
+  "reference": "52389",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/71/711fe181-ed31-4f04-b146-ca7689e5615c/large/2cc1a708-0c2f-4879-a23f-e7043f8abbca",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 59878,
+   "guid": "711fe181-ed31-4f04-b146-ca7689e5615c",
+   "reference": "59878",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 63.68,
+   "municipality": {
+    "id": 30522,
+    "postcode": "77230",
+    "code": "77153",
+    "name": "Dammartin-en-Goële"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 7,
+    "ordering": 7,
+    "code": "4",
+    "label": "4"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 1,
+    "ordering": 1,
+    "code": "COG",
+    "label": "Collectif gaz",
+    "commercialLabel": "Chauffage collectif gaz compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 1,
+    "ordering": 1,
+    "code": "A",
+    "label": "A"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 8493,
+   "guid": "2fdb5c6b-c575-490a-b350-6c1fc73d1fff",
+   "reference": "8493",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2024-12-09",
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2026-09-08",
+  "endDateOfPublication": "2027-01-13",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "A DAMMARTIN EN GOELE (Avenue du Maréchal Leclerc), nous vous proposons un appartement de 3 pièces d'une superficie de 63 m² situé au 4ème étage avec ascenseur.\nChauffage Collectif Gaz\nTransport : La commune est desservie par la gare de Dammartin - Juilly - Saint-Mard, située à Saint-Mard et desservie par les trains de la ligne K du Transilien\nDisponibilité prévisionnelle à compter du 08/09/2026 (sous toutes réserves).\nLogement soumis au plafond de ressources LLI. \nPour plus de précisions, rendez-vous sur le site https://www.actionlogement.fr/logement-social/dossiers/plafond-de-ressources-calcul\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 927.6,
+  "rentChargeAmount": 240.99,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 927.6,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
