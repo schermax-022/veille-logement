@@ -1,0 +1,240 @@
+{
+ "guid": "5604c2d7-c85f-431a-9060-a7e50e083e2d",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-31T10:01:03+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": "envoyee",
+ "alerte_envoyee_le": "2026-12-31T10:03:36+01:00",
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-31T10:01:03+01:00",
+ "liste": {
+  "id": 58933,
+  "guid": "5604c2d7-c85f-431a-9060-a7e50e083e2d",
+  "reference": "58933",
+  "residency": {
+   "id": 2852,
+   "guid": "76544df5-7c46-4720-b5b8-be81ca553a12",
+   "reference": "2852",
+   "name": "PARIS CRIMEE BRUNET     ",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 66224,
+   "guid": "07427342-2fbf-4f52-bcd4-d9381f955c7d",
+   "reference": "66224",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 39.42,
+   "municipality": {
+    "id": 29658,
+    "postcode": "75019",
+    "code": "75119",
+    "name": "Paris 19e Arrondissement"
+   },
+   "description": "Proche du Parc des Buttes Chaumont, cet immeuble édifié sur 11 étages, comprenant 140 logements, est idéalement situé à 60m de la station de métro Botzaris ligne 7bis. Vous avez à portée de main l'ensemble des commerces de proximités, restaurants, écoles.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         "
+  },
+  "availableAt": "2027-01-29",
+  "isLodgingFirstTimeAvailable": null,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 806.07,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-31",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/07/07427342-2fbf-4f52-bcd4-d9381f955c7d/medium/5912441c-2565-4a37-bf9a-d4d6535070de",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A Paris dans le 19ème, Rue du Général Brunet. Proche du Parc des Buttes Chaumont, cet immeuble édifié sur 11 étages, comprenant 140 logements, est idéalement situé à 60 mètres de la station de métro Botzaris ligne 7bis. Vous avez à portée de main l'ensemble des commerces de proximités, restaurants, écoles.       \n\n",
+  "isRecent": false,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 58933,
+  "guid": "5604c2d7-c85f-431a-9060-a7e50e083e2d",
+  "reference": "58933",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/07/07427342-2fbf-4f52-bcd4-d9381f955c7d/large/e5bde842-0111-462b-803e-02a87c52260d",
+    "urlContentType": "image/jpeg",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 66224,
+   "guid": "07427342-2fbf-4f52-bcd4-d9381f955c7d",
+   "reference": "66224",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 7,
+    "ordering": 6,
+    "code": "T2",
+    "label": "T2",
+    "commercialLabel": "T2"
+   },
+   "area": 39.42,
+   "municipality": {
+    "id": 29658,
+    "postcode": "75019",
+    "code": "75119",
+    "name": "Paris 19e Arrondissement"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 7,
+    "ordering": 7,
+    "code": "4",
+    "label": "4"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 1,
+    "ordering": 1,
+    "code": "COG",
+    "label": "Collectif gaz",
+    "commercialLabel": "Chauffage collectif gaz compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "energyPerformanceCertificate": {
+    "id": 4,
+    "ordering": 4,
+    "code": "D",
+    "label": "D"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 2852,
+   "guid": "76544df5-7c46-4720-b5b8-be81ca553a12",
+   "reference": "2852",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": null,
+   "constructionYear": 1966,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-29",
+  "endDateOfPublication": "2027-01-06",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": null,
+  "description": "A Paris dans le 19ème, Rue du Général Brunet. Proche du Parc des Buttes Chaumont, cet immeuble édifié sur 11 étages, comprenant 140 logements, est idéalement situé à 60 mètres de la station de métro Botzaris ligne 7bis. Vous avez à portée de main l'ensemble des commerces de proximités, restaurants, écoles.       \n\n",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 624.82,
+  "rentChargeAmount": 181.25,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 632.01,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": false,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": true,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
