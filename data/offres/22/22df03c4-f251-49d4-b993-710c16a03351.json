@@ -1,17 +1,17 @@
 {
  "guid": "22df03c4-f251-49d4-b993-710c16a03351",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-11-10T19:52:52+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-12-09T23:45:48+01:00",
- "absente_depuis": "2026-12-10T00:01:05+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-10T00:01:05+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-11-10T19:52:52+01:00",
+ "fiche_recuperee_le": "2026-12-31T13:15:46+01:00",
  "liste": {
   "id": 54317,
   "guid": "22df03c4-f251-49d4-b993-710c16a03351",
@@ -74,7 +74,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2026-11-10",
+  "startDateOfPublication": "2026-12-31",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/92/924e9f3a-f525-4956-86ab-a31affa2f353/medium/82e03a78-2716-4bb2-9f2e-08fbaa813968",
@@ -208,9 +208,9 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2026-09-15",
-  "endDateOfPublication": "2026-12-09",
+  "endDateOfPublication": "2027-01-19",
   "isLodgingRehabilitated": null,
-  "isLodgingFirstTimeAvailable": null,
+  "isLodgingFirstTimeAvailable": true,
   "description": "Dans la commune d'AULNAY SOUS BOIS situé rue Henri Matisse, venez découvrir un appartement de 4 pièces, au 2ème étage (sans ascenseur) d'une superficie de 85,96m², le mode de chauffage est collectif \nVous bénéficierez de toutes les commodités à proximité des (commerces, infrastructures éducatives, scolaires & sportives), des transports en commun, empruntez le RER B depuis Paris (gares de Châtelet - Les Halles, Gare du Nord) en direction de Roissy-Charles-de-Gaulle 2 TGV ou de Mitry Claye,  également de nombreux espaces verts, dont le Parc du Sausset.\nAulnay sous Bois est une ville calme et agréable localisée dans le département de la Seine Saint Denis.",
   "paymentType": {
    "id": 2,
@@ -230,7 +230,7 @@
   "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": true,
-  "isNewLodging": false,
+  "isNewLodging": true,
   "isOfferRentReferenceIncreased": false,
   "rentReferenceIncreased": null,
   "rentType": "RENT_STANDARD",
