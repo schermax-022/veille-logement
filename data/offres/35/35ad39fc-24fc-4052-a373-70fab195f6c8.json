@@ -1,17 +1,17 @@
 {
  "guid": "35ad39fc-24fc-4052-a373-70fab195f6c8",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-30T20:03:22+01:00",
  "deja_en_ligne_au_demarrage": false,
  "derniere_presence": "2026-11-01T07:27:08+01:00",
- "absente_depuis": "2026-11-01T08:31:52+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-01T08:31:52+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-31T08:42:12+01:00",
+ "fiche_recuperee_le": "2026-12-31T12:30:57+01:00",
  "liste": {
   "id": 53569,
   "guid": "35ad39fc-24fc-4052-a373-70fab195f6c8",
@@ -60,9 +60,9 @@
     "code": "93007",
     "name": "Le Blanc-Mesnil"
    },
-   "description": "Exclusivité - appartement 2 pièces de 42.26 m² au Blanc Mesnil  Sans frais d'agence.  Ce bien inclut un séjour, une cuisine et une chambre.  Présence d'un gardien et d'un ascenseur dans l'immeuble situé au 4e étage.  Chauffage collectif.  Quartier dynamique avec transports en commun à proximité : stations de RER B à Drancy et Blanc-Mesnil, ainsi que le RER E à Noisy-Le-Sec. Commerces disponibles autour du bien."
+   "description": "A LOUER - appartement 2 pièces de 42.26 m² au Blanc Mesnil - Situé au 4ème étage.  Sans frais d'agence.  Cet appartement comprend un séjour et une chambre ainsi qu'une cuisine.  Un gardien est présent.  Transports RER, Ligne B Stations Drancy, Blanc-Mesnil et Le Bourget.\nPour votre information, le loyer indiqué sur cette annonce sera augmenté de 1,15 % au 1er janvier 2027, selon la variation de l’indice de révision des loyers"
   },
-  "availableAt": "2026-10-31",
+  "availableAt": "2026-12-31",
   "isLodgingFirstTimeAvailable": false,
   "paymentType": {
    "id": 2,
@@ -70,7 +70,7 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "totalRentAmountBaseBound": 815.26,
+  "totalRentAmountBaseBound": 756.63,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
@@ -108,9 +108,21 @@
     "dimension": "LARGE"
    },
    {
-    "url": "https://assets.logement-actionlogement.fr/lodgings/82/8211c11e-a0ac-4cc4-9c05-1ae1d57b2e62/large/feed540d-9fa0-4c69-ba90-95bbf7ca8734",
+    "url": "https://assets.logement-actionlogement.fr/lodgings/82/8211c11e-a0ac-4cc4-9c05-1ae1d57b2e62/large/4fcc5968-844b-4a57-92b0-ae6ed2b49042",
     "urlContentType": "image/jpeg",
     "ordering": 1,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/82/8211c11e-a0ac-4cc4-9c05-1ae1d57b2e62/large/917d95d1-6ffb-43ae-b6b5-ebdd4d325903",
+    "urlContentType": "image/jpeg",
+    "ordering": 2,
+    "dimension": "LARGE"
+   },
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/82/8211c11e-a0ac-4cc4-9c05-1ae1d57b2e62/large/4e07eb9d-3814-4eab-98e6-eb8af98d2ecb",
+    "urlContentType": "image/jpeg",
+    "ordering": 3,
     "dimension": "LARGE"
    }
   ],
@@ -166,10 +178,10 @@
    "coldWaterType": "INDIVIDUAL",
    "electricityType": null,
    "greenhouseGasCertificate": {
-    "id": 4,
-    "ordering": 4,
-    "code": "D",
-    "label": "D"
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
    },
    "energyPerformanceCertificate": {
     "id": 4,
@@ -221,7 +233,7 @@
    "constructionYear": null,
    "lastRehabilitatedDate": null
   },
-  "availableAt": "2026-10-31",
+  "availableAt": "2026-12-31",
   "endDateOfPublication": "2027-10-29",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": false,
@@ -232,11 +244,11 @@
    "code": "MSL",
    "label": "Mensuel"
   },
-  "housingFeeBaseBound": 717.89,
+  "housingFeeBaseBound": 659.26,
   "rentChargeAmount": 97.37,
   "rentParkingAmount": 0.0,
   "compulsoryBenefitAmount": null,
-  "securityDepositAmount": 717.89,
+  "securityDepositAmount": 659.26,
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
