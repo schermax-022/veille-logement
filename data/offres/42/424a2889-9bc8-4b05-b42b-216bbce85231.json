@@ -1,0 +1,240 @@
+{
+ "guid": "424a2889-9bc8-4b05-b42b-216bbce85231",
+ "statut": "en_ligne",
+ "premiere_detection": "2026-12-31T14:15:51+01:00",
+ "deja_en_ligne_au_demarrage": false,
+ "derniere_presence": null,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 0,
+ "alerte": null,
+ "alerte_envoyee_le": null,
+ "fiche_statut": "ok",
+ "fiche_recuperee_le": "2026-12-31T14:15:51+01:00",
+ "liste": {
+  "id": 59026,
+  "guid": "424a2889-9bc8-4b05-b42b-216bbce85231",
+  "reference": "59026",
+  "residency": {
+   "id": 9508,
+   "guid": "b77da8cc-f029-49de-9376-789353005dfc",
+   "reference": "9508",
+   "name": "1.4166",
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   }
+  },
+  "lodging": {
+   "id": 66282,
+   "guid": "a47d4567-11b7-4987-a0d4-6afda2120478",
+   "reference": "66282",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 67.47,
+   "municipality": {
+    "id": 35249,
+    "postcode": "95470",
+    "code": "95580",
+    "name": "Saint-Witz"
+   },
+   "description": ""
+  },
+  "availableAt": "2027-01-08",
+  "isLodgingFirstTimeAvailable": false,
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "totalRentAmountBaseBound": 883.54,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "startDateOfPublication": "2026-12-31",
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/a4/a47d4567-11b7-4987-a0d4-6afda2120478/medium/a79d93b8-7b11-404d-a849-ff932cd83f67",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "MEDIUM"
+   }
+  ],
+  "description": "A ST WITZ (Rue de la Fontaine aux Chiens), nous vous proposons un appartement de 3 pièces d'une superficie de 67,47 m² situé au 1er étage avec ascenseur.\nChauffage Individuel Gaz\nDisponibilité prévisionnelle à compter du 08/01/2027 (sous toutes réserves).\nLogement soumis au plafond de ressources LLI. \nPour plus de précisions, rendez-vous sur le site https://www.actionlogement.fr/logement-social/dossiers/plafond-de-ressources-calcul\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "isRecent": true,
+  "isNewLodging": false,
+  "candidacy": null,
+  "orientationCode": null,
+  "rentType": "RENT_STANDARD",
+  "totalProgressiveRentAmount": null,
+  "isDemandUniqueNumberRequired": false,
+  "demandUniqueNumberCorrespondenceCode": null,
+  "offerCategory": null
+ },
+ "fiche": {
+  "id": 59026,
+  "guid": "424a2889-9bc8-4b05-b42b-216bbce85231",
+  "reference": "59026",
+  "offerNumber": 1,
+  "demandGuid": null,
+  "pictures": [
+   {
+    "url": "https://assets.logement-actionlogement.fr/lodgings/a4/a47d4567-11b7-4987-a0d4-6afda2120478/large/2c65aea8-2d35-4b6d-9535-de1bd7b4ae40",
+    "urlContentType": "image/png",
+    "ordering": 0,
+    "dimension": "LARGE"
+   }
+  ],
+  "lodging": {
+   "id": 66282,
+   "guid": "a47d4567-11b7-4987-a0d4-6afda2120478",
+   "reference": "66282",
+   "lodgingType": "IDENTIFIED",
+   "lodgingCategory": {
+    "id": 2,
+    "ordering": 1,
+    "code": "A",
+    "label": "Appartement"
+   },
+   "lodgingTypology": {
+    "id": 8,
+    "ordering": 7,
+    "code": "T3",
+    "label": "T3",
+    "commercialLabel": "T3"
+   },
+   "area": 67.47,
+   "municipality": {
+    "id": 35249,
+    "postcode": "95470",
+    "code": "95580",
+    "name": "Saint-Witz"
+   },
+   "isFurnished": false,
+   "prmMode": {
+    "id": 2,
+    "ordering": 2,
+    "code": "NO",
+    "label": "Non"
+   },
+   "floor": {
+    "id": 4,
+    "ordering": 4,
+    "code": "1",
+    "label": "1"
+   },
+   "kitchenType": null,
+   "toiletType": null,
+   "bathroomType": null,
+   "heatingMode": {
+    "id": 7,
+    "ordering": 7,
+    "code": "ING",
+    "label": "Individuel gaz",
+    "commercialLabel": "Chauffage individuel gaz non compris dans les charges"
+   },
+   "hotWaterType": null,
+   "coldWaterType": null,
+   "electricityType": null,
+   "greenhouseGasCertificate": {
+    "id": 3,
+    "ordering": 3,
+    "code": "C",
+    "label": "C"
+   },
+   "energyPerformanceCertificate": {
+    "id": 2,
+    "ordering": 2,
+    "code": "B",
+    "label": "B"
+   },
+   "annualEnergyExpenditure": null,
+   "elevatorPresence": "YES",
+   "parkingCapacity": null,
+   "parkingTypes": [],
+   "isKitchenEquipped": null,
+   "apartmentType": null,
+   "lodgingAnnexTypes": [],
+   "outdoorTypes": [],
+   "isParkingMandatory": null,
+   "numberOfRoomsHousing": null
+  },
+  "residency": {
+   "id": 9508,
+   "guid": "b77da8cc-f029-49de-9376-789353005dfc",
+   "reference": "9508",
+   "livingRules": null,
+   "type": {
+    "id": 15,
+    "ordering": 1,
+    "code": "SOC",
+    "label": "Logement familial",
+    "product": {
+     "id": 2,
+     "guid": "712f4424-7590-4912-8ed8-f192b26557f8",
+     "ordering": 2,
+     "code": "PERN",
+     "label": "Patrimoine Pérenne"
+    }
+   },
+   "lifeStyles": [],
+   "services": [],
+   "requiredWarrantyTypes": [],
+   "deliveredAt": "2024-01-09",
+   "constructionYear": 2024,
+   "lastRehabilitatedDate": null
+  },
+  "availableAt": "2027-01-08",
+  "endDateOfPublication": "2027-01-29",
+  "isLodgingRehabilitated": null,
+  "isLodgingFirstTimeAvailable": false,
+  "description": "A ST WITZ (Rue de la Fontaine aux Chiens), nous vous proposons un appartement de 3 pièces d'une superficie de 67,47 m² situé au 1er étage avec ascenseur.\nChauffage Individuel Gaz\nDisponibilité prévisionnelle à compter du 08/01/2027 (sous toutes réserves).\nLogement soumis au plafond de ressources LLI. \nPour plus de précisions, rendez-vous sur le site https://www.actionlogement.fr/logement-social/dossiers/plafond-de-ressources-calcul\nLa date limite de dépôt de candidature n’est pas contractuelle.",
+  "paymentType": {
+   "id": 2,
+   "ordering": 1,
+   "code": "MSL",
+   "label": "Mensuel"
+  },
+  "housingFeeBaseBound": 809.86,
+  "rentChargeAmount": 73.68,
+  "rentParkingAmount": 0.0,
+  "compulsoryBenefitAmount": null,
+  "securityDepositAmount": 809.86,
+  "areAgencyFeesRequested": null,
+  "agencyFeesAmount": null,
+  "estimatedExternalCharges": null,
+  "rentAnnexChargesIncluded": null,
+  "offerTargetPopulations": [],
+  "isOfferAvailable": true,
+  "isRecent": true,
+  "isNewLodging": false,
+  "isOfferRentReferenceIncreased": false,
+  "rentReferenceIncreased": null,
+  "rentType": "RENT_STANDARD",
+  "totalRentAmountMax": null
+ },
+ "fiche_essais": 0
+}
