@@ -1,17 +1,17 @@
 {
  "guid": "4d7fff59-bc47-43e7-bd10-ba7e2cf56306",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-12-15T23:45:50+01:00",
- "absente_depuis": "2026-12-16T00:01:09+01:00",
- "absences": 2,
- "retrait_detecte": "2026-12-16T00:01:09+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T20:20:21+02:00",
+ "fiche_recuperee_le": "2026-12-31T15:01:06+01:00",
  "liste": {
   "id": 23244,
   "guid": "4d7fff59-bc47-43e7-bd10-ba7e2cf56306",
@@ -55,7 +55,7 @@
     "code": "37154",
     "name": "Montbazon"
    },
-   "description": "T2 de 45 m²"
+   "description": "T2 de 45 m² meublé \nséjour avec table et chaise, \ncanapé, \nkitchenette avec plaques électriques et frigo\nchambre lit double \nsalle d'eau avec wc\ndraps et vaisselle non fournis "
   },
   "availableAt": "2025-10-19",
   "isLodgingFirstTimeAvailable": null,
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-12-16",
+  "startDateOfPublication": "2026-12-31",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/04/0425bd71-3a2b-4927-bf89-67d61545fa31/medium/e834b91f-7afe-470f-8329-569084e0a15b",
@@ -194,7 +194,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-10-19",
-  "endDateOfPublication": "2026-12-15",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "10 studios du T1 au T2 en duplex (de 25 à 45 m²)\nRéservé aux jeunes âgés de 16 à 30 ans\n\nÉquipements collectifs :\nCour avec places de parking, local deux roues, laverie, salle collective\n\nT2 de 45 m²\n\n",
@@ -213,20 +213,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 16,
-    "intEndValue": 30,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,

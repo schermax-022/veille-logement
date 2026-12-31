@@ -1,17 +1,17 @@
 {
  "guid": "90f9a349-66bc-4600-81ec-0786ea2f8329",
- "statut": "retiree",
+ "statut": "en_ligne",
  "premiere_detection": "2026-10-07T18:07:27+02:00",
  "deja_en_ligne_au_demarrage": true,
  "derniere_presence": "2026-11-02T23:21:36+01:00",
- "absente_depuis": "2026-11-03T00:04:45+01:00",
- "absences": 2,
- "retrait_detecte": "2026-11-03T00:04:45+01:00",
- "remises_en_ligne": 0,
+ "absente_depuis": null,
+ "absences": 0,
+ "retrait_detecte": null,
+ "remises_en_ligne": 1,
  "alerte": null,
  "alerte_envoyee_le": null,
  "fiche_statut": "ok",
- "fiche_recuperee_le": "2026-10-07T22:46:42+02:00",
+ "fiche_recuperee_le": "2026-12-31T15:01:06+01:00",
  "liste": {
   "id": 24417,
   "guid": "90f9a349-66bc-4600-81ec-0786ea2f8329",
@@ -55,7 +55,7 @@
     "code": "18197",
     "name": "Saint-Amand-Montrond"
    },
-   "description": "Studio meublé de 18 m² avec douche et wc. pas de kitchenette."
+   "description": "Studio meublé de 18 m² \nlit simple, \ntable et chaise,\nsalle d'eau avec douche et wc. \npas de kitchenette.\nrestaurant sur place"
   },
   "availableAt": "2025-11-03",
   "isLodgingFirstTimeAvailable": null,
@@ -69,7 +69,7 @@
   "areAgencyFeesRequested": null,
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
-  "startDateOfPublication": "2025-11-03",
+  "startDateOfPublication": "2026-12-31",
   "pictures": [
    {
     "url": "https://assets.logement-actionlogement.fr/lodgings/4b/4b4507d5-74a8-4fdf-b179-cd5f60ad6c09/medium/9a662766-7420-47fc-8e3b-69ece0153170",
@@ -227,7 +227,7 @@
    "lastRehabilitatedDate": null
   },
   "availableAt": "2025-11-03",
-  "endDateOfPublication": "2026-11-02",
+  "endDateOfPublication": "2027-12-01",
   "isLodgingRehabilitated": null,
   "isLodgingFirstTimeAvailable": null,
   "description": "Résidence de meublés pour les 18 - 30 ans.\n\nrestaurant ouvert aux locataires de la résidence pour le midi et le soir,\n5 € l'adhésion et 9 € le repas\n\net aux personnes de l'extérieur (uniquement le midi)\n5 € l'adhésion et 11,90 € le repas\n\nStudio meublé de 18 m² avec douche et wc. pas de kitchenette.\n\n",
@@ -246,20 +246,7 @@
   "agencyFeesAmount": null,
   "estimatedExternalCharges": null,
   "rentAnnexChargesIncluded": null,
-  "offerTargetPopulations": [
-   {
-    "id": 3,
-    "ordering": 1,
-    "code": "AGE",
-    "label": "Âge",
-    "type": "INTEGER_INTERVAL",
-    "group": "AGE",
-    "boolValue": null,
-    "intStartValue": 18,
-    "intEndValue": 29,
-    "listValues": []
-   }
-  ],
+  "offerTargetPopulations": [],
   "isOfferAvailable": true,
   "isRecent": false,
   "isNewLodging": false,
